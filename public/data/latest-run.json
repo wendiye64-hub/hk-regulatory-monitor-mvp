@@ -1,109 +1,530 @@
 {
-  "generated_at": "2026-12-01T02:00:08.342Z",
+  "generated_at": "2026-12-02T02:24:44.330Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 10803,
+  "duration_ms": 9539,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 3076,
+      "duration_ms": 5271,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 5943,
+      "duration_ms": 5376,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 2518,
+      "duration_ms": 3427,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4802,
+      "duration_ms": 4087,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 3591,
+      "duration_ms": 5262,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 4747,
+      "duration_ms": 4247,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 4626,
+      "duration_ms": 4045,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 3758,
+      "duration_ms": 1240,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2312,
+      "duration_ms": 2297,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2310,
+      "duration_ms": 2295,
       "count": 1
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2310,
+      "duration_ms": 2295,
       "count": 4
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2310,
+      "duration_ms": 2295,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2310,
+      "duration_ms": 2295,
       "count": 7
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2310,
+      "duration_ms": 2295,
       "count": 5
     }
   ],
   "items": [
+    {
+      "publication_date": "2026-12-01",
+      "title": "Planned Initiatives for HKATS in 2027 pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_250_26_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 5775,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_250_26_e.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Planned Initiatives for HKATS in…》。正文：Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and…",
+      "key_points": [
+        "Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.",
+        "Hong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027 which are related to HKATS and other Derivatives Market systems.",
+        "Reference is made to the circular dated 2 November 2026 (Ref: MO/DT/234/26 ) issued by Hong Kong Futures Exchange Limited.",
+        "Impact to EPs: EPs participating in, or planning to participate in, the AHT Session are strongly encouraged to participate in relevant testing activities to assess their operational and system readiness for the extended trading hours.",
+        "As part of its technology life-cycle management plan, HKEX will upgrade HKATS and DCASS firewall infrastructure to maintain a reliable and up- to-date technology environment."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.",
+        "Hong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027 which are related to HKATS and other Derivatives Market systems.",
+        "Reference is made to the circular dated 2 November 2026 (Ref: MO/DT/234/26 ) issued by Hong Kong Futures Exchange Limited."
+      ],
+      "source_excerpt": "香港交易及結算所有限公司是《證券及期貨條例》所述的認可控制人，亦為香港聯合交易所有限公司、香港期貨交易所有限公司、 香 港 中 央 結 算 有 限 公 司 、 香 港 聯 合 交 易 所 期 權 結 算 所 有 限 公 司 、 香 港 期 貨 結 算 有 限 公 司 及 香 港 場 外 結 算 有 限 公 司 的 控 制 人 。 Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.\n\nHong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027 which are related to HKATS and other Derivatives Market systems. To facilitate Exchange Participants (“EPs”) planning and preparation, please find the tentative schedule below:\n\nReference is made to the circular dated 2 November 2026 (Ref: MO/DT/234/26 ) issued by Hong Kong Futures Exchange Limited. Subject to regulatory approval, HKEX plans to extend the closing time of the derivatives After- Hours Trading (“AHT”) Session from 3:00 a.m. to 4:15 a.m. Hong Kong Time (“HKT”) in March 2027, with a further extension to 5:15 a.m. HKT in November 2027, depending on market development.\n\nImpact to EPs: EPs participating in, or planning to participate in, the AHT Session are strongly encouraged to participate in relevant testing activities to assess their operational and system readiness for the extended trading hours.\n\n通告 CIRCULAR\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "Planned Initiatives for the Hong Kong Securities Market and Northbound Trading Under Stock Connect in 2027 pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/CT19026E.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3593,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/CT19026E.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Planned Initiatives for the Hong…》。正文：Hong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027…",
+      "key_points": [
+        "Hong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027 which are related to the Hong Kong Securities Market and Northbound (“NB”) Trading under Stock Connect.",
+        "Upon implementation, EPs will settle stamp duty and trading-related fees in RMB for in-scope RMB counter transactions, subject to regulatory approval.",
+        "Impact to EPs: EPs who trade RMB counters are strongly encouraged to participate in the Practice Sessions (“PS”) and Post Release Test (“PRT”) to validate their system and operational readiness.",
+        "Existing ECP user accounts currently maintained through the HKEX Access Management Portal will be migrated to the new user access management infrastructure.",
+        "Impact to EPs and CCEPs: Following the migration, ECP users will be authenticated through the new infrastructure."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Hong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027 which are related to the Hong Kong Securities Market and Northbound (“NB”) Trading under Stock Connect.",
+        "Upon implementation, EPs will settle stamp duty and trading-related fees in RMB for in-scope RMB counter transactions, subject to regulatory approval.",
+        "Impact to EPs: EPs who trade RMB counters are strongly encouraged to participate in the Practice Sessions (“PS”) and Post Release Test (“PRT”) to validate their system and operational readiness."
+      ],
+      "source_excerpt": "Hong Kong Exchanges and Clearing Limited (“HKEX”) plans to implement the following initiatives in 2027 which are related to the Hong Kong Securities Market and Northbound (“NB”) Trading under Stock Connect. To facilitate Exchange Participants (“EPs”) and China Connect Exchange Participants (“CCEPs”) in their planning and preparation, please find the tentative schedule below:\n\nReference is made to the circulars dated 22 Jul 2026 (Ref. No: CT/108/26 ) and 14 Sep 2026 (Ref. No.: CT/140/26 ) in relation to this planned initiative. Upon implementation, EPs will settle stamp duty and trading-related fees in RMB for in-scope RMB counter transactions, subject to regulatory approval.\n\nImpact to EPs: EPs who trade RMB counters are strongly encouraged to participate in the Practice Sessions (“PS”) and Post Release Test (“PRT”) to validate their system and operational readiness.\n\nExisting ECP user accounts currently maintained through the HKEX Access Management Portal will be migrated to the new user access management infrastructure.\n\nImpact to EPs and CCEPs: Following the migration, ECP users will be authenticated through the new infrastructure. Users will be required to activate their migrated accounts on the new portal and participate in a series of PS and PRT to verify connectivity between ECP and the new portal.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "2027 Planned Initiatives for DCASS in the Derivatives Market pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_090_Eng_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 4173,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_090_Eng_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《2027 Planned Initiatives for DCASS…》。正文：To facilitate Clearing Participants (“CPs”)’ planning and preparation, please find the initiatives as…",
+      "key_points": [
+        "To facilitate Clearing Participants (“CPs”)’ planning and preparation, please find the initiatives as follows:",
+        "CPs please note that the version of Google Chrome browser for DCASS Online will be updated at least twice every year in Q2 and Q4 2027 tentatively .",
+        "The SFTP facilities of RAP will be upgraded in Q2 2027 tentatively .",
+        "As part of HKEX’s technology life-cycle management plan, HKEX will upgrade HKATS and DCASS firewall infrastructure to maintain a reliable and up-to-date technology environment.",
+        "HKEX will conduct annual DCASS / CCMS data centre failover rehearsal (“Rehearsal”) in Q3 2027 tentatively ."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "To facilitate Clearing Participants (“CPs”)’ planning and preparation, please find the initiatives as follows:",
+        "CPs please note that the version of Google Chrome browser for DCASS Online will be updated at least twice every year in Q2 and Q4 2027 tentatively .",
+        "The SFTP facilities of RAP will be upgraded in Q2 2027 tentatively ."
+      ],
+      "source_excerpt": "HKEX plans to implement the following initiatives relating to DCASS for the derivatives market in 2027. To facilitate Clearing Participants (“CPs”)’ planning and preparation, please find the initiatives as follows:\n\nCPs please note that the version of Google Chrome browser for DCASS Online will be updated at least twice every year in Q2 and Q4 2027 tentatively . In order to ensure CPs can login their DCASS, CPs are required to upgrade their DCASS Online workstations with Google Chrome browser version as prescribed by HKEX from time to time, detailed arrangement will be announced in Q2 2027 and Q4 2027 respectively. CPs please note that they may not be able to login DCASS if the browser version of their workstations of DCASS Online is not upgraded according to HKEX’s requirement.\n\nThe SFTP facilities of RAP will be upgraded in Q2 2027 tentatively . A verification session will be provided to allow CPs to ensure the compatibility of their individual RAP setup. Further details will be communicated in due course.\n\nAs part of HKEX’s technology life-cycle management plan, HKEX will upgrade HKATS and DCASS firewall infrastructure to maintain a reliable and up-to-date technology environment.\n\nFurther details will be announced in due course.\n\nHKEX will conduct annual DCASS / CCMS data centre failover rehearsal (“Rehearsal”) in Q3 2027 tentatively .\n\nDetails of the Rehearsal will be announced in Q2 2027 tentatively .\n\n通告 CIRCULAR\n\n1.\n\n2.\n\nHKEX Privacy Notice is available here .\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "CCASS Services on the Eves of Christmas, New Year and Lunar New Year for the Hong Kong Securities Market pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 5557,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《CCASS Services on the Eves of…》。正文：Further to the circular issued by The Stock Exchange of Hong Kong Limited (“Exchange”) on 01 December 2026…",
+      "key_points": [
+        "Further to the circular issued by The Stock Exchange of Hong Kong Limited (“Exchange”) on 01 December 2026 (Ref.",
+        "There will be no afternoon trading session for the Hong Kong securities market on the coming Christmas Eve (Thursday, 24 December 2026) and New Year’s Eve (Thursday, 31 December 2026).",
+        "As there will be an Non-Settlement Day on the Christmas Eve and New Year ’ s Eve mentioned above, Exchange Trades concluded by Clearing Participants and Non-Clearing Participants (where applicable) originally to be settled on holiday eve will be postponed to the next Settlement Day.",
+        "Exchange Trades concluded on the trading day before holiday eves will still be final locked-in on holiday eve and their settlement date will fall on the second trading day following holiday eve.",
+        "As there will be no afternoon trading session on the coming holiday eves 24 December 2026, 31 December 2026 and 5 February 2027, orders for early buy-in requests received on these dates will be placed on the corresponding following trading days (i.e. 28 December 2026 , 4 January 2027 and 10 February 2027 respectively)."
+      ],
+      "key_dates": [
+        {
+          "date": "29 January 2027",
+          "kind": "effective",
+          "evidence": "PT/SCS/CCASS/044/2026 ), the half- day trading (“HDT”) day with settlement services will be implemented with effect from Friday, 29 January 2027 and the first HDT settlement day will be Lunar New Year’s Eve, 5 February 2027 ."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Further to the circular issued by The Stock Exchange of Hong Kong Limited (“Exchange”) on 01 December 2026 (Ref.",
+        "There will be no afternoon trading session for the Hong Kong securities market on the coming Christmas Eve (Thursday, 24 December 2026) and New Year’s Eve (Thursday, 31 December 2026).",
+        "As there will be an Non-Settlement Day on the Christmas Eve and New Year ’ s Eve mentioned above, Exchange Trades concluded by Clearing Participants and Non-Clearing Participants (where applicable) originally to be settled on holiday eve will be postponed to the next Settlement Day."
+      ],
+      "source_excerpt": "Further to the circular issued by The Stock Exchange of Hong Kong Limited (“Exchange”) on 01 December 2026 (Ref. No. CT/191/26 ) regarding the trading arrangements on the upcoming Christmas’ Eve, New Year’s Eve and Lunar New Year’s Eve, CCASS Participants (“CPs”) please be reminde d of the below arrangements for the Hong Kong securities market as prescribed by Hong Kong Securities Clearing Company Limited (“HKSCC”).\n\nThere will be no afternoon trading session for the Hong Kong securities market on the coming Christmas Eve (Thursday, 24 December 2026) and New Year’s Eve (Thursday, 31 December 2026). Moreover, it is an Non-Settlement Day for all Exchange Trades and Non-Exchange Trades (i.e. Settlement Instruction and Investor Settlement Instruction) on these holiday eves. With reference to the circulars issued by HKSCC on 27 November 2026 (Ref. No. PT/SCS/CCASS/044/2026 ), the half- day trading (“HDT”) day with settlement services will be implemented with effect from Friday, 29 January 2027 and the first HDT settlement day will be Lunar New Year’s Eve, 5 February 2027 .\n\nAs there will be an Non-Settlement Day on the Christmas Eve and New Year ’ s Eve mentioned above, Exchange Trades concluded by Clearing Participants and Non-Clearing Participants (where applicable) originally to be settled on holiday eve will be postponed to the next Settlement Day.\n\nPlease refer to Appendix for more details.\n\nOther buy-in procedures will be conducted as usual.\n\n通告 CIRCULAR\n\n編號 Ref.\n\n1.\n\n2.\n\n3.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "Clearing Arrangements during eves of Christmas, New Year and Lunar New Year pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_092_Eng_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 2168,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_092_Eng_2026.pdf",
+      "regulatory_domain": "market_infrastructure",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Clearing Arrangements during eves…》。正文：SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of…",
+      "key_points": [
+        "SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027):",
+        "There will only be Half Day trading for Monthly and Weekly Stock Options",
+        "Deadline for input and submission of post-trade transaction requests at DCASS Please note that 14:30 is the deadline for CPs to input and submit post-trade transaction requests at DCASS.",
+        "DCASS report availability time The preliminary risk parameter file will be available at around 15:00 and the DCASS day end clearing reports will be available after 15:30.",
+        "CCMS processing and services schedule There will be no change to the daily CCMS services schedule, including the 11: 00 deadline for submission of collateral deposit / withdrawal instructions and the CCMS report availability time."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027):",
+        "There will only be Half Day trading for Monthly and Weekly Stock Options",
+        "Deadline for input and submission of post-trade transaction requests at DCASS Please note that 14:30 is the deadline for CPs to input and submit post-trade transaction requests at DCASS."
+      ],
+      "source_excerpt": "SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027):\n\n1. There will only be Half Day trading for Monthly and Weekly Stock Options\n\n2. Deadline for input and submission of post-trade transaction requests at DCASS Please note that 14:30 is the deadline for CPs to input and submit post-trade transaction requests at DCASS. CPs should report to SEOCH as early as possible should they encounter or expect to encounter any issue that may result in their inability to complete the post-trade transactions by 14:30.\n\n3. DCASS report availability time The preliminary risk parameter file will be available at around 15:00 and the DCASS day end clearing reports will be available after 15:30. There will be no change to remaining DCASS risk management reports and data files availability time.\n\n4. CCMS processing and services schedule There will be no change to the daily CCMS services schedule, including the 11: 00 deadline for submission of collateral deposit / withdrawal instructions and the CCMS report availability time.\n\n香 港 聯 合 交 易 所 期 權 結 算 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE SEHK OPTIONS CLEARING HOUSE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n1 All calls to and from the Enquiry Hotline may be recorded. HKEX Privacy Notice is available here .\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "Clearing Arrangements during Christmas, New Year and Lunar New Year pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_091_Eng_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 7597,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_091_Eng_2026.pdf",
+      "regulatory_domain": "market_infrastructure",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Clearing Arrangements during…》。正文：HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming…",
+      "key_points": [
+        "HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming Christmas, New Year and Lunar New Year:",
+        "• for T Session is 20:30 • for T+1 Session is 03:00",
+        "HKEX Privacy Notice is available here . 2 Holiday trading exchange contracts include: MSCI Index Futures and Options, Currency Futures and Options, and 5-Year China Government Bond Futures.",
+        "Note: • Holiday Trading Clearing Participants ( “ H CPs 4 ” ) are reminded that the preliminary risk parameter files will be released at approximately 15:00, 19:00, and 20:00, respectively. • Non-H CPs are reminded that the preliminary risk parameter file will be released at approximately 15:00.",
+        "Christmas Day (Friday, 25 December 2026) The upcoming Christmas Day is a Holiday Trading Day."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming Christmas, New Year and Lunar New Year:",
+        "• for T Session is 20:30 • for T+1 Session is 03:00",
+        "HKEX Privacy Notice is available here . 2 Holiday trading exchange contracts include: MSCI Index Futures and Options, Currency Futures and Options, and 5-Year China Government Bond Futures."
+      ],
+      "source_excerpt": "HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming Christmas, New Year and Lunar New Year:\n\n• for T Session is 20:30 • for T+1 Session is 03:00\n\n1 All calls to and from the Enquiry Hotline may be recorded. HKEX Privacy Notice is available here . 2 Holiday trading exchange contracts include: MSCI Index Futures and Options, Currency Futures and Options, and 5-Year China Government Bond Futures. For details, please visit HKEX website 3 T+1 Session only applicable for MSCI Index Futures and Currency Futures\n\nNote: • Holiday Trading Clearing Participants ( “ H CPs 4 ” ) are reminded that the preliminary risk parameter files will be released at approximately 15:00, 19:00, and 20:00, respectively. • Non-H CPs are reminded that the preliminary risk parameter file will be released at approximately 15:00.\n\n2. Christmas Day (Friday, 25 December 2026) The upcoming Christmas Day is a Holiday Trading Day. CPs please refer to the below table for details: Items Details\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Clearing Arrangements during Christmas, New Year and Lunar New Year Enquiry: DCASS Hotline: 2979 7222 1 / Email: clearingpsd@hkex.com.hk\n\n1. Christmas Eve (Thursday, 24 December 2026) and Lunar New Year ’s Eve (Friday, 5 February 2027)\n\n5-Year China Government Bond Futures:\n\nHalf Trading Day only\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "(1) Trading Arrangements; and (2) Submission of Stamp Duty Daily Return, Options Market Maker Jobbing Transaction Composite Reporting Form, ETF Market Makers Underlying Stock Transactions Reporting Form, ETF Market Makers Underlying Stock Transactions Reporting Form (Supplemental) and DCMM Activity Form During Eves of Christmas, New Year and Lunar New Year pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 6012,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《(1) Trading Arrangements; and (2)…》。正文：will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas…",
+      "key_points": [
+        "Exchange Participants (EPs) are requested to note that in accordance with Rule 501 of the Rules of the Exchange on trading hours, there will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027).",
+        "Also, there will be no settlement services on eves of coming Christmas and New Year.",
+        "With reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027.",
+        "The special arrangements below apply because settlement services will not be available on coming Christmas Eve or New Year’s Eve.",
+        "For reference, the respective first days of ex-entitlements quotation of securities which are different from the normal schedule is summarized below:"
+      ],
+      "key_dates": [
+        {
+          "date": "29 January 2027",
+          "kind": "effective",
+          "evidence": "With reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Exchange Participants (EPs) are requested to note that in accordance with Rule 501 of the Rules of the Exchange on trading hours, there will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027).",
+        "Also, there will be no settlement services on eves of coming Christmas and New Year.",
+        "With reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027."
+      ],
+      "source_excerpt": "Exchange Participants (EPs) are requested to note that in accordance with Rule 501 of the Rules of the Exchange on trading hours, there will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027).\n\nAlso, there will be no settlement services on eves of coming Christmas and New Year.\n\nWith reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027. Upon implementation, HDT days will be treated as normal settlement days. The first HDT settlement day will be the Lunar New Year’s Eve , 5 February 2027.\n\nThe special arrangements below apply because settlement services will not be available on coming Christmas Eve or New Year’s Eve.\n\nFor reference, the respective first days of ex-entitlements quotation of securities which are different from the normal schedule is summarized below:\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n1. Trading Arrangements\n\nFor an issue of securities with its book closure date(s) commencing from First Ex-Entitlements Trading Date due to no settlement on the eve day\n\nHKEX Privacy Policy Statement is available here.\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "Changes of SZSE-Listed China Connect Securities List, List of Eligible SZSE Securities for Margin Trading and List of Eligible SZSE Securities for Short Selling pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_189_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1817,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_189_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Changes of SZSE-Listed China…》。正文：will be removed from the list of China Connect Securities and will be added to the list of Special China…",
+      "key_points": [
+        "With effect from 2 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.",
+        "Effective the same day , the above security will also be removed from the List of Eligible SZSE Securities for Margin Trading and the List of Eligible SZSE Securities for Short Selling.",
+        "The aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
+        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.",
+        "This circular has been issued in the English language with a separate Chinese language translation."
+      ],
+      "key_dates": [
+        {
+          "date": "2 December 2026",
+          "kind": "effective",
+          "evidence": "With effect from 2 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "With effect from 2 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.",
+        "Effective the same day , the above security will also be removed from the List of Eligible SZSE Securities for Margin Trading and the List of Eligible SZSE Securities for Short Selling.",
+        "The aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage."
+      ],
+      "source_excerpt": "With effect from 2 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.\n\nEffective the same day , the above security will also be removed from the List of Eligible SZSE Securities for Margin Trading and the List of Eligible SZSE Securities for Short Selling.\n\nThe aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.\n\nWhen providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nOlivia Mak Senior Vice President Trading Department Operations Division\n\n1 All calls to and from the Participant General Enquiry Hotline may be recorded.\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "Margin Rates pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_319_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1010,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_319_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Margin Rates》；对象：Exchange Participants。正文：determined that with effect from the commencement of trading on 3 December 2026 (including the…",
+      "key_points": [
+        "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 3 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contract will be revised.",
+        "• Semiconductor Manufacturing International Corporation",
+        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients.",
+        "The details of the revised margin levels can be found here .",
+        "Exchange Participants should set their margin requirements according to each client’s individual circumstances."
+      ],
+      "key_dates": [
+        {
+          "date": "3 December 2026",
+          "kind": "effective",
+          "evidence": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 3 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contract will be revised."
+        }
+      ],
+      "affected_parties": [
+        "Exchange Participants"
+      ],
+      "evidence": [
+        "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 3 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contract will be revised.",
+        "• Semiconductor Manufacturing International Corporation",
+        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients."
+      ],
+      "source_excerpt": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 3 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contract will be revised. The details of the revised margin levels can be found here .\n\n• Semiconductor Manufacturing International Corporation\n\nPlease be reminded that minimum margin rates are for your firm’s financially strongest clients. Exchange Participants should set their margin requirements according to each client’s individual circumstances.\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Margin Rates Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/319/2026 日期 Date: 01/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "HKCC Participant Additional Deposit pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_316_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1775,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_316_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《HKCC Participant Additional Deposit》。正文：Please be advised that HKFE Clearing Corporation Limited (HKCC) has recalculated the HKCC Participant…",
+      "key_points": [
+        "Please be advised that HKFE Clearing Corporation Limited (HKCC) has recalculated the HKCC Participant Additional Deposits (HPAD) pursuant to the HKCC Rule 705A and the Clearing House Procedures.",
+        "Participants can obtain the details regarding the individual contribution requirement from the HKCC Participant Additional Deposits report (RP008) distributed through the DCASS Terminal on 1 December 2026 .",
+        "Please be advised that the Reserve Fund (RF) (including the HKCC Participant Additional Deposits Credit) will be equal to HK$5,099 million after the abovementioned recalculation.",
+        "The new total HPAD requirement of HK$4,017 million after the recalculation will be shared by all the Participants based on their daily average net margin liabilities during the period from 8 September 2026 to 30 November 2026 in accordance with Chapter 4 of the Clearing House Procedures for Futures/Options Contracts Traded on the Automated Trading System of the Exchange (“HKATS”).",
+        "The required/surplus amount will be directly debited/credited from/to Participants’ House bank accounts designated for the settlement of HSI futures/options via the “Direct Margin Debiting System” by 4:00 p.m. on 2 December 2026."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Please be advised that HKFE Clearing Corporation Limited (HKCC) has recalculated the HKCC Participant Additional Deposits (HPAD) pursuant to the HKCC Rule 705A and the Clearing House Procedures.",
+        "Participants can obtain the details regarding the individual contribution requirement from the HKCC Participant Additional Deposits report (RP008) distributed through the DCASS Terminal on 1 December 2026 .",
+        "Please be advised that the Reserve Fund (RF) (including the HKCC Participant Additional Deposits Credit) will be equal to HK$5,099 million after the abovementioned recalculation."
+      ],
+      "source_excerpt": "Please be advised that HKFE Clearing Corporation Limited (HKCC) has recalculated the HKCC Participant Additional Deposits (HPAD) pursuant to the HKCC Rule 705A and the Clearing House Procedures. The new total HPAD requirement of HK$4,017 million after the recalculation will be shared by all the Participants based on their daily average net margin liabilities during the period from 8 September 2026 to 30 November 2026 in accordance with Chapter 4 of the Clearing House Procedures for Futures/Options Contracts Traded on the Automated Trading System of the Exchange (“HKATS”).\n\nParticipants can obtain the details regarding the individual contribution requirement from the HKCC Participant Additional Deposits report (RP008) distributed through the DCASS Terminal on 1 December 2026 . The required/surplus amount will be directly debited/credited from/to Participants’ House bank accounts designated for the settlement of HSI futures/options via the “Direct Margin Debiting System” by 4:00 p.m. on 2 December 2026.\n\nPlease be advised that the Reserve Fund (RF) (including the HKCC Participant Additional Deposits Credit) will be equal to HK$5,099 million after the abovementioned recalculation. Should the RF Threshold of HK$7,300 million is reached, RF additional margin in the amount of net projected loss of the CP and its affiliates (CP Group) in excess of 50% of the RF will be collected from the concerned CP Group.\n\n通告 CIRCULAR\n\n編號 Ref. No.: ORM/CRC/316/2026 日期 Date: 01/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "Exchange Fund Bills Tender Results",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-4/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 1529,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-4/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Exchange Fund Bills Tender Results》。正文：*“Pro rata ratio” refers to the average percentage of allotment with respect to each tender…",
+      "key_points": [
+        "*“Pro rata ratio” refers to the average percentage of allotment with respect to each tender participant’s tendered amount at the “highest yield accepted” level."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "*“Pro rata ratio” refers to the average percentage of allotment with respect to each tender participant’s tendered amount at the “highest yield accepted” level."
+      ],
+      "source_excerpt": "*“Pro rata ratio” refers to the average percentage of allotment with respect to each tender participant’s tendered amount at the “highest yield accepted” level.\n\nTender date\n\n:\n\n1 December 2026\n\nPaper on offer\n\nEF Bills\n\nIssue number\n\nQ2648\n\nIssue date\n\n2 December 2026\n\nMaturity date\n\n3 March 2027\n\nAmount applied\n\nHK$119,180 MN\n\nAmount allotted\n\nHK$68,485 MN\n\nAverage yield accepted\n\n3.07 PCT\n\nHighest yield accepted\n\n3.20 PCT\n\nPro rata ratio*\n\nAbout 60 PCT\n\nAverage tender yield\n\n****************************\n\nH2677\n\n2 June 2027\n\nHK$40,675 MN\n\nHK$13,000 MN\n\n3.19 PCT\n\n3.22 PCT\n\nAbout 44 PCT\n\n3.29 PCT\n\n---------------------------------------------------------\n\nHong Kong Monetary Authority\n\nTenders to be held in the week beginning – 7 December 2026:\n\n8 December 2026\n\nQ2649\n\n9 December 2026\n\n10 March 2027\n\nTenor\n\n91 Days\n\nAmount on offer\n\nHK$66,437 MN\n\nH2678\n\n10 June 2027\n\n183 Days\n\nHK$14,000 MN\n\nEnd/Tuesday, 1 December, 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "AoF Financial Leaders Programme Completes 2026 Field Trip to Beijing",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 3601,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261201-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《AoF Financial Leaders Programme…》。正文：The key objectives of the trip are to deepen the participants’ understanding of the latest macro and…",
+      "key_points": [
+        "The key objectives of the trip are to deepen the participants’ understanding of the latest macro and policy landscape, technological advancements and initiatives under the National 15th Five-Year Plan, explore Hong Kong’s role in supporting these developments in the context of Hong Kong's First Five-Year plan, foster knowledge exchange between Hong Kong’s future financial leaders and key market practitioners and regulators on the Mainland, and expand professional networks.",
+        "Mr Arthur Yuen said, “This visit reinforced the synergy between Hong Kong and the Chinese Mainland, and Hong Kong’s role as an international financial centre and a super-connector in enhancing connectivity between the Mainland and the rest of the world.” Mr Enoch Fung, Chief Executive of the AoF, added, “By deepening our understanding of the 15th Five-Year Plan’s priorities and the implications for Hong Kong’s First Five-Year Plan, Hong Kong financial leaders are better equipped to facilitate cross-border cooperation and drive innovation.”",
+        "Launched in 2022, the FLP is a programme designed to inspire Hong Kong's future financial leaders (currently at around one to two levels below the CEO position), equipping them with the strategic mindset to lead with a macro perspective, and expand their professional network.",
+        "Applications for the 2027 cohort are accepted on or before 4 December 2026."
+      ],
+      "key_dates": [
+        {
+          "date": "4 December 2026",
+          "kind": "deadline",
+          "evidence": "Applications for the 2027 cohort are accepted on or before 4 December 2026."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "The key objectives of the trip are to deepen the participants’ understanding of the latest macro and policy landscape, technological advancements and initiatives under the National 15th Five-Year Plan, explore Hong Kong’s role in supporting these developments in the context of Hong Kong's First Five-Year plan, foster knowledge exchange between Hong Kong’s future financial leaders and key market practitioners and regulators on the Mainland, and expand professional networks.",
+        "Mr Arthur Yuen said, “This visit reinforced the synergy between Hong Kong and the Chinese Mainland, and Hong Kong’s role as an international financial centre and a super-connector in enhancing connectivity between the Mainland and the rest of the world.” Mr Enoch Fung, Chief Executive of the AoF, added, “By deepening our understanding of the 15th Five-Year Plan’s priorities and the implications for Hong Kong’s First Five-Year Plan, Hong Kong financial leaders are better equipped to facilitate cross-border cooperation and drive innovation.”",
+        "Launched in 2022, the FLP is a programme designed to inspire Hong Kong's future financial leaders (currently at around one to two levels below the CEO position), equipping them with the strategic mindset to lead with a macro perspective, and expand their professional network."
+      ],
+      "source_excerpt": "The key objectives of the trip are to deepen the participants’ understanding of the latest macro and policy landscape, technological advancements and initiatives under the National 15th Five-Year Plan, explore Hong Kong’s role in supporting these developments in the context of Hong Kong's First Five-Year plan, foster knowledge exchange between Hong Kong’s future financial leaders and key market practitioners and regulators on the Mainland, and expand professional networks.\n\nMr Arthur Yuen said, “This visit reinforced the synergy between Hong Kong and the Chinese Mainland, and Hong Kong’s role as an international financial centre and a super-connector in enhancing connectivity between the Mainland and the rest of the world.” Mr Enoch Fung, Chief Executive of the AoF, added, “By deepening our understanding of the 15th Five-Year Plan’s priorities and the implications for Hong Kong’s First Five-Year Plan, Hong Kong financial leaders are better equipped to facilitate cross-border cooperation and drive innovation.”\n\nLaunched in 2022, the FLP is a programme designed to inspire Hong Kong's future financial leaders (currently at around one to two levels below the CEO position), equipping them with the strategic mindset to lead with a macro perspective, and expand their professional network. Participants are nominated by their CEOs. Applications for the 2027 cohort are accepted on or before 4 December 2026.\n\nAbout the Hong Kong Academy of Finance\n\nAbout the Financial Leaders Programme",
+      "summary_method": "extractive"
+    },
     {
       "publication_date": "2026-11-30",
       "title": "Amendments to the HKSCC Operational Procedures of Hong Kong Securities Clearing Company Limited pdf",
@@ -3891,419 +4312,13 @@
       "evidence": [],
       "source_excerpt": "",
       "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "Discontinuation of the Paper Statement Service for SSA Statement Recipients pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_DPS_021_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2191,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_DPS_021_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Discontinuation of the Paper…》。正文：Clearing Participants and Custodian Participants which offer SSA with Statement Service are requested to…",
-      "key_points": [
-        "Clearing Participants and Custodian Participants which offer SSA with Statement Service are requested to notify their SSA Statement Recipients that, subject to regulatory approval, Hong Kong Securities Clearing Company Limited (“HKSCC”) is targeting to discontinue paper statements and adopt electronic statements as the default service from 1 February 2027 onwards.",
-        "SSA Statement Recipients who have not registered for the CCASS Internet System are strongly encouraged to do so before 1 February 2027.",
-        "Further details regarding the discontinuation of paper statement service will be shared in due course.",
-        "For any queries regarding the above or other matters, please call the SSA Hotline at 2979 7333.",
-        "This circular has been issued in the English language with a separate Chinese language translation."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Clearing Participants and Custodian Participants which offer SSA with Statement Service are requested to notify their SSA Statement Recipients that, subject to regulatory approval, Hong Kong Securities Clearing Company Limited (“HKSCC”) is targeting to discontinue paper statements and adopt electronic statements as the default service from 1 February 2027 onwards.",
-        "SSA Statement Recipients who have not registered for the CCASS Internet System are strongly encouraged to do so before 1 February 2027.",
-        "Further details regarding the discontinuation of paper statement service will be shared in due course."
-      ],
-      "source_excerpt": "Clearing Participants and Custodian Participants which offer SSA with Statement Service are requested to notify their SSA Statement Recipients that, subject to regulatory approval, Hong Kong Securities Clearing Company Limited (“HKSCC”) is targeting to discontinue paper statements and adopt electronic statements as the default service from 1 February 2027 onwards. SSA Statement Recipients who have registered for the CCASS Internet System can continue to access their electronic statements through the CCASS Internet System at https://ssa.ccass.com/login/ssa_start.asp following the Operating Guide For SSA .\n\nSSA Statement Recipients who have not registered for the CCASS Internet System are strongly encouraged to do so before 1 February 2027. Following the discontinuation of paper statements, SSA Statement Recipients who have not registered will no longer receive statements by mail and will not be able to access their statements electronically until registration is completed. For registration instructions, please refer to SSA Internet Registration Guide and register through the “New User Registration” option at https://ssa.ccass.com .\n\nFurther details regarding the discontinuation of paper statement service will be shared in due course.\n\nFor any queries regarding the above or other matters, please call the SSA Hotline at 2979 7333.\n\nThis circular has been issued in the English language with a separate Chinese language translation.\n\n通告 CIRCULAR\n\nRef. No.: PT/DPS/CCASS/021/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "Discontinuation of the Paper Statement Service for Investor Participants pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_DPS_020_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2007,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_DPS_020_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Discontinuation of the Paper…》。正文：Investor Participants (“IPs”) are requested to note that, subject to regulatory approval, Hong Kong…",
-      "key_points": [
-        "Investor Participants (“IPs”) are requested to note that, subject to regulatory approval, Hong Kong Securities Clearing Company Limited (“HKSCC”) is targeting to discontinue paper statements and adopt electronic statements as the default service from 1 February 2027 onwards.",
-        "IPs who have not registered for the CCASS Internet System are strongly encouraged to do so before 1 February 2027.",
-        "Further details regarding the discontinuation of paper statement service will be shared in due course.",
-        "For any queries regarding the above or other matters, please call the IP Hotline at 2979 7888.",
-        "This circular has been issued in the English language with a separate Chinese language translation."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Investor Participants (“IPs”) are requested to note that, subject to regulatory approval, Hong Kong Securities Clearing Company Limited (“HKSCC”) is targeting to discontinue paper statements and adopt electronic statements as the default service from 1 February 2027 onwards.",
-        "IPs who have not registered for the CCASS Internet System are strongly encouraged to do so before 1 February 2027.",
-        "Further details regarding the discontinuation of paper statement service will be shared in due course."
-      ],
-      "source_excerpt": "Investor Participants (“IPs”) are requested to note that, subject to regulatory approval, Hong Kong Securities Clearing Company Limited (“HKSCC”) is targeting to discontinue paper statements and adopt electronic statements as the default service from 1 February 2027 onwards. IPs who have registered as CCASS Internet System users can continue to access their electronic statements through the CCASS Internet System at https://ip.ccass.com by following the Operating Guide for Investor Participants .\n\nIPs who have not registered for the CCASS Internet System are strongly encouraged to do so before 1 February 2027. Following the discontinuation of paper statements, IPs who have not registered will no longer receive statements by mail and will not be able to access their statements electronically until registration is completed . For registration instructions, please refer to the IP Internet Registration Guide and select “New User Registration” at https://ip.ccass.com .\n\nFurther details regarding the discontinuation of paper statement service will be shared in due course.\n\nFor any queries regarding the above or other matters, please call the IP Hotline at 2979 7888.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "Submission of Deliverable FX Forward Trades via OSTTRA Connect and Incentive Program on Deliverable FX",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCO_Nov_2026_013.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1903,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCO_Nov_2026_013.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Submission of Deliverable FX…》。正文：will support the submission of Deliverable FX Forward trades to OTC Clear for central clearing.",
-      "key_points": [
-        "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that, with effect from 1 December 2026, OSTTRA Connect 1 , provided by OSTTRA Group Ltd., will support the submission of Deliverable FX Forward trades to OTC Clear for central clearing.",
-        "In connection with this enhancement, the revised Report Usage Guide have been published on the HKEX website , and ATRS Guide will be posted on the HKEX website on 1 December 2026.",
-        "In addition, OTC Clear is introducing a new incentive program on Deliverable FX (“ DFX ”) (the “ Incentive Program ”).",
-        "OTC Clear will notify Clearing Members of any changes to the Incentive Program via clearing circular.",
-        "For any enquiries, please contact the FIC Platform Development Team at 2211 6068 or email OTC_BCD@HKEX.COM.HK ."
-      ],
-      "key_dates": [
-        {
-          "date": "1 December 2026",
-          "kind": "effective",
-          "evidence": "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that, with effect from 1 December 2026, OSTTRA Connect 1 , provided by OSTTRA Group Ltd., will support the submission of Deliverable FX Forward trades to OTC Clear for central clearing."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that, with effect from 1 December 2026, OSTTRA Connect 1 , provided by OSTTRA Group Ltd., will support the submission of Deliverable FX Forward trades to OTC Clear for central clearing.",
-        "In connection with this enhancement, the revised Report Usage Guide have been published on the HKEX website , and ATRS Guide will be posted on the HKEX website on 1 December 2026.",
-        "In addition, OTC Clear is introducing a new incentive program on Deliverable FX (“ DFX ”) (the “ Incentive Program ”)."
-      ],
-      "source_excerpt": "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that, with effect from 1 December 2026, OSTTRA Connect 1 , provided by OSTTRA Group Ltd., will support the submission of Deliverable FX Forward trades to OTC Clear for central clearing. OSTTRA Connect is one of the Approved Trade Registration Systems (“ ATRS ”) designated by OTC Clear under section 3.2 of the Clearing Procedures.\n\nIn connection with this enhancement, the revised Report Usage Guide have been published on the HKEX website , and ATRS Guide will be posted on the HKEX website on 1 December 2026.\n\nIn addition, OTC Clear is introducing a new incentive program on Deliverable FX (“ DFX ”) (the “ Incentive Program ”). The Incentive Program will run from 1 December 2026 to 31 August 2027, both dates inclusive, during which registration fees will be waived for all DFX contracts, including Deliverable FX Forward and Deliverable FX Swap contracts, irrespective of the ATRS used for submission to OTC Clear.\n\nOTC Clear will notify Clearing Members of any changes to the Incentive Program via clearing circular.\n\nFor any enquiries, please contact the FIC Platform Development Team at 2211 6068 or email OTC_BCD@HKEX.COM.HK .\n\n香 港 場 外 結 算 有 限 公 司 ( 香港交易及結算所有限公司附屬公司 ) OTC CLEARING HONG KONG LIMITED (A subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: OTCO/013/2026 日期 Date: 18/11/2026\n\nEnquiry: FIC Platform Development Team (Phone: 2211 6068/ Email: OTC_BCD@HKEX.COM.HK )",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "Admission of the Shares of GaoTeng Bitcoin ETF to CCASS as a Multi-counter Eligible Security - HKD counter (Stock Code: 3556) (domain stock code) - USD counter (Stock Code: 41556) pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_410_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 5311,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_410_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Admission of the Shares of GaoTeng…》。正文：will be admitted into CCASS as a Multi-counter Eligible Security (as defined in the General Rules of…",
-      "key_points": [
-        "HKD and USD traded Shares of the GaoTeng Bitcoin ETF (collectively the “ Shares ”) will be admitted into CCASS as a Multi-counter Eligible Security (as defined in the General Rules of HKSCC) with effect from the commencement date of listing and dealing of the Shares on The Stock Exchange of Hong Kong Limited (“Exchange”), which is expected to be on 20 November 2026.",
-        "HKSCC Participants are advised to note the following arrangements in CCASS:",
-        "Accordingly, no physical deposit or withdrawal services will be provided for the Shares and any General Rules of HKSCC relating to physical deposit and withdrawal of securities will not be applicable.",
-        "Shares held in CCASS will be registered in the name of HKSCC Nominees Limited on the register of the GaoTeng Bitcoin ETF (“Register”).",
-        "HKSCC Nominees Limited shall have the legal title of all the Shares held in CCASS."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "HKD and USD traded Shares of the GaoTeng Bitcoin ETF (collectively the “ Shares ”) will be admitted into CCASS as a Multi-counter Eligible Security (as defined in the General Rules of HKSCC) with effect from the commencement date of listing and dealing of the Shares on The Stock Exchange of Hong Kong Limited (“Exchange”), which is expected to be on 20 November 2026.",
-        "HKSCC Participants are advised to note the following arrangements in CCASS:",
-        "Accordingly, no physical deposit or withdrawal services will be provided for the Shares and any General Rules of HKSCC relating to physical deposit and withdrawal of securities will not be applicable."
-      ],
-      "source_excerpt": "HKD and USD traded Shares of the GaoTeng Bitcoin ETF (collectively the “ Shares ”) will be admitted into CCASS as a Multi-counter Eligible Security (as defined in the General Rules of HKSCC) with effect from the commencement date of listing and dealing of the Shares on The Stock Exchange of Hong Kong Limited (“Exchange”), which is expected to be on 20 November 2026. The stock code of the HKD trading counters (Stock Code: 3556) will be used as the domain stock code for recording the activities and holdings in relation to such Multi-counter Eligible Security in CCASS with details as below:\n\nHKSCC Participants are advised to note the following arrangements in CCASS:\n\nAll Shares are issued in uncertificated form. Accordingly, no physical deposit or withdrawal services will be provided for the Shares and any General Rules of HKSCC relating to physical deposit and withdrawal of securities will not be applicable.\n\nShares held in CCASS will be registered in the name of HKSCC Nominees Limited on the register of the GaoTeng Bitcoin ETF (“Register”). The Register is the evidence of ownership of Shares.\n\nHKSCC Nominees Limited shall have the legal title of all the Shares held in CCASS. Save as otherwise provided in the General Rules of HKSCC, HKSCC has no proprietary interests in the Shares to the extent that they are credited to the stock accounts of CCASS Participants.\n\n通告 CIRCULAR\n\nCounter Stock Code Stock Short Name HKD 3556 GT BTC USD 41556 GT BTC-U\n\n1.\n\n編號 Ref.\n\n日期 Date: 18/11/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "Rollout of Client Buffer Service and other Non-cash Collateral Enhancement",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCO_Nov_2026_.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2591,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCO_Nov_2026_.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Rollout of Client Buffer Service…》。正文：OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce the rollout of client buffer…",
-      "key_points": [
-        "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce the rollout of client buffer service and the non-cash collateral withdrawal enhancement, as detailed below:",
-        "Client Buffer Service The client buffer service is an optional service that allows Clearing Members (“ CMs ”) acting as clearing brokers (“ CBs ”) to designate a client buffer supported by Additional Margin (“ AM ”) posted at the house level to facilitate the registration of new client trades where there is insufficient margin in the relevant Client Collateral Accounts.",
-        "Interested CMs can submit a completed “Client Position Buffer Form” available on HKEX website .",
-        "Non-cash Collateral Withdrawal Enhancement OTC Clear is introducing a same value date settlement service for non-cash collateral withdrawals.",
-        "Both the client buffer service and the non-cash collateral withdrawal enhancement will take effect on 23 November 2026."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce the rollout of client buffer service and the non-cash collateral withdrawal enhancement, as detailed below:",
-        "Client Buffer Service The client buffer service is an optional service that allows Clearing Members (“ CMs ”) acting as clearing brokers (“ CBs ”) to designate a client buffer supported by Additional Margin (“ AM ”) posted at the house level to facilitate the registration of new client trades where there is insufficient margin in the relevant Client Collateral Accounts.",
-        "Interested CMs can submit a completed “Client Position Buffer Form” available on HKEX website ."
-      ],
-      "source_excerpt": "OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce the rollout of client buffer service and the non-cash collateral withdrawal enhancement, as detailed below:\n\nClient Buffer Service The client buffer service is an optional service that allows Clearing Members (“ CMs ”) acting as clearing brokers (“ CBs ”) to designate a client buffer supported by Additional Margin (“ AM ”) posted at the house level to facilitate the registration of new client trades where there is insufficient margin in the relevant Client Collateral Accounts. By reducing client trade rejections caused by insufficient margin balances in Client Collateral Accounts, the service can improve CBs’ operational efficiency and enable them to provide better clearing services to their clients.\n\nInterested CMs can submit a completed “Client Position Buffer Form” available on HKEX website . Furthermore, OASIS reports have been enhanced to cater for the client buffer service. For details, please refer to Appendix 1 for the enhancement to OASIS reports relating to the client buffer service.\n\nNon-cash Collateral Withdrawal Enhancement OTC Clear is introducing a same value date settlement service for non-cash collateral withdrawals. CMs may opt for Day T+0 or Day T+1 settlement on a per-request basis. CMs that continue to opt for Day T+1 settlement will not be affected.\n\nBoth the client buffer service and the non-cash collateral withdrawal enhancement will take effect on 23 November 2026.\n\n通告 CIRCULAR",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "Government welcomes passage of Banking Legislation (Miscellaneous Amendments) Bill 2026",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261118-4/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 2826,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261118-4/",
-      "regulatory_domain": "prudential",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Government welcomes passage of…》。正文：will enable Hong Kong’s banking legislation to keep abreast of the times, better cater for the future…",
-      "key_points": [
-        "This will enable Hong Kong’s banking legislation to keep abreast of the times, better cater for the future development needs of the banking industry, and further align with the regulatory regimes of other major international financial centres.",
-        "The Banking Legislation (Miscellaneous Amendments) Ordinance 2026 (Amendment Ordinance) has fully taken into account the operation and regulatory environment of the banking industry in Hong Kong, and has made reference to relevant international standards and practices.",
-        "We will continue to work closely with the banking industry to build resilient underpinning, uphold stable structures, enhance robust capabilities, and keep risks manageable, so as to jointly consolidate and enhance Hong Kong’s international competitive advantages.”",
-        "The Chief Executive of the Hong Kong Monetary Authority, Mr Eddie Yue, said, “A modernised Banking Ordinance is an important prerequisite for a sound and resilient banking system and provides an enabling environment for business development.",
-        "The Amendment Ordinance will come into operation in phases starting from 1 January 2027."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "This will enable Hong Kong’s banking legislation to keep abreast of the times, better cater for the future development needs of the banking industry, and further align with the regulatory regimes of other major international financial centres.",
-        "The Banking Legislation (Miscellaneous Amendments) Ordinance 2026 (Amendment Ordinance) has fully taken into account the operation and regulatory environment of the banking industry in Hong Kong, and has made reference to relevant international standards and practices.",
-        "We will continue to work closely with the banking industry to build resilient underpinning, uphold stable structures, enhance robust capabilities, and keep risks manageable, so as to jointly consolidate and enhance Hong Kong’s international competitive advantages.”"
-      ],
-      "source_excerpt": "The Government welcomed the passage of the Banking Legislation (Miscellaneous Amendments) Bill 2026 by the Legislative Council today (18 November). This will enable Hong Kong’s banking legislation to keep abreast of the times, better cater for the future development needs of the banking industry, and further align with the regulatory regimes of other major international financial centres.\n\nThe Banking Legislation (Miscellaneous Amendments) Ordinance 2026 (Amendment Ordinance) has fully taken into account the operation and regulatory environment of the banking industry in Hong Kong, and has made reference to relevant international standards and practices. The Amendment Ordinance amends the Banking Ordinance in the following areas: (i) regulation of bank holding companies; (ii) engagement of skilled persons for supervisory purposes; (iii) modernisation of enforcement provisions; (iv) simplification of the current three-tier banking system into a two-tier system; and (v) technical amendments to reduce compliance burden and enhance regulatory clarity and effectiveness. The Amendment Ordinance also makes amendments to The Hong Kong Association of Banks Ordinance and the Financial Institutions (Resolution) Ordinance for enhancing operational efficiency and flexibility.\n\nThe Amendment Ordinance will come into operation in phases starting from 1 January 2027.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-18",
-      "title": "HKMC Announces Successful Pricing of HK$22.5 Billion Multi-Currency Public Benchmark Bonds",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261118-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 2416,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261118-3/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《HKMC Announces Successful Pricing…》。正文：announced today (18 November) the successful pricing of multi-currency public benchmark bonds…",
-      "key_points": [
-        "The Hong Kong Mortgage Corporation Limited (HKMC) announced today (18 November) the successful pricing of multi-currency public benchmark bonds totalling HK$22.5 billion (or US$2.87 billion equivalent) (Issuance) under its US$30 billion Medium Term Note Programme.",
-        "The list of participating financial institutions is set out in the Annex."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Hong Kong Mortgage Corporation Limited (HKMC) announced today (18 November) the successful pricing of multi-currency public benchmark bonds totalling HK$22.5 billion (or US$2.87 billion equivalent) (Issuance) under its US$30 billion Medium Term Note Programme.",
-        "The list of participating financial institutions is set out in the Annex."
-      ],
-      "source_excerpt": "The Hong Kong Mortgage Corporation Limited (HKMC) announced today (18 November) the successful pricing of multi-currency public benchmark bonds totalling HK$22.5 billion (or US$2.87 billion equivalent) (Issuance) under its US$30 billion Medium Term Note Programme.\n\nThe HKMC expresses its sincere gratitude to the Joint Global Coordinators, Joint Bookrunners and Joint Lead Managers, comprising a total of 30 local and international financial institutions, for their professional advice and tremendous support in ensuring the success of the Issuance. The list of participating financial institutions is set out in the Annex.\n\nDespite volatile interest rate and market conditions, the transaction was successfully book-built and priced in Hong Kong on 17 November 2026. The HKMC adopted a prudent prefunding strategy and maintained proactive communication with both local and international investors to effectively meet its funding needs and advance its core missions.\n\nThe multi-currency benchmark bond issuance with three tranches comprises HK$8 billion 3-year, CNH 5 billion 2-year and US$1.1 billion 5-year bonds.\n\nThe Issuance attracted strong demand from a diverse group of high-quality local, Southbound Bond Connect and international institutional investors.\n\nThese included central banks, insurance companies, asset management companies, commercial banks and private banks.\n\n18 November 2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-17",
-      "title": "Display of Adjusted Previous Closing Price of FAR International Holdings Group Company Limited (stock code 2516) on OTP-C for its 2-for-5 Rights Issue on Ex-Rights Date, 19 November 2026 pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026187_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 3656,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026187_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will be marked “ex - rights” on 19 November 2026, the Ex-Rights Date.",
-      "key_points": [
-        "Pursuant to the rights issue timetable issued by FAR International Holdings Group Company Limited (“ FAR International ”), FAR International ’s shares (stock code 2516 ) will be marked “ex - rights” on 19 November 2026, the Ex-Rights Date.",
-        "HK$0.20 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 2 rights shares Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 5 shares",
-        "Note: Price adjustment for rights issue will not be made and the previous closing price will remain unchanged on ex-rights date when the subscription price is higher than the closing price of the shares on the last cum-rights trading day.",
-        "For illustration purpose, depending on FAR International’s closing price on 18 November 2026, the Exchange shall base on the above standard formula for rights issue generally to calculate and display the Adjusted Previous Closing Price on FAR International’s OTP - C stock page on 19 November 2026 as follows: -",
-        "Shareholders, investors and market participants should read the FAR International ’s announcements and prospectus documents in full including the terms and conditions of the rights issue of FAR International in dealing with FAR International ’s shares."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the rights issue timetable issued by FAR International Holdings Group Company Limited (“ FAR International ”), FAR International ’s shares (stock code 2516 ) will be marked “ex - rights” on 19 November 2026, the Ex-Rights Date.",
-        "HK$0.20 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 2 rights shares Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 5 shares",
-        "Note: Price adjustment for rights issue will not be made and the previous closing price will remain unchanged on ex-rights date when the subscription price is higher than the closing price of the shares on the last cum-rights trading day."
-      ],
-      "source_excerpt": "Pursuant to the rights issue timetable issued by FAR International Holdings Group Company Limited (“ FAR International ”), FAR International ’s shares (stock code 2516 ) will be marked “ex - rights” on 19 November 2026, the Ex-Rights Date. Shareholders, investors and market participants should read the FAR International ’s announcements and prospectus documents in full including the terms and conditions of the rights issue of FAR International in dealing with FAR International ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for ex-rights issue and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of FAR International ’ s OTP-C stock page on 19 November 2026, the Ex-Rights Date. The unadjusted previous closing price will instead be displayed in the free text field. Calculation of the Adjusted Previous Closing Price will be based on FAR International ’s closing price on 18 November 2026 (i.e. last cum-rights trading day) and by using the following standard adjustment formula for rights issue generally.\n\nwhere: S = Subscription price per rights share, i.e. HK$0.20 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 2 rights shares Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 5 shares\n\n通告 CIRCULAR",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-17",
-      "title": "Display of Previous Closing Price of China Travel International Investment Hong Kong Limited (stock code 308) on OTP-C for its conditional special dividend by way of a distribution in specie of 1 share of CTG Hongkong and Macao Culture and Tourism Holding Limited for 4 shares held on Ex-All Date, 18 November 2026 pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026186_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2263,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026186_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Display of Previous Closing Price…》。正文：announced a spin -off proposal for a separate listing of CTG Hongkong and Macao Culture and Tourism…",
-      "key_points": [
-        "China Travel International Investment Hong Kong Limited (“China Travel”) announced a spin -off proposal for a separate listing of CTG Hongkong and Macao Culture and Tourism Holding Limited (“CTG HKM”) (the “Proposed Spin - Off”).",
-        "Qualifying shareholders will be entitled to receive 1 CTG HKM ’ s share for every 4 China Travel ’ s shares (the “Distribution”).",
-        "According to the timetable for the Distribution, China Travel ’s shares (stock code 308 ) will be marked “ex - all” on 18 November 2026, the Ex-All Date.",
-        "Given that the exact value of the shares of CTG HKM is not known , the Exchange will display “N/A” in the “PRV CLOSE” field of China Travel ’s OTP -C stock page on 18 November 2026, the Ex-All Date in accordance with the OTP-C standard practice.",
-        "The unadjusted previous closing price will be displayed in the free text field."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "China Travel International Investment Hong Kong Limited (“China Travel”) announced a spin -off proposal for a separate listing of CTG Hongkong and Macao Culture and Tourism Holding Limited (“CTG HKM”) (the “Proposed Spin - Off”).",
-        "Qualifying shareholders will be entitled to receive 1 CTG HKM ’ s share for every 4 China Travel ’ s shares (the “Distribution”).",
-        "According to the timetable for the Distribution, China Travel ’s shares (stock code 308 ) will be marked “ex - all” on 18 November 2026, the Ex-All Date."
-      ],
-      "source_excerpt": "China Travel International Investment Hong Kong Limited (“China Travel”) announced a spin -off proposal for a separate listing of CTG Hongkong and Macao Culture and Tourism Holding Limited (“CTG HKM”) (the “Proposed Spin - Off”). Qualifying shareholders will be entitled to receive 1 CTG HKM ’ s share for every 4 China Travel ’ s shares (the “Distribution”). According to the timetable for the Distribution, China Travel ’s shares (stock code 308 ) will be marked “ex - all” on 18 November 2026, the Ex-All Date. Given that the exact value of the shares of CTG HKM is not known , the Exchange will display “N/A” in the “PRV CLOSE” field of China Travel ’s OTP -C stock page on 18 November 2026, the Ex-All Date in accordance with the OTP-C standard practice. The unadjusted previous closing price will be displayed in the free text field. Shareholders, investors and market participants should read the announcements and circulars issued by China Travel in full including the terms and conditions of the Proposed Spin-Off and the Distribution in dealing with China Travel ’s shares. If they are in doubt, they should consult their professional adviser(s ).\n\n(GS/tc)\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n香港聯合交易所有限公司竭力確保其提供之資料準確可靠，惟不保證該等資料絕對正確，亦不對由於任何資料不確或遺漏所引之損失或損 害負上責任 ( 不論是民事侵權行為責任或合約責任或其他 ) 。\n\nFOR REFERENCE ONLY\n\nEnquiry Tel : Ms.\n\nWilson Chan (Tel: 2211 6934)",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-17",
-      "title": "Report on “From Assistance to Autonomy: A.I. Adoption, Governance, and Compliance in Hong Kong’s Financial Services Industry”",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261117-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 3799,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261117-3/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Report on “From Assistance to…》。正文：published in 2025,1 provides an updated overview of the Generative A.I. (GenA.I.) landscape and explores…",
-      "key_points": [
-        "The report, building on the HKIMR’s prior study published in 2025,1 provides an updated overview of the Generative A.I. (GenA.I.) landscape and explores agentic A.I. developments in Hong Kong’s financial services industry.",
-        "The report underscores sustained momentum for GenA.I. adoption in Hong Kong’s financial services industry, with current or planned adoption reaching 90%, up from 75% in 2025.2 Meanwhile, agentic A.I. adoption is growing, with 13% of financial institutions having already implemented and 56% planning to implement the technology.",
-        "Within the regulatory compliance space, 86% of the surveyed financial institutions have adopted or plan to adopt GenA.I. solutions, and over 70% expressed interest in exploring the use of agentic A.I. over the next three to five years.",
-        "We hope that the findings of this report will help better inform the everchanging landscape of GenA.I. and agentic A.I. in the financial services industry, and contribute meaningfully to shaping actionable plans for A.I. adoption, governance, and compliance.”",
-        "The AoF is set up with full collaboration amongst the Hong Kong Monetary Authority, the Securities and Futures Commission, the Insurance Authority and the Mandatory Provident Fund Schemes Authority."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The report, building on the HKIMR’s prior study published in 2025,1 provides an updated overview of the Generative A.I. (GenA.I.) landscape and explores agentic A.I. developments in Hong Kong’s financial services industry.",
-        "The report underscores sustained momentum for GenA.I. adoption in Hong Kong’s financial services industry, with current or planned adoption reaching 90%, up from 75% in 2025.2 Meanwhile, agentic A.I. adoption is growing, with 13% of financial institutions having already implemented and 56% planning to implement the technology.",
-        "Within the regulatory compliance space, 86% of the surveyed financial institutions have adopted or plan to adopt GenA.I. solutions, and over 70% expressed interest in exploring the use of agentic A.I. over the next three to five years."
-      ],
-      "source_excerpt": "The report, building on the HKIMR’s prior study published in 2025,1 provides an updated overview of the Generative A.I. (GenA.I.) landscape and explores agentic A.I. developments in Hong Kong’s financial services industry. It places particular emphasis on the application of A.I. in regulatory compliance. The report draws on comprehensive insights from a survey and in-depth interviews commissioned by the HKIMR, conducted between January and July 2026 with financial institutions and technology and Regtech service providers.\n\nThe report underscores sustained momentum for GenA.I. adoption in Hong Kong’s financial services industry, with current or planned adoption reaching 90%, up from 75% in 2025.2 Meanwhile, agentic A.I. adoption is growing, with 13% of financial institutions having already implemented and 56% planning to implement the technology. Looking ahead, over half of the surveyed financial institutions would prioritise GenA.I. and explore agentic A.I., while some others indicated a balanced approach between the two.\n\nWithin the regulatory compliance space, 86% of the surveyed financial institutions have adopted or plan to adopt GenA.I. solutions, and over 70% expressed interest in exploring the use of agentic A.I. over the next three to five years.\n\nThere are still challenges hindering the further adoption of GenA.I. and agentic A.I., such as concerns regarding explainability and security.\n\nThe report is available on the AoF/HKIMR website.\n\nHong Kong Academy of Finance",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-17",
-      "title": "Margin Rates pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_303_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1027,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_303_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Margin Rates》；对象：Exchange Participants。正文：determined that, with effect from the commencement of trading on 19 November 2026 (including the…",
-      "key_points": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 19 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised.",
-        "• MSCI Taiwan (USD) Index • MSCI Taiwan Net Total Return (USD) Index",
-        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients.",
-        "The details of the revised margin levels can be found here .",
-        "Exchange Participants should set their margin requirements according to each client’s individual circumstances."
-      ],
-      "key_dates": [
-        {
-          "date": "19 November 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 19 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised."
-        }
-      ],
-      "affected_parties": [
-        "Exchange Participants"
-      ],
-      "evidence": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 19 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised.",
-        "• MSCI Taiwan (USD) Index • MSCI Taiwan Net Total Return (USD) Index",
-        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients."
-      ],
-      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 19 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised. The details of the revised margin levels can be found here .\n\n• MSCI Taiwan (USD) Index • MSCI Taiwan Net Total Return (USD) Index\n\nPlease be reminded that minimum margin rates are for your firm’s financially strongest clients. Exchange Participants should set their margin requirements according to each client’s individual circumstances.\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Margin Rates Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/303/2026 日期 Date: 17/11/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-17",
-      "title": "Discontinuation of the Eligibility of CCASS Stocks pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_407_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1384,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_407_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Participants are therefore requested to note the following CCASS arrangements.…",
-      "key_points": [
-        "With effect from the below-mentioned effective dates, the following securities will cease to be",
-        "Participants are therefore requested to note the following CCASS arrangements.",
-        "Effective Date for Discontinuing Eligibility in CCASS Note 2",
-        "For more details, please refer to the announcement of the company on HKEXnews website.",
-        "Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "With effect from the below-mentioned effective dates, the following securities will cease to be",
-        "Participants are therefore requested to note the following CCASS arrangements.",
-        "Effective Date for Discontinuing Eligibility in CCASS Note 2"
-      ],
-      "source_excerpt": "With effect from the below-mentioned effective dates, the following securities will cease to be\n\nKong Limited. Participants are therefore requested to note the following CCASS arrangements.\n\nEffective Date for Discontinuing Eligibility in CCASS Note 2\n\n1. For more details, please refer to the announcement of the company on HKEXnews website.\n\n2. Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks Enquiry: Hotline at 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nEligible Securities in CCASS following the withdrawal of listing on The Stock Exchange of Hong\n\nStock Name Stock Code Last Dealing Date\n\nLast Settlement Date for Settlement Instructions Expiry Date\n\nProvisional Allotment Letters relating to Nil-paid Rights\n\nGrand Ocean Advanced Resources Company Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2981 18/11/2026 23/11/2026 N/A 24/11/2026\n\nS tanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n編號 Ref. No.: PT/NIS/CCASS/407/2026\n\n日期 Date: 17/11/2026",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 11,
-    "succeeded": 9,
-    "failed": 2,
+    "attempted": 12,
+    "succeeded": 12,
+    "failed": 0,
     "pending": 0
   }
 }
