@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-04T07:55:25.867Z",
+  "generated_at": "2026-12-04T20:49:25.451Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 7600,
+  "duration_ms": 9963,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4202,
+      "duration_ms": 4887,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 1955,
+      "duration_ms": 3455,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 1915,
+      "duration_ms": 4240,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4195,
+      "duration_ms": 6304,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2079,
+      "duration_ms": 4682,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3567,
+      "duration_ms": 3566,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 2634,
+      "duration_ms": 4784,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1912,
+      "duration_ms": 1655,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 3076,
+      "duration_ms": 2546,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 3074,
-      "count": 1
+      "duration_ms": 2545,
+      "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 3074,
+      "duration_ms": 2545,
       "count": 4
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 3074,
+      "duration_ms": 2545,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 3074,
+      "duration_ms": 2545,
       "count": 6
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 3074,
+      "duration_ms": 2545,
       "count": 5
     }
   ],
@@ -197,6 +197,263 @@
       "title": "SFC and HKMA joint product survey 2026",
       "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261202-1-EN",
       "reference": "20261202-1-EN",
+      "document_type": "CIR - Circular",
+      "source_id": "HKMA-CIRCULARS",
+      "source_label": "HKMA Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "regulatory_circular",
+      "impact_status": "potential_impact",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Celebrating 10 Years of Shenzhen-Hong Kong Stock Connect",
+      "official_url": "https://www.hkex.com.hk/News/News-Release/2026/261204news?sc_lang=en",
+      "source_id": "HKEX-CORP-NEWS",
+      "source_label": "HKEX Corporate News Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "corporate_news",
+      "impact_status": "no_clear_impact",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Update of PC-SPAN Organisation Master File pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_DCRC_327_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 2526,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_DCRC_327_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Update of PC-SPAN Organisation…》。正文：Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and…",
+      "key_points": [
+        "Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.",
+        "Subject: Update of PC-SPAN Organisation Master File Enquiry: 2211-6901 Reference is made to the circular (Ref: MO/DT/245/26 ) dated 27 November 2026 regarding the capital adjustment of MGM China Holdings Limited Options Contracts on 7 December 2026.",
+        "The file available on the CME website is maintained by the CME.",
+        "Participants should use this alternative only as a last resort to avoid potential human errors during the manual process.",
+        "Should Participants choose to update the Organisation Master File via alternatives 2 and 3, you are strongly advised to ensure the accuracy of the Organisation Master File before any margin calculations by checking it against the one available on the HKEX website which is accessible through the hyperlink provided in alternative 1 above."
+      ],
+      "key_dates": [
+        {
+          "date": "7 December 2026",
+          "kind": "deadline",
+          "evidence": "For Participants planning to use the PC-SPAN i for calculating the margin requirements of these contracts, please be reminded that the Organisation Master File would need to be updated on or before 7 December 2026 ."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.",
+        "Subject: Update of PC-SPAN Organisation Master File Enquiry: 2211-6901 Reference is made to the circular (Ref: MO/DT/245/26 ) dated 27 November 2026 regarding the capital adjustment of MGM China Holdings Limited Options Contracts on 7 December 2026.",
+        "The file available on the CME website is maintained by the CME."
+      ],
+      "source_excerpt": "香港交易及結算所有限公司是《證券及期貨條例》所述的認可控制人，亦為香港聯合交易所有限公司、香港期貨交易所有限公司、 香 港 中 央 結 算 有 限 公 司 、 香 港 聯 合 交 易 所 期 權 結 算 所 有 限 公 司 、 香 港 期 貨 結 算 有 限 公 司 及 香 港 場 外 結 算 有 限 公 司 的 控 制 人 。 Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.\n\nSubject: Update of PC-SPAN Organisation Master File Enquiry: 2211-6901 Reference is made to the circular (Ref: MO/DT/245/26 ) dated 27 November 2026 regarding the capital adjustment of MGM China Holdings Limited Options Contracts on 7 December 2026. For Participants planning to use the PC-SPAN i for calculating the margin requirements of these contracts, please be reminded that the Organisation Master File would need to be updated on or before 7 December 2026 . Participants may choose to update the Organisation Master File via one of the following alternatives:\n\n2. Replace the existing Organisation Master File with the one posted on the Chicago Mercantile Exchange (CME) website. The file available on the CME website is maintained by the CME. Please refer to advisory notices published by the CME from time to time for the update time of the file; or\n\n通告 CIRCULAR\n\n1.\n\n3. Manual input via the PC-SPAN interface.\n\n編號 Ref. No.: ORM/CRC/327/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Stock Admission - New Listing of Securities pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_431_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1610,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_431_2026.pdf",
+      "regulatory_domain": "listing_rules",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Stock Admission - New Listing of…》。正文：The following securities have been approved for admission into CCASS for clearing, settlement,",
+      "key_points": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty",
+        "case such trades will be settled on a trade-for-trade (TFT) basis.",
+        "Effective Date for Settlement (Exchange trades) and Deposits Note 2"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty"
+      ],
+      "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nOrdinary Shares\n\nHefei Kuxin Microelectronics Co., Ltd. 977 50 07/12/2026 08/12/2026\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational\n\nProcedures.\n\n編號 Ref. No.: PT/NIS/CCASS/431/2026\n\n日期 Date: 04/12/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n1.\n\n2. Tentative listing date of the securities on The Stock Exchange of Hong Kong Limited (the \"Exchange\").",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Inter-commodity Spread pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_326_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 849,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_326_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Inter-commodity Spread》。正文：determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory…",
+      "key_points": [
+        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised.",
+        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng China Enterprises Index Products"
+      ],
+      "key_dates": [
+        {
+          "date": "8 December 2026",
+          "kind": "effective",
+          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised.",
+        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng China Enterprises Index Products"
+      ],
+      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised. The details can be found here .\n\n• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng China Enterprises Index Products\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Inter-commodity Spread Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/326/2026 日期 Date: 04/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Comparative Table of Strike Prices of MGM China Holdings Limited Stock Option Contracts pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_251_26_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3153,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_251_26_e.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Comparative Table of Strike Prices…》；对象：the same exercise prices for。正文：Reference is made to the circular dated 27 November 2026 (Ref.",
+      "key_points": [
+        "Reference is made to the circular dated 27 November 2026 (Ref.",
+        "A comparative table of the strike prices of MGM Stock Options before and after the capital adjustments is provided for reference.",
+        "Please refer to the following link for HKEX privacy policy statement: General Privacy Notice",
+        "* Applicable to the same exercise prices for all contract months",
+        "#The adjustments are made according to the following adjustment formulae:"
+      ],
+      "key_dates": [],
+      "affected_parties": [
+        "the same exercise prices for all contract months"
+      ],
+      "evidence": [
+        "Reference is made to the circular dated 27 November 2026 (Ref.",
+        "A comparative table of the strike prices of MGM Stock Options before and after the capital adjustments is provided for reference.",
+        "Please refer to the following link for HKEX privacy policy statement: General Privacy Notice"
+      ],
+      "source_excerpt": "Reference is made to the circular dated 27 November 2026 (Ref. No.: MO/DT/245/26) relating to the capital adjustment of MGM China Holdings Limited (“MGM China”) stock option contracts under trading symbol of MGM for Special Dividend of HKD 0.722 per share with ex-date on 7 December 2026.\n\nA comparative table of the strike prices of MGM Stock Options before and after the capital adjustments is provided for reference.\n\n1 All calls to the HKATS hotline would be recorded. Please refer to the following link for HKEX privacy policy statement: General Privacy Notice\n\n* Applicable to the same exercise prices for all contract months\n\n#The adjustments are made according to the following adjustment formulae:\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Comparative Table of Strike Prices of MGM China Holdings Limited Stock Option Contracts Enquiry: HKATS Hotline 1 Tel: 2211-6360\n\nClosing Price of MGM China on 4 Decmeber 2026 : HK$ 10.010\n\nAdjustment Ratio #: 0.9279 (rounded to 4 decimal places)\n\n編號 Ref No: MO/DT/251/26 日期 Date: 04/12/2026\n\nComparative Table of the Strike Prices of MGM Stock Options\n\nAmanda Ng Senior Vice President Trading Department Operations Division\n\nThis circular has been issued in the English language with a separate Chinese language translation.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Latest Updates on Arrangement in HKEX Orion Market Data Platform - Derivatives Market (OMD-D) for the Orion Derivatives Platform Migration",
+      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-04%20Latest%20Updates%20on%20Arrangement%20in%20OMD-D%20for%20the%20Orion%20Derivatives%20Platform%20Migration.pdf",
+      "reference": "MDD/26/739",
+      "source_id": "HKEX-MARKET-DATA-NOTICES",
+      "source_label": "HKEX Market Data Client Notices",
+      "detection": "new_official_publication",
+      "source_text_chars": 6590,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-04%20Latest%20Updates%20on%20Arrangement%20in%20OMD-D%20for%20the%20Orion%20Derivatives%20Platform%20Migration.pdf",
+      "regulatory_domain": "market_infrastructure",
+      "change_type": "official_notice",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Latest Updates on Arrangement in…》；对象：Derivatives Market Data。正文：With reference to our client notices issued on 16 September 2025 (Our Ref:…",
+      "key_points": [
+        "With reference to our client notices issued on 16 September 2025 (Our Ref: MDD/25/490 ), 11 February 2026 (Our Ref: MDD/26/082 ), 28 April 2026 (Our Ref: MDD/26/200 ) and 10 August 2026 (Our Ref: MDD/26/441 ) regarding the arrangement in OMD-D for the Orion Derivatives Platform (“ODP”) migration, the latest updates on the technical documents and ODP migration implementation schedule are provided as follows:",
+        "In view of more information becoming available and the latest changes in the technical design of the ODP, the OMD-D Interface Specification, OMD-D Developers Guide and OMD-D Connectivity Guide designed for the ODP Migration have been further updated.",
+        "S ome high-level changes in each OMD-D technical document are provided in the table below for your easy reference.",
+        "Remove the OMD-D connectivity information for Partition 3 – 6 channels in ODP-TR External Testing Environment 2 due to only two ODP-TR matching engines are available",
+        "The tentative OMD-D implementation schedule for the ODP migration is set out as follows:"
+      ],
+      "key_dates": [
+        {
+          "date": "31 January 2027",
+          "kind": "deadline",
+          "evidence": "Please assess your system development status and submit your declaration by completing Online OMD- D Readiness Survey on or before 31 January 2027 ."
+        }
+      ],
+      "affected_parties": [
+        "Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)"
+      ],
+      "evidence": [
+        "With reference to our client notices issued on 16 September 2025 (Our Ref: MDD/25/490 ), 11 February 2026 (Our Ref: MDD/26/082 ), 28 April 2026 (Our Ref: MDD/26/200 ) and 10 August 2026 (Our Ref: MDD/26/441 ) regarding the arrangement in OMD-D for the Orion Derivatives Platform (“ODP”) migration, the latest updates on the technical documents and ODP migration implementation schedule are provided as follows:",
+        "In view of more information becoming available and the latest changes in the technical design of the ODP, the OMD-D Interface Specification, OMD-D Developers Guide and OMD-D Connectivity Guide designed for the ODP Migration have been further updated.",
+        "S ome high-level changes in each OMD-D technical document are provided in the table below for your easy reference."
+      ],
+      "source_excerpt": "With reference to our client notices issued on 16 September 2025 (Our Ref: MDD/25/490 ), 11 February 2026 (Our Ref: MDD/26/082 ), 28 April 2026 (Our Ref: MDD/26/200 ) and 10 August 2026 (Our Ref: MDD/26/441 ) regarding the arrangement in OMD-D for the Orion Derivatives Platform (“ODP”) migration, the latest updates on the technical documents and ODP migration implementation schedule are provided as follows:\n\nIn view of more information becoming available and the latest changes in the technical design of the ODP, the OMD-D Interface Specification, OMD-D Developers Guide and OMD-D Connectivity Guide designed for the ODP Migration have been further updated. All document changes are summarised in the change history and highlighted with “|” on the left margin in the documents .\n\nS ome high-level changes in each OMD-D technical document are provided in the table below for your easy reference.\n\nRemove the OMD-D connectivity information for Partition 3 – 6 channels in ODP-TR External Testing Environment 2 due to only two ODP-TR matching engines are available\n\nThe tentative OMD-D implementation schedule for the ODP migration is set out as follows:\n\nPlease assess your system development status and submit your declaration by completing Online OMD- D Readiness Survey on or before 31 January 2027 .\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\nTechnical Documents Updates",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Record of Discussion of the Meeting of the Exchange Fund Advisory Committee Currency Board Sub-Committee held on 26 October 2026",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261204-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 4619,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261204-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Record of Discussion of the…》。正文：The Report on Currency Board Operations for the review period is at Annex.",
+      "key_points": [
+        "The Report on Currency Board Operations for the review period is at Annex."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Report on Currency Board Operations for the review period is at Annex."
+      ],
+      "source_excerpt": "The Report on Currency Board Operations for the review period is at Annex.\n\n(Approved for Issue by the Exchange Fund Advisory Committee on 30 November 2026)\n\nReport on Currency Board Operations (23 June 2026 – 14 October 2026)\n\nThe Currency Board Sub-Committee noted that Hong Kong dollar (HKD) traded within a range of 7.8370 – 7.8481 against the US dollar (USD) during the review period. The HKD was soft but remained broadly stable. Its movements were largely driven by net inflows in the Southbound Stock Connect, countered by selling flows from the repatriation of dividends received by southbound investors as well as the repatriation of proceeds from initial public offerings and private placements. While HKD interbank rates (HIBORs) generally tracked their USD counterparts under the Linked Exchange Rate System, they were also influenced by the local supply and demand of HKD funding. The overnight HIBOR recorded occasional upticks amid capital market activities and month-end funding demands, while HIBORs at longer tenors remained broadly stable during the review period. The Convertibility Undertakings were not triggered and the Aggregate Balance was stable at around HK$54 billion. No abnormality was noted in the usage of the Discount Window. Overall, the HKD exchange and interbank markets continued to trade in a smooth and orderly manner.\n\nThe Sub-Committee noted that the Monetary Base increased to HK$2,087.58 billion at the end of the review period.\n\n4 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Circular on Adoption of “iAM Smart” Step-up Authentication",
+      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261204-4-EN",
+      "reference": "20261204-4-EN",
       "document_type": "CIR - Circular",
       "source_id": "HKMA-CIRCULARS",
       "source_label": "HKMA Circulars",
@@ -3990,308 +4247,13 @@
       ],
       "source_excerpt": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels of the following Futures Contract will be revised. The details of the revised margin levels can be found here .\n\n• Tencent Holdings Limited\n\nPlease be reminded that minimum margin rates are for your firm’s financially strongest clients. Exchange Participants should set their margin requirements according to each client’s individual circumstances.\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Margin Rates Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/305/2026 日期 Date: 20/11/2026",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Installation of Google Chrome Browser for VaR Online pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CCRC_306_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1909,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CCRC_306_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Installation of Google Chrome…》。正文：Reference is made to the circular dated 26 October 2026 (Ref.",
-      "key_points": [
-        "Reference is made to the circular dated 26 October 2026 (Ref.",
-        "Although Google provides new Chrome browser versions from time to time, CPs are strongly recommended to install the Specified Version at their PCs for VaR Online.",
-        "CPs are highly recommended to coordinate with their IT teams and/or system vendors for necessary preparation.",
-        "This circular has been issued in the English language with a separate Chinese language translation.",
-        "Clearing Participants (“CPs”) can install the Google Chrome browser version 157.0.8103.39 (“the Specified Version”) to their VaR Online starting from Friday, 27 November 2026."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Reference is made to the circular dated 26 October 2026 (Ref.",
-        "Although Google provides new Chrome browser versions from time to time, CPs are strongly recommended to install the Specified Version at their PCs for VaR Online.",
-        "CPs are highly recommended to coordinate with their IT teams and/or system vendors for necessary preparation."
-      ],
-      "source_excerpt": "Reference is made to the circular dated 26 October 2026 (Ref. No: ORM/CRC/273/2026 ) in relation to the download and upgrade of Google Chrome browser version for VaR Online. Clearing Participants (“CPs”) can install the Google Chrome browser version 157.0.8103.39 (“the Specified Version”) to their VaR Online starting from Friday, 27 November 2026.\n\nAlthough Google provides new Chrome browser versions from time to time, CPs are strongly recommended to install the Specified Version at their PCs for VaR Online. HKEX will only base on the Specified Version for trouble shooting for any VaR Online related issue. Notwithstanding CPs are still able to connect to VaR Online using the older version (i.e. version 148.0.7778.97 ) if they are not able to install the Specified Version as scheduled. Please note that HKEX’s trouble shooting services may not be a full functional support if CP is using Chrome browser versions other than the Specified Version.\n\nCPs are highly recommended to coordinate with their IT teams and/or system vendors for necessary preparation. For any enquiries, please contact the CCASS hotline at 2979 7111 or email to clearingPS@hkex.com.hk .\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Introduction of New Graphical User Interface on Orion Cash Platform and Updates on the Implementation of New Clearing Services pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_041_Eng_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 4762,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_041_Eng_2026.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Introduction of New Graphical User…》。正文：Hong Kong Exchanges and Clearing Limited (“HKEX”) is pleased to announce the introduction of a new…",
-      "key_points": [
-        "Hong Kong Exchanges and Clearing Limited (“HKEX”) is pleased to announce the introduction of a new Graphical User Interface (“GUI”) for the Orion Cash Platform (“OCP”) as part of the ongoing modernisation of post-trade services for the cash market.",
-        "The OCP GUI will initially support Settlement Instructions (“SI”) -related functions, with implementation targeted for Q1 2028 , subject to regulatory approval.",
-        "The OCP GUI will provide a modernised user interface designed to streamline SI processing, enhance transparency over the instruction lifecycle and settlement status, and improve operational efficiency through more intuitive navigation and interactive workflows.",
-        "HKEX privacy policy Statement is available here . 2 The SI File Upload function is excluded, which will be transitioned to RAP by Q1 2027.",
-        "To facilitate operational transition for Clearing Participants and Custodian Participants (“CPs”) , detailed briefing materials and information packages on the OCP GUI will be provided in the H1 2027 ."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Hong Kong Exchanges and Clearing Limited (“HKEX”) is pleased to announce the introduction of a new Graphical User Interface (“GUI”) for the Orion Cash Platform (“OCP”) as part of the ongoing modernisation of post-trade services for the cash market.",
-        "The OCP GUI will initially support Settlement Instructions (“SI”) -related functions, with implementation targeted for Q1 2028 , subject to regulatory approval.",
-        "The OCP GUI will provide a modernised user interface designed to streamline SI processing, enhance transparency over the instruction lifecycle and settlement status, and improve operational efficiency through more intuitive navigation and interactive workflows."
-      ],
-      "source_excerpt": "Hong Kong Exchanges and Clearing Limited (“HKEX”) is pleased to announce the introduction of a new Graphical User Interface (“GUI”) for the Orion Cash Platform (“OCP”) as part of the ongoing modernisation of post-trade services for the cash market. The new OCP GUI will progressively replace relevant functions currently available through the CCASS Terminal, providing participants with a more streamlined and seamless user experience. This circular also provides an update on the implementation of the Real Time Trade Information and Reference Data via Application Programming Interface (“API”) services.\n\nThe OCP GUI will initially support Settlement Instructions (“SI”) -related functions, with implementation targeted for Q1 2028 , subject to regulatory approval. Relevant SI-related functions 2 currently available through the CCASS Terminal will be transitioned to the OCP GUI. Upon implementation, these SI-related functions will no longer be available through the CCASS Terminal.\n\nThe OCP GUI will provide a modernised user interface designed to streamline SI processing, enhance transparency over the instruction lifecycle and settlement status, and improve operational efficiency through more intuitive navigation and interactive workflows. The implementation of the OCP GUI will not affect existing SI-related API services.\n\n1 All calls to and from the Participant General Enquiry Hotline may be recorded.\n\n通告 CIRCULAR\n\n1. The New OCP GUI (“OCP GUI”)\n\n編號 Ref.\n\n2.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Trading Arrangements of ChinaAMC Offshore RMB Bond ETF pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_184_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2780,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_184_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Trading Arrangements of ChinaAMC…》；对象：Exchange Participants。正文：Exchange Participants are requested to note that ChinaAMC Offshore RMB Bond…",
-      "key_points": [
-        "Exchange Participants are requested to note that ChinaAMC Offshore RMB Bond ETF (Stock Code: 3551 - HKD Counter, 41551 - USD Counter, 83551 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 23 November 2026 (Monday) .",
-        "Securities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned ETF(s) effective the same day.",
-        "Please refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time.",
-        "Exchange Participants should advise their clients to carefully consider whether trading in the ETF(s) is/are appropriate for them in light of their understanding of the product nature and characteristics, their own investment objectives, skills and experience, financial resources, risk tolerance and other relevant circumstances prior to making any decision.",
-        "Further information such as the prospectus and other documents issued by the manager is available on the HKEXnews website and on the ETP webpage ."
-      ],
-      "key_dates": [
-        {
-          "date": "23 November 2026",
-          "kind": "effective",
-          "evidence": "Exchange Participants are requested to note that ChinaAMC Offshore RMB Bond ETF (Stock Code: 3551 - HKD Counter, 41551 - USD Counter, 83551 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 23 November 2026 (Monday) ."
-        }
-      ],
-      "affected_parties": [
-        "Exchange Participants"
-      ],
-      "evidence": [
-        "Exchange Participants are requested to note that ChinaAMC Offshore RMB Bond ETF (Stock Code: 3551 - HKD Counter, 41551 - USD Counter, 83551 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 23 November 2026 (Monday) .",
-        "Securities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned ETF(s) effective the same day.",
-        "Please refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time."
-      ],
-      "source_excerpt": "Exchange Participants are requested to note that ChinaAMC Offshore RMB Bond ETF (Stock Code: 3551 - HKD Counter, 41551 - USD Counter, 83551 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 23 November 2026 (Monday) . Investors should always refer to the details about the Fund provided by the Fund Manager, e.g. Net Asset Value per Unit, before trading the abovementioned ETF(s). Detail of the trading arrangements ( Attachment 1 ) are attached for reference.\n\nSecurities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned ETF(s) effective the same day. The Securities Market Maker(s) is/are listed in Attachment 1 for reference. The Securities Market Maker(s) is/are subject to the market making obligations set out in Attachment 2 of this circular and Securities Market Maker Regulations of the Rules of the Exchange.\n\nPlease refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time.\n\nTrading in the ETF(s) may not be suitable for all members of the public.\n\n通告 CIRCULAR\n\nSubject: Trading Arrangements of ChinaAMC Offshore RMB Bond ETF\n\n編號 Ref. No.: CT/184/26 日期 Date: 20/11/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Installation of Google Chrome Browser for DCASS Online pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/cc_HKCC_080_Eng_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2036,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/cc_HKCC_080_Eng_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Installation of Google Chrome…》。正文：Reference is made to the circular dated 26 October 2026 (Ref.",
-      "key_points": [
-        "Reference is made to the circular dated 26 October 2026 (Ref.",
-        "Although Google provides new Chrome browser versions from time to time, HKEX will only base on the Specified Version for trouble shooting for any DCASS Online related issue.",
-        "Notwithstanding CPs are still able to connect to DCASS Online using the older version (i.e. version 148.0.7778.97 ) if they are not able to install the Specified Version as scheduled, please note that HKEX’s trouble shooting services may not be a full functional support if CPs are using Chrome browser versions other than the Specified Version.",
-        "This circular has been issued in the English language with a separate Chinese language translation.",
-        "Clearing Participants (“CPs”) can install the Google Chrome browser version 157.0.8103.39 (“the Specified Version”) to their DCASS Online starting from Friday, 27 November 2026."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Reference is made to the circular dated 26 October 2026 (Ref.",
-        "Although Google provides new Chrome browser versions from time to time, HKEX will only base on the Specified Version for trouble shooting for any DCASS Online related issue.",
-        "Notwithstanding CPs are still able to connect to DCASS Online using the older version (i.e. version 148.0.7778.97 ) if they are not able to install the Specified Version as scheduled, please note that HKEX’s trouble shooting services may not be a full functional support if CPs are using Chrome browser versions other than the Specified Version."
-      ],
-      "source_excerpt": "Reference is made to the circular dated 26 October 2026 (Ref. No: PT/CLR/HKCC/072/2026 ) in relation to the download and upgrade of Google Chrome browser version for DCASS Online. Clearing Participants (“CPs”) can install the Google Chrome browser version 157.0.8103.39 (“the Specified Version”) to their DCASS Online starting from Friday, 27 November 2026.\n\nAlthough Google provides new Chrome browser versions from time to time, HKEX will only base on the Specified Version for trouble shooting for any DCASS Online related issue. Therefore, CPs are strongly recommended to install the Specified Version at their PCs for DCASS Online.\n\nNotwithstanding CPs are still able to connect to DCASS Online using the older version (i.e. version 148.0.7778.97 ) if they are not able to install the Specified Version as scheduled, please note that HKEX’s trouble shooting services may not be a full functional support if CPs are using Chrome browser versions other than the Specified Version. CPs are highly recommended to coordinate with their IT teams and/or system vendors for necessary preparation. For any enquiries, please contact the DCASS hotline at 2979 7222 or email to clearingpsd@hkex.com.hk .\n\nThis circular has been issued in the English language with a separate Chinese language translation.\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "7-Day Fixing Depository Institutions Repo Rate for Northbound Swaps",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCO_Nov_2026_015.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1515,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCO_Nov_2026_015.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《7-Day Fixing Depository…》；对象：Standard Northbound Rates。正文：will be added as an eligible floating rate option for Northbound Interest Rate…",
-      "key_points": [
-        "Following the announcements 1 on 7 July 2026 by the Securities and Futures Commission (“ SFC ”) and the Hong Kong Monetary Authority (“ HKMA ”) to include 7-day fixing depository institutions repo rate ( “ FDR007 ” ) as a reference rate for Swap Connect, OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that FDR007 will be added as an eligible floating rate option for Northbound Interest Rate Swaps, effective 30 November 2026.",
-        "This new reference rate will be applicable to Standard Northbound Rates Derivatives for both house and client clearing.",
-        "For the product eligibility requirements related to the FDR007 for Northbound swaps, please refer to the circular issued by Shanghai Clearing House (“ SHCH ”), which outlines the product eligibility requirements in article 5.1 of the SHCH Clearing Guidelines.",
-        "For any enquiries, please contact the OTC Platform Development Team on 2211 6068 or OTC_BCD@HKEX.COM.HK"
-      ],
-      "key_dates": [
-        {
-          "date": "30 November 2026",
-          "kind": "effective",
-          "evidence": "Following the announcements 1 on 7 July 2026 by the Securities and Futures Commission (“ SFC ”) and the Hong Kong Monetary Authority (“ HKMA ”) to include 7-day fixing depository institutions repo rate ( “ FDR007 ” ) as a reference rate for Swap Connect, OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that FDR007 will be added as an eligible floating rate option for Northbound Interest Rate Swaps, effective 30 November 2026."
-        }
-      ],
-      "affected_parties": [
-        "Standard Northbound Rates Derivatives for both house and client clearing"
-      ],
-      "evidence": [
-        "Following the announcements 1 on 7 July 2026 by the Securities and Futures Commission (“ SFC ”) and the Hong Kong Monetary Authority (“ HKMA ”) to include 7-day fixing depository institutions repo rate ( “ FDR007 ” ) as a reference rate for Swap Connect, OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that FDR007 will be added as an eligible floating rate option for Northbound Interest Rate Swaps, effective 30 November 2026.",
-        "This new reference rate will be applicable to Standard Northbound Rates Derivatives for both house and client clearing.",
-        "For the product eligibility requirements related to the FDR007 for Northbound swaps, please refer to the circular issued by Shanghai Clearing House (“ SHCH ”), which outlines the product eligibility requirements in article 5.1 of the SHCH Clearing Guidelines."
-      ],
-      "source_excerpt": "Following the announcements 1 on 7 July 2026 by the Securities and Futures Commission (“ SFC ”) and the Hong Kong Monetary Authority (“ HKMA ”) to include 7-day fixing depository institutions repo rate ( “ FDR007 ” ) as a reference rate for Swap Connect, OTC Clearing Hong Kong Limited (“ OTC Clear ”) is pleased to announce that FDR007 will be added as an eligible floating rate option for Northbound Interest Rate Swaps, effective 30 November 2026.\n\nThis new reference rate will be applicable to Standard Northbound Rates Derivatives for both house and client clearing.\n\nFor the product eligibility requirements related to the FDR007 for Northbound swaps, please refer to the circular issued by Shanghai Clearing House (“ SHCH ”), which outlines the product eligibility requirements in article 5.1 of the SHCH Clearing Guidelines.\n\nFor any enquiries, please contact the OTC Platform Development Team on 2211 6068 or OTC_BCD@HKEX.COM.HK\n\n香 港 場 外 結 算 有 限 公 司 ( 香港交易及結算所有限公司附屬公司 ) OTC CLEARING HONG KONG LIMITED (A subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: OTCO/015/2026 日期 Date: 20/11/2026\n\nSubject: 7-Day Fixing Depository Institutions Repo Rate for Northbound Swaps\n\nEnquiry: FIC Platform Development Team (Phone: 2211 6068/ Email: OTC_BCD@HKEX.COM.HK )\n\nAndy Ni Head of OTC Platform Development",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Installation of Google Chrome Browser for HKATS Online and HKATS Risk Functions pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/ce_HKFE_DCS_012_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2656,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/ce_HKFE_DCS_012_2026.pdf",
-      "regulatory_domain": "prudential",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Installation of Google Chrome…》。正文：Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and…",
-      "key_points": [
-        "Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.",
-        "Reference is made to the circular dated 26 October 2026 (Ref.",
-        "Although Google provides new Chrome browser versions from time to time, EPs are strongly recommended to install the Specified Version at their PCs for HKATS Online and HKATS Risk Functions.",
-        "EPs are highly recommended to coordinate with their IT teams and/or system vendors for necessary preparation.",
-        "Please refer to the following link for HKEX privacy policy statement: https://www.hkex.com.hk/Global/Exchange/HKEX-Privacy-Notices/General-Privacy-Notice?sc_lang=en"
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.",
-        "Reference is made to the circular dated 26 October 2026 (Ref.",
-        "Although Google provides new Chrome browser versions from time to time, EPs are strongly recommended to install the Specified Version at their PCs for HKATS Online and HKATS Risk Functions."
-      ],
-      "source_excerpt": "香港交易及結算所有限公司是《證券及期貨條例》所述的認可控制人，亦為香港聯合交易所有限公司、香港期貨交易所有限公司、 香 港 中 央 結 算 有 限 公 司 、 香 港 聯 合 交 易 所 期 權 結 算 所 有 限 公 司 、 香 港 期 貨 結 算 有 限 公 司 及 香 港 場 外 結 算 有 限 公 司 的 控 制 人 。 Hong Kong Exchanges and Clearing Limited is a recognized exchange controller under the Securities and Futures Ordinance which is the controller of The Stock Exchange of Hong Kong Limited, Hong Kong Futures Exchange Limited, Hong Kong Securities Clearing Company Limited, The SEHK Options Clearing House Limited, HKFE Clearing Corporation Limited and OTC Clearing Hong Kong Limited.\n\nReference is made to the circular dated 26 October 2026 (Ref. No: OPS/CS/010/26 ) in relation to the download and upgrade of Google Chrome browser version for HKATS Online and HKATS Risk Functions. Exchange Participants (“EPs”) should note that they can install the Google Chrome browser version 157.0.8103.39 (“the Specified Version”) to their HKATS Online and HKATS Risk Functions starting from Friday, 27 November 2026 .\n\nAlthough Google provides new Chrome browser versions from time to time, EPs are strongly recommended to install the Specified Version at their PCs for HKATS Online and HKATS Risk Functions.\n\nHKEX will only base on the Specified Version for trouble shooting for any HKATS Online and HKATS Risk Functions related issue.\n\nPlease note that HKEX’s trouble shooting services may not be a full functional support if EP is using Chrome browser versions other than the Specified Version.\n\n通告 CIRCULAR\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Inter-commodity Spread pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_307_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 898,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_307_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Inter-commodity Spread》。正文：determined that, with effect from the commencement of trading on 24 November 2026 (including the mandatory…",
-      "key_points": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended.",
-        "• MSCI China (USD) Index vs MSCI Emerging Markets Net Total Return (USD) Index • MSCI EM Asia ex Korea Net Total Return (USD) Index vs Hang Seng Index (Net Total Return Index)"
-      ],
-      "key_dates": [
-        {
-          "date": "24 November 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended.",
-        "• MSCI China (USD) Index vs MSCI Emerging Markets Net Total Return (USD) Index • MSCI EM Asia ex Korea Net Total Return (USD) Index vs Hang Seng Index (Net Total Return Index)"
-      ],
-      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended. The details can be found here .\n\n• MSCI China (USD) Index vs MSCI Emerging Markets Net Total Return (USD) Index • MSCI EM Asia ex Korea Net Total Return (USD) Index vs Hang Seng Index (Net Total Return Index)\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Inter-commodity Spread Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/307/2026 日期 Date: 20/11/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Mainland Market Data Hub ('MMDH') Data Centre Failover Drill on 19 December 2026",
-      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-11-20%20MMDH%20Data%20Centre%20Failover%20Drill.pdf",
-      "reference": "MDD/26/709",
-      "source_id": "HKEX-MARKET-DATA-NOTICES",
-      "source_label": "HKEX Market Data Client Notices",
-      "detection": "new_official_publication",
-      "source_text_chars": 1386,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-11-20%20MMDH%20Data%20Centre%20Failover%20Drill.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_notice",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Mainland Market Data Hub ('MMDH')…》；对象：Direct Connection Data。正文：Direct Connection Clients of MMDH are cordially invited to participate in a…",
-      "key_points": [
-        "Direct Connection Clients of MMDH are cordially invited to participate in a data center failover drill for system recovery under emergency situation (“the Drill”) on Saturday, 19 December 2026.",
-        "The objective of the Drill is to allow Clients to practice their contingency procedures for switching the production connections of MMDH and MMDH-Index from primary data center to the secondary data center, by simulating the scenario of service outage at the Shanghai primary data center.",
-        "To confirm your participation in the drill, please submit the Online Test Participation Form on or before 4 December 2026 (Friday) .",
-        "Should you have any queries, please contact us at (852) 2211 6558 or send your questions to IVSupport@hkex.com.hk .",
-        "The rundown of the Drill will be provided to the participating clients on or before 14 December 2026 (Monday)."
-      ],
-      "key_dates": [
-        {
-          "date": "4 December 2026",
-          "kind": "deadline",
-          "evidence": "To confirm your participation in the drill, please submit the Online Test Participation Form on or before 4 December 2026 (Friday) ."
-        },
-        {
-          "date": "14 December 2026",
-          "kind": "deadline",
-          "evidence": "The rundown of the Drill will be provided to the participating clients on or before 14 December 2026 (Monday)."
-        }
-      ],
-      "affected_parties": [
-        "Direct Connection Data Vendors of Orion Market Data – Securities Market via Mainland Market Data Hub (Collectively “Clients”)"
-      ],
-      "evidence": [
-        "Direct Connection Clients of MMDH are cordially invited to participate in a data center failover drill for system recovery under emergency situation (“the Drill”) on Saturday, 19 December 2026.",
-        "The objective of the Drill is to allow Clients to practice their contingency procedures for switching the production connections of MMDH and MMDH-Index from primary data center to the secondary data center, by simulating the scenario of service outage at the Shanghai primary data center.",
-        "To confirm your participation in the drill, please submit the Online Test Participation Form on or before 4 December 2026 (Friday) ."
-      ],
-      "source_excerpt": "Direct Connection Clients of MMDH are cordially invited to participate in a data center failover drill for system recovery under emergency situation (“the Drill”) on Saturday, 19 December 2026.\n\nThe objective of the Drill is to allow Clients to practice their contingency procedures for switching the production connections of MMDH and MMDH-Index from primary data center to the secondary data center, by simulating the scenario of service outage at the Shanghai primary data center.\n\nTo confirm your participation in the drill, please submit the Online Test Participation Form on or before 4 December 2026 (Friday) . The rundown of the Drill will be provided to the participating clients on or before 14 December 2026 (Monday).\n\nShould you have any queries, please contact us at (852) 2211 6558 or send your questions to IVSupport@hkex.com.hk .\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n20 November 2026 By Email Our Ref: MDD/26/709\n\nTo: Direct Connection Data Vendors of Orion Market Data – Securities Market via Mainland Market Data Hub (Collectively “Clients”)\n\nMainland Market Data Hub (“MMDH”) Data Centre Failover Drill on 19 December 2026\n\nKen KC Wong Vice President Connectivity Project & Support, Data Business Platform & Market Structure Development Division",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 12,
-    "succeeded": 9,
-    "failed": 3,
+    "attempted": 8,
+    "succeeded": 6,
+    "failed": 2,
     "pending": 0
   }
 }
