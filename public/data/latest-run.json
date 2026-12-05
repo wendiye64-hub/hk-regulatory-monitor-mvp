@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-04T20:49:25.451Z",
+  "generated_at": "2026-12-05T07:43:30.811Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 9963,
+  "duration_ms": 4522,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4887,
+      "duration_ms": 2922,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 3455,
+      "duration_ms": 2880,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4240,
+      "duration_ms": 3090,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 6304,
+      "duration_ms": 2227,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 4682,
+      "duration_ms": 3879,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3566,
+      "duration_ms": 1484,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 4784,
+      "duration_ms": 4501,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1655,
+      "duration_ms": 1260,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2546,
+      "duration_ms": 2516,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2545,
+      "duration_ms": 2514,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2545,
+      "duration_ms": 2514,
       "count": 4
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2545,
+      "duration_ms": 2514,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2545,
+      "duration_ms": 2514,
       "count": 6
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2545,
+      "duration_ms": 2514,
       "count": 5
     }
   ],
@@ -4251,9 +4251,9 @@
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 8,
-    "succeeded": 6,
-    "failed": 2,
+    "attempted": 0,
+    "succeeded": 0,
+    "failed": 0,
     "pending": 0
   }
 }
