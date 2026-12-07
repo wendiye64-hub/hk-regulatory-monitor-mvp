@@ -1,109 +1,199 @@
 {
-  "generated_at": "2026-12-06T20:29:29.554Z",
+  "generated_at": "2026-12-07T08:06:25.021Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 4234,
+  "duration_ms": 7772,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 2863,
+      "duration_ms": 5205,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 4189,
+      "duration_ms": 4436,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 1923,
+      "duration_ms": 3967,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4204,
+      "duration_ms": 4918,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2093,
+      "duration_ms": 5012,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 2342,
+      "duration_ms": 2479,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 2581,
+      "duration_ms": 4346,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 2166,
+      "duration_ms": 1342,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2332,
+      "duration_ms": 2297,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2328,
+      "duration_ms": 2295,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2328,
+      "duration_ms": 2295,
       "count": 4
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2328,
+      "duration_ms": 2295,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2328,
-      "count": 6
+      "duration_ms": 2295,
+      "count": 4
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2328,
+      "duration_ms": 2295,
       "count": 5
     }
   ],
   "items": [
+    {
+      "publication_date": "2026-12-07",
+      "title": "Display of Adjusted Previous Closing Price of ArtGo Holdings Limited (stock code 3313) on OTP-C for its 3-for-1 Rights Issue on Ex-Rights Date, 8 December 2026 pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026201_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3595,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026201_e.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will be marked “ex - rights” on 8 December 2026, the Ex-Rights Date.",
+      "key_points": [
+        "Pursuant to the rights issue timetable issued by ArtGo Holdings Limited (“ ArtGo Holdings ”), ArtGo Holdings ’s shares (stock code 3313 ) will be marked “ex - rights” on 8 December 2026, the Ex-Rights Date.",
+        "HK$0.48 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 3 rights shares Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 1 share",
+        "Note: Price adjustment for rights issue will not be made and the previous closing price will remain unchanged on ex-rights date when the subscription price is higher than the closing price of the shares on the last cum-rights trading day.",
+        "For illustration purpose, depending on ArtGo Holdings’s closing price on 7 December 2026, the Exchange shall base on the above standard formula for rights issue generally to calculate and display the Adjusted Previous Closing Price on ArtGo Holdings’s OTP - C stock page on 8 December 2026 as follows: -",
+        "Shareholders, investors and market participants should read the ArtGo Holdings ’s announcements , circulars and prospectus documents in full including the terms and conditions of the rights issue of ArtGo Holdings in dealing with ArtGo Holdings ’s shares."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the rights issue timetable issued by ArtGo Holdings Limited (“ ArtGo Holdings ”), ArtGo Holdings ’s shares (stock code 3313 ) will be marked “ex - rights” on 8 December 2026, the Ex-Rights Date.",
+        "HK$0.48 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 3 rights shares Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 1 share",
+        "Note: Price adjustment for rights issue will not be made and the previous closing price will remain unchanged on ex-rights date when the subscription price is higher than the closing price of the shares on the last cum-rights trading day."
+      ],
+      "source_excerpt": "Pursuant to the rights issue timetable issued by ArtGo Holdings Limited (“ ArtGo Holdings ”), ArtGo Holdings ’s shares (stock code 3313 ) will be marked “ex - rights” on 8 December 2026, the Ex-Rights Date. Shareholders, investors and market participants should read the ArtGo Holdings ’s announcements , circulars and prospectus documents in full including the terms and conditions of the rights issue of ArtGo Holdings in dealing with ArtGo Holdings ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for ex-rights issue and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of ArtGo Holdings ’ s OTP-C stock page on 8 December 2026, the Ex-Rights Date. The unadjusted previous closing price will instead be displayed in the free text field. Calculation of the Adjusted Previous Closing Price will be based on ArtGo Holdings ’s closing price on 7 December 2026 (i.e. last cum-rights trading day) and by using the following standard adjustment formula for rights issue generally.\n\nwhere: S = Subscription price per rights share, i.e. HK$0.48 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 3 rights shares Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 1 share\n\n通告 CIRCULAR\n\nFOR REFERENCE ONLY\n\nEnquiry Tel : Ms.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "HKMA announces the introduction of Offshore Renminbi (RMB) 7-day Liquidity Tender Facility",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 3147,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-3/",
+      "regulatory_domain": "prudential",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《HKMA announces the introduction of…》。正文：announced today (7 December) the introduction of the Offshore Renminbi (RMB) 7-day Liquidity Tender…",
+      "key_points": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (7 December) the introduction of the Offshore Renminbi (RMB) 7-day Liquidity Tender Facility (the Tender Facility).",
+        "AIs who are also participating banks of the RMB Business Facility1 can access the Tender Facility through competitive tenders.",
+        "A total of RMB10 billion is available under the Tender Facility2.",
+        "Terms and operational details of the Tender Facility can be found in this Circular.",
+        "1 Please refer to the RMB Liquidity Facilities webpage in the HKMA website for the list of participating banks under the RMB Business Facility."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (7 December) the introduction of the Offshore Renminbi (RMB) 7-day Liquidity Tender Facility (the Tender Facility).",
+        "AIs who are also participating banks of the RMB Business Facility1 can access the Tender Facility through competitive tenders.",
+        "A total of RMB10 billion is available under the Tender Facility2."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (7 December) the introduction of the Offshore Renminbi (RMB) 7-day Liquidity Tender Facility (the Tender Facility).\n\nThe offshore RMB market in Hong Kong continues to grow, fuelled by deeper connectivity between the Mainland and Hong Kong financial markets and wider RMB adoption in the real economy. To address the increasing liquidity needs of the expanding offshore RMB market, and to facilitate further development of the offshore RMB market, the HKMA introduced the Tender Facility. The Tender Facility provides a routine channel for Authorised Institutions (AIs) to access short-term RMB liquidity. AIs who are also participating banks of the RMB Business Facility1 can access the Tender Facility through competitive tenders. In support of operations, the HKMA will obtain the necessary RMB funds through the standing arrangements with the People’s Bank of China.\n\nA total of RMB10 billion is available under the Tender Facility2. Starting from 23 December 2026, the HKMA will conduct a competitive tender once a week for participating AIs to submit bids for RMB liquidity. RMB liquidity will be provided to participating AIs with successful bids in the form of repurchase transactions via the CMU Triparty Repo Service (the Service)3 for a term of 7 days4. The HKMA will publish the tender schedule on a quarterly basis, with the first schedule made available on the HKMA website today.\n\n7 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "Circular on Offshore RMB 7-day Liquidity Tender Facility",
+      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261202-2-EN",
+      "reference": "20261202-2-EN",
+      "document_type": "CIR - Circular",
+      "source_id": "HKMA-CIRCULARS",
+      "source_label": "HKMA Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "prudential",
+      "change_type": "regulatory_circular",
+      "impact_status": "potential_impact",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
     {
       "publication_date": "2026-12-04",
       "title": "Shenzhen Dobot Corp Ltd (Stock Code : 2432) - Change in Board Lot Size pdf",
@@ -472,6 +562,35 @@
       "evidence": [],
       "source_excerpt": "",
       "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-04",
+      "title": "Circular on Adoption of “iAM Smart” Step-up Authentication Annex: Implementation Expectations for “iAM Smart” Step-up Authentication",
+      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261204-5-EN",
+      "reference": "20261204-5-EN",
+      "document_type": "CIR - Circular",
+      "source_id": "HKMA-CIRCULARS",
+      "source_label": "HKMA Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 910,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261204-5-EN",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "regulatory_circular",
+      "impact_status": "potential_impact",
+      "human_review_required": true,
+      "summary": "HKMA发布《Circular on Adoption of “iAM…》。正文：Annex: Implementation Expectations for “iAM Smart” Step-up Authentication",
+      "key_points": [
+        "Annex: Implementation Expectations for “iAM Smart” Step-up Authentication"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Annex: Implementation Expectations for “iAM Smart” Step-up Authentication"
+      ],
+      "source_excerpt": "Annex: Implementation Expectations for “iAM Smart” Step-up Authentication\n\nCIR\n\nCurrent\n\nCircular on Adoption of “iAM Smart” Step-up Authentication\n\nIssue Date:\n\n04 Dec 2026\n\n20261204-5-EN.pdf (106.7 KB)\n\nTopic:\n\nTechnology Risk Management - E-banking\n\nGroup:\n\nAll Authorized Institutions\n\nDirectly related Document\n\nCross referenced Document\n\nVersion History\n\nSuperseded Document\n\nYou may also be interested in\n\n+\n\nSPM-NGL\n\nArchive\n\n17 Feb 2004\n\nTM-E-1 Supervision of E-banking\n\n24 Oct 2019\n\nTM-E-1 Risk Management of E-banking\n\n02 Sep 2015",
+      "summary_method": "extractive"
     },
     {
       "publication_date": "2026-12-03",
@@ -4059,201 +4178,13 @@
       ],
       "source_excerpt": "Following the introduction of FDR007 for Northbound swaps with reference to the circular dated 20 November 2026 (Ref: OTCO/015/2026 ), pursuant to Chapter 4 of the OTC Clearing Hong Kong Limited (“OTC Clear”) Clearing Procedures, OTC Clear has completed the calibration of the Liquidity Risk Multiplier for such product, i.e. CNY IRS (FDR007). The component levels of Liquidity Risk Multiplier are determined based on the results from the poll conducted with Clearing Members in September 2026. The following tables summarize the levels of Liquidity Risk Multiplier which will be effective from 30 November 2026.\n\nTo mitigate the added risk associated with large cleared portfolios, OTC Clear imposes a margin add-on on portfolios that present material liquidation risk in the potential event of default. Based on the poll results, OTC Clear calibrates the required levels of margin add-on with respect to the different level of risks as reflected by the Initial Margin requirements. OTC Clear will apply the relevant Liquidity Risk Multiplier to calculate a margin add-on for the entire cleared portfolio (Portfolio Level Add-on) and a margin add-on with reference to the product group within the cleared portfolio (Component Level Add-on). The higher between the Portfolio Level Add-on and the Component Level Add-on shall be the margin add-on to be imposed on the Clearing Member.\n\n通告 CIRCULAR\n\nClassification – Internal\n\nPortfolio Level Liquidity Risk Multiplier :\n\n>2,000 & ≤ 2,500\n\n編號 Ref.",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Asiasec Properties Limited (Stock Code: 271) - Proposal of Share Consolidation and Change in Board Lot Size pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_417_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 7632,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_417_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Asiasec Properties Limited (Stock…》。正文：will be consolidated into 1 consolidated share (“Consolidated Share”).",
-      "key_points": [
-        "Pursuant to the share consolidation proposal of Asiasec Properties Limited (“the Company”), every 10 existing shares (“Existing Share”) will be consolidated into 1 consolidated share (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 14 December 2026 and 13 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
-        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
-        "From 1 December 2026 until 13 January 2027, Existing Share certificates (red in colour) will be accepted for deposit under stock code: 2966 (Temp)."
-      ],
-      "key_dates": [
-        {
-          "date": "14 January 2027",
-          "kind": "effective",
-          "evidence": "Effective from 14 January 2027, Existing Share certificates will only be accepted for deposit for custody purpose under stock code: 271 (New)."
-        },
-        {
-          "date": "11 December 2026",
-          "kind": "effective",
-          "evidence": "Effective from 11 December 2026, the CCASS Depository will accept deposit of Consolidated"
-        },
-        {
-          "date": "1 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 1 December 2026 until 14 December 2026, the CCASS Depository will only accept withdrawal of shares under the temporary stock code: 2966."
-        },
-        {
-          "date": "15 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 15 December 2026, the CCASS Depository will only accept withdrawal of Consolidated Shares under the new stock code: 271."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share consolidation proposal of Asiasec Properties Limited (“the Company”), every 10 existing shares (“Existing Share”) will be consolidated into 1 consolidated share (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 14 December 2026 and 13 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
-      ],
-      "source_excerpt": "Pursuant to the share consolidation proposal of Asiasec Properties Limited (“the Company”), every 10 existing shares (“Existing Share”) will be consolidated into 1 consolidated share (“Consolidated Share”). Upon the Share Consolidation becoming effective, the board lot size for trading will be changed from 1,000 Existing Shares to 5,000 Consolidated Shares.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 14 December 2026 and 13 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\n1.\n\n2.\n\n3.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "China Castson 81 Finance Company Limited (Stock Code: 810) - Proposal of Share Consolidation and Change in Board Lot Size pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_416_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 7705,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_416_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《China Castson 81 Finance Company…》。正文：will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”).",
-      "key_points": [
-        "Pursuant to the share consolidation proposal of China Castson 81 Finance Company Limited (“the Company”), every 20 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 14 December 2026 and 13 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
-        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
-        "From 1 December 2026 until 13 January 2027, Existing Share certificates (purple in colour) will be accepted for deposit under stock code: 2970 (Temp)."
-      ],
-      "key_dates": [
-        {
-          "date": "14 January 2027",
-          "kind": "effective",
-          "evidence": "Effective from 14 January 2027, Existing Share certificates will only be accepted for deposit for custody purpose under stock code: 810 (New)."
-        },
-        {
-          "date": "11 December 2026",
-          "kind": "effective",
-          "evidence": "Effective from 11 December 2026, the CCASS Depository will accept deposit of Consolidated Share certificates (green in colour) under stock code: 810 (New)."
-        },
-        {
-          "date": "1 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 1 December 2026 until 14 December 2026, the CCASS Depository will only accept withdrawal of shares under the temporary stock code: 2970."
-        },
-        {
-          "date": "15 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 15 December 2026, the CCASS Depository will only accept withdrawal of Consolidated Shares under the new stock code: 810."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share consolidation proposal of China Castson 81 Finance Company Limited (“the Company”), every 20 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 14 December 2026 and 13 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
-      ],
-      "source_excerpt": "Pursuant to the share consolidation proposal of China Castson 81 Finance Company Limited (“the Company”), every 20 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”). Upon the Share Consolidation becoming effective, the board lot size for trading will be changed from 6,000 Existing Shares to 1,000 Consolidated Shares.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\nFrom 1 December 2026 until 13 January 2027, Existing Share certificates (purple in colour) will be accepted for deposit under stock code: 2970 (Temp).\n\n2.\n\n通告 CIRCULAR\n\n編號 Ref.\n\n3.\n\n4\n\n5",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Display of Adjusted Previous Closing Price of Star Shine Holdings Group Limited (stock code 1440) on OTP-C for its 1-into-4 Share Subdivision on 23 November 2026 pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026190_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 3108,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026190_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will become effective on 23 November 2026.",
-      "key_points": [
-        "Pursuant to the share subdivision timetable issued by Star Shine Holdings Group Limited (“ Star Shine ”), the share subdivision of 1 existing share of HK$0.01 each in Star Shine into 4 subdivided shares of HK$0.0025 each will become effective on 23 November 2026.",
-        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Subdivision becoming effective x R",
-        "For illustration purpose, depending on Star Shine’s closing price on 20 November 2026, the Exchange shall base on the above standard formula for share subdivision generally to calculate and display the Adjusted Previous Closing Price on Star Shine’s OTP - C temporary stock page on 23 November 2026 as follows: -",
-        "Shareholders, investors and market participants should read the Star Shine ’s circulars and regulatory announcements in full including the terms and conditions of Star Shine ’s share subdivision in dealing with Star Shine ’s shares.",
-        "If they are in doubt, they should consult their professional adviser(s)."
-      ],
-      "key_dates": [
-        {
-          "date": "23 November 2026",
-          "kind": "effective",
-          "evidence": "Pursuant to the share subdivision timetable issued by Star Shine Holdings Group Limited (“ Star Shine ”), the share subdivision of 1 existing share of HK$0.01 each in Star Shine into 4 subdivided shares of HK$0.0025 each will become effective on 23 November 2026."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share subdivision timetable issued by Star Shine Holdings Group Limited (“ Star Shine ”), the share subdivision of 1 existing share of HK$0.01 each in Star Shine into 4 subdivided shares of HK$0.0025 each will become effective on 23 November 2026.",
-        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Subdivision becoming effective x R",
-        "For illustration purpose, depending on Star Shine’s closing price on 20 November 2026, the Exchange shall base on the above standard formula for share subdivision generally to calculate and display the Adjusted Previous Closing Price on Star Shine’s OTP - C temporary stock page on 23 November 2026 as follows: -"
-      ],
-      "source_excerpt": "Pursuant to the share subdivision timetable issued by Star Shine Holdings Group Limited (“ Star Shine ”), the share subdivision of 1 existing share of HK$0.01 each in Star Shine into 4 subdivided shares of HK$0.0025 each will become effective on 23 November 2026. Shareholders, investors and market participants should read the Star Shine ’s circulars and regulatory announcements in full including the terms and conditions of Star Shine ’s share subdivision in dealing with Star Shine ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share subdivision and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Star Shine ’s OTP -C temporary stock page (stock code 2963) on 23 November 2026 . Calculation of the Adjusted Previous Closing Price will be based on Star Shine ’s closing price on 20 November 2026 (i.e. the day immediately before the share subdivision becoming effective) and by using the following standard adjustment formula for share subdivision generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Subdivision becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n香港聯合交易所有限公司竭力確保其提供之資料準確可靠，惟不保證該等資料絕對正確，亦不對由於任何資料不確或遺漏所引之損失或損 害負上責任 ( 不論是民事侵權行為責任或合約責任或其他 ) 。\n\nFOR REFERENCE ONLY\n\n…/2",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-20",
-      "title": "Margin Rates pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_305_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 981,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_305_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Margin Rates》；对象：Exchange Participants。正文：determined that with effect from the commencement of trading on 24 November 2026 (including the…",
-      "key_points": [
-        "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels of the following Futures Contract will be revised.",
-        "• Tencent Holdings Limited",
-        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients.",
-        "The details of the revised margin levels can be found here .",
-        "Exchange Participants should set their margin requirements according to each client’s individual circumstances."
-      ],
-      "key_dates": [
-        {
-          "date": "24 November 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels of the following Futures Contract will be revised."
-        }
-      ],
-      "affected_parties": [
-        "Exchange Participants"
-      ],
-      "evidence": [
-        "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels of the following Futures Contract will be revised.",
-        "• Tencent Holdings Limited",
-        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients."
-      ],
-      "source_excerpt": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 24 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels of the following Futures Contract will be revised. The details of the revised margin levels can be found here .\n\n• Tencent Holdings Limited\n\nPlease be reminded that minimum margin rates are for your firm’s financially strongest clients. Exchange Participants should set their margin requirements according to each client’s individual circumstances.\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Margin Rates Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/305/2026 日期 Date: 20/11/2026",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 0,
-    "succeeded": 0,
-    "failed": 0,
+    "attempted": 4,
+    "succeeded": 3,
+    "failed": 1,
     "pending": 0
   }
 }
