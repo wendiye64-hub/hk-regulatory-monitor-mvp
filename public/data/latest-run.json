@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-07T08:06:25.021Z",
+  "generated_at": "2026-12-08T01:58:30.298Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 7772,
+  "duration_ms": 9115,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 5205,
+      "duration_ms": 2340,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 4436,
+      "duration_ms": 2904,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 3967,
+      "duration_ms": 2255,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4918,
+      "duration_ms": 6176,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 5012,
+      "duration_ms": 5434,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 2479,
+      "duration_ms": 3266,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 4346,
+      "duration_ms": 3262,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1342,
+      "duration_ms": 2063,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2297,
+      "duration_ms": 1856,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2295,
+      "duration_ms": 1854,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2295,
+      "duration_ms": 1854,
       "count": 4
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2295,
+      "duration_ms": 1854,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2295,
+      "duration_ms": 1854,
       "count": 4
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2295,
+      "duration_ms": 1854,
       "count": 5
     }
   ],
@@ -193,6 +193,155 @@
       "evidence": [],
       "source_excerpt": "",
       "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "Announcement - In relation to the matter of Greatview Aseptic Packaging Company Limited (Incorporated in the Cayman Islands with limited liability) (Stock Code: 468) Cancellation of listing",
+      "official_url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/2612072news?sc_lang=en",
+      "source_id": "DEDUP-00033",
+      "source_label": "HKEX Regulatory Announcements",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "listing_rules",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "HKEX to Launch RMB Gold Futures with Shanghai Gold Exchange",
+      "official_url": "https://www.hkex.com.hk/News/News-Release/2026/261207news?sc_lang=en",
+      "source_id": "HKEX-CORP-NEWS",
+      "source_label": "HKEX Corporate News Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "corporate_news",
+      "impact_status": "no_clear_impact",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "Suspension of CCASS Services on the following Saturdays pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SET_049_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1342,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SET_049_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Suspension of CCASS Services on…》。正文：will be suspended on the following Saturdays :",
+      "key_points": [
+        "To facilitate internal system testing and upgrade activities, CCASS online services will be suspended on the following Saturdays :",
+        "- 02 Jan 2027 - 09 Jan 2027 - 16 Jan 2027 - 23 Jan 2027 - 30 Jan 2027",
+        "CCASS production reports for the above Saturdays will be available on the corresponding following Mondays.",
+        "For any enquiries, please contact CCASS Hotline at 2979-7111.",
+        "This circular has been issued in the English language with a separate Chinese language translation."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "To facilitate internal system testing and upgrade activities, CCASS online services will be suspended on the following Saturdays :",
+        "- 02 Jan 2027 - 09 Jan 2027 - 16 Jan 2027 - 23 Jan 2027 - 30 Jan 2027",
+        "CCASS production reports for the above Saturdays will be available on the corresponding following Mondays."
+      ],
+      "source_excerpt": "To facilitate internal system testing and upgrade activities, CCASS online services will be suspended on the following Saturdays :\n\n- 02 Jan 2027 - 09 Jan 2027 - 16 Jan 2027 - 23 Jan 2027 - 30 Jan 2027\n\nCCASS production reports for the above Saturdays will be available on the corresponding following Mondays. Participants should inform their relevant IT support or BOS vendors about this arrangement for necessary preparation.\n\nFor any enquiries, please contact CCASS Hotline at 2979-7111.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: PT/SCS/CCASS/049/2026\n\n日期 Date: 07/12/2026\n\nSubject: Suspension of CCASS Services on the following Saturdays Enquiry: Hotline at 2979-7111 1 / Email: clearingps@hkex.com.hk\n\nMaggie MK Lai Senior Vice President Post Trade Operations Division\n\n1 All calls to and from the Enquiry Hotline may be recorded. HKEX Privacy Notice is available here .",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "Delisting of SUZHOU QINGYUE OPTOELEC TECH (*ST) (SSE Security Code: 688496) from SSE pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_194_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1632,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_194_2026.pdf",
+      "regulatory_domain": "listing_rules",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Delisting of SUZHOU QINGYUE…》。正文：will be delisted from SSE effective from 11 December 2026 .",
+      "key_points": [
+        "Please note that SUZHOU QINGYUE OPTOELEC TECH (*ST) (“ QINGYUE ”) has issued an announcement (Chinese only) on the Shanghai Stock Exchange (“SSE”) website in which it is stated QINGYUE shares will be delisted from SSE effective from 11 December 2026 .",
+        "The aforementioned change is also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
+        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SSE website.",
+        "This circular has been issued in the English language with a separate Chinese language translation.",
+        "Therefore, effective the same day , QINGYUE will be removed from the list of Special China Connect Securities."
+      ],
+      "key_dates": [
+        {
+          "date": "11 December 2026",
+          "kind": "effective",
+          "evidence": "Please note that SUZHOU QINGYUE OPTOELEC TECH (*ST) (“ QINGYUE ”) has issued an announcement (Chinese only) on the Shanghai Stock Exchange (“SSE”) website in which it is stated QINGYUE shares will be delisted from SSE effective from 11 December 2026 ."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Please note that SUZHOU QINGYUE OPTOELEC TECH (*ST) (“ QINGYUE ”) has issued an announcement (Chinese only) on the Shanghai Stock Exchange (“SSE”) website in which it is stated QINGYUE shares will be delisted from SSE effective from 11 December 2026 .",
+        "The aforementioned change is also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
+        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SSE website."
+      ],
+      "source_excerpt": "Please note that SUZHOU QINGYUE OPTOELEC TECH (*ST) (“ QINGYUE ”) has issued an announcement (Chinese only) on the Shanghai Stock Exchange (“SSE”) website in which it is stated QINGYUE shares will be delisted from SSE effective from 11 December 2026 . Therefore, effective the same day , QINGYUE will be removed from the list of Special China Connect Securities.\n\nThe aforementioned change is also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.\n\nWhen providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SSE website.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Delisting of SUZHOU QINGYUE OPTOELEC TECH (*ST) (SSE Security Code: 688496) from SSE Enquiry: Participant General Enquiry Hotline 1 (Tel : 2840 3626 E-mail : trd@hkex.com.hk )\n\nOlivia Mak Senior Vice President Trading Department Operations Division\n\n編號 Ref. No.: CT/194/26 日期 Date: 07/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-07",
+      "title": "Hong Kong’s Latest Foreign Currency Reserve Assets Figures Released",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-4/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 1523,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261207-4/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Hong Kong’s Latest Foreign…》。正文：announced today (7 December) that the official foreign currency reserve assets of Hong Kong amounted to…",
+      "key_points": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (7 December) that the official foreign currency reserve assets of Hong Kong amounted to US$437.1 billion as at the end of November 2026 (end-October 2026: US$440.5 billion) (Annex).",
+        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month.",
+        "Three of these releases are issued to disseminate monetary data in accordance with International Monetary Fund’s Special Data Dissemination Standard (SDDS).",
+        "The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency.",
+        "For the month of December 2026, the scheduled dates for issuing the press releases are as follows:"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (7 December) that the official foreign currency reserve assets of Hong Kong amounted to US$437.1 billion as at the end of November 2026 (end-October 2026: US$440.5 billion) (Annex).",
+        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month.",
+        "Three of these releases are issued to disseminate monetary data in accordance with International Monetary Fund’s Special Data Dissemination Standard (SDDS)."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (7 December) that the official foreign currency reserve assets of Hong Kong amounted to US$437.1 billion as at the end of November 2026 (end-October 2026: US$440.5 billion) (Annex).\n\nAt present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month. Three of these releases are issued to disseminate monetary data in accordance with International Monetary Fund’s Special Data Dissemination Standard (SDDS). The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency. For the month of December 2026, the scheduled dates for issuing the press releases are as follows:\n\nThere were no unsettled foreign exchange contracts at end-November and end-October 2026.\n\nThe total foreign currency reserve assets of US$437.1 billion represent over five times the currency in circulation or about 36% of Hong Kong dollar M3.\n\n7 December 2026\n\n****************************************************************\n\nSDDS International Reserves\n\n(Hong Kong’s Latest Foreign Currency Reserve Assets Figures)\n\n14 December\n\nSDDS Analytical Accounts of the Central Bank\n\n(Analytical Accounts of the Exchange Fund)\n\n31 December\n\nSDDS Template on International Reserves and\n\nForeign Currency Liquidity\n\nExchange Fund Abridged Balance Sheet and",
+      "summary_method": "extractive"
     },
     {
       "publication_date": "2026-12-04",
@@ -3997,194 +4146,13 @@
       ],
       "source_excerpt": "Pursuant to the share consolidation timetable issued by Hua Xia Water Group Limited (“ Hua Xia Water ”), the share consolidation of 20 existing shares of HK$0.01 each in Hua Xia Water into 1 consolidated share of HK$0.20 each will become effective on 25 November 2026. Shareholders, investors and market participants should read the Hua Xia Water ’s circulars and regulatory announcements in full including the terms and conditions of Hua Xia Water ’s share consolidation in dealing with Hua Xia Water ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Hua Xia Water ’s OTP -C temporary stock page (stock code 8586) on 25 November 2026 . Calculation of the Adjusted Previous Closing Price will be based on Hua Xia Water ’s closing price on 24 November 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nFOR REFERENCE ONLY\n\nEnquiry Tel : Ms.\n\nCynthia Chiu (Tel: 2840 3076) or Mr.\n\n…/2\n\n編號 Ref.",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-23",
-      "title": "Planned system enhancement for the Faster Payment System on 29 November 2026",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261123-4/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 730,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261123-4/",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Planned system enhancement for the…》。正文：will be unavailable from 1:00 am to 11:00 am on 29 November 2026 (Sunday) due to a planned system…",
-      "key_points": [
-        "The Faster Payment System (FPS) service will be unavailable from 1:00 am to 11:00 am on 29 November 2026 (Sunday) due to a planned system enhancement, being carried out by the Hong Kong Interbank Clearing Limited, the operator of the FPS.",
-        "The Hong Kong Monetary Authority has requested banks and stored value facility (SVF) operators to provide advance and timely notifications to their customers."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Faster Payment System (FPS) service will be unavailable from 1:00 am to 11:00 am on 29 November 2026 (Sunday) due to a planned system enhancement, being carried out by the Hong Kong Interbank Clearing Limited, the operator of the FPS.",
-        "The Hong Kong Monetary Authority has requested banks and stored value facility (SVF) operators to provide advance and timely notifications to their customers."
-      ],
-      "source_excerpt": "The Faster Payment System (FPS) service will be unavailable from 1:00 am to 11:00 am on 29 November 2026 (Sunday) due to a planned system enhancement, being carried out by the Hong Kong Interbank Clearing Limited, the operator of the FPS.\n\nThe Hong Kong Monetary Authority has requested banks and stored value facility (SVF) operators to provide advance and timely notifications to their customers. Members of the public may contact individual banks or SVF operators for more details regarding the availability of the related FPS services that may be affected by the system enhancement. If necessary, members of the public may make advance arrangements for their payment activities.\n\n23 November 2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-23",
-      "title": "The Hong Kong Mortgage Corporation Limited and Asian Infrastructure Investment Bank Sign Letter of Intent",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261123-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 3762,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261123-3/",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《The Hong Kong Mortgage Corporation…》。正文：The Hong Kong Mortgage Corporation Limited (HKMC) and the Asian Infrastructure Investment Bank (AIIB)…",
-      "key_points": [
-        "The Hong Kong Mortgage Corporation Limited (HKMC) and the Asian Infrastructure Investment Bank (AIIB) have signed a Letter of Intent (LoI) on 20 November in Hong Kong to set out a framework for co-operation between the two parties.",
-        "Over the past three years, AIIB has continued to support the HKMC’s ILBS issuances as an anchor investor through its US$300 million investment program, Project Ocean, primarily through its investments in the sustainability tranche of the issuances.",
-        "The HKMC, in fulfilling its mandate of developing the Hong Kong local debt capital market, has been issuing ILBS regularly through its Bauhinia brand name for the past three years, with the long-term goal of promoting ILBS as a standalone asset class and strengthening Hong Kong’s position as an infrastructure financing hub.",
-        "Further advancing our partnership with AIIB will bring further opportunities to develop our business and promote the development of Hong Kong as an infrastructure financing hub.”",
-        "Ms Kim-See Lim, Chief Investment Officer, Public Sector (Region 1) and Financial Intermediaries and Funds (Global) Clients of AIIB, said, “We are delighted to broaden our engagement with the HKMC."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Hong Kong Mortgage Corporation Limited (HKMC) and the Asian Infrastructure Investment Bank (AIIB) have signed a Letter of Intent (LoI) on 20 November in Hong Kong to set out a framework for co-operation between the two parties.",
-        "Over the past three years, AIIB has continued to support the HKMC’s ILBS issuances as an anchor investor through its US$300 million investment program, Project Ocean, primarily through its investments in the sustainability tranche of the issuances.",
-        "The HKMC, in fulfilling its mandate of developing the Hong Kong local debt capital market, has been issuing ILBS regularly through its Bauhinia brand name for the past three years, with the long-term goal of promoting ILBS as a standalone asset class and strengthening Hong Kong’s position as an infrastructure financing hub."
-      ],
-      "source_excerpt": "The Hong Kong Mortgage Corporation Limited (HKMC) and the Asian Infrastructure Investment Bank (AIIB) have signed a Letter of Intent (LoI) on 20 November in Hong Kong to set out a framework for co-operation between the two parties.\n\nOver the past three years, AIIB has continued to support the HKMC’s ILBS issuances as an anchor investor through its US$300 million investment program, Project Ocean, primarily through its investments in the sustainability tranche of the issuances.\n\nThe HKMC, in fulfilling its mandate of developing the Hong Kong local debt capital market, has been issuing ILBS regularly through its Bauhinia brand name for the past three years, with the long-term goal of promoting ILBS as a standalone asset class and strengthening Hong Kong’s position as an infrastructure financing hub. The Bauhinia issuances offer professional investors exposure to a diversified portfolio of projects and infrastructure debts across multiple geographies and industry sectors. AIIB has been a key supporter of the Bauhinia issuances. Given its status as a multilateral development bank, AIIB’s involvement has strengthened investors’ confidence, furthering investor base growth and increasing private capital mobilisation.\n\nFurther advancing our partnership with AIIB will bring further opportunities to develop our business and promote the development of Hong Kong as an infrastructure financing hub.”\n\n23 November 2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-23",
-      "title": "Margin Rates pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_308_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1065,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_308_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Margin Rates》；对象：Exchange Participants。正文：determined that with effect from the commencement of trading on 25 November 2026 (including the…",
-      "key_points": [
-        "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 25 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised.",
-        "• MSCI Taiwan Net Total Return (USD) Index • MSCI AC Asia ex Japan Net Total Return Index • USD Gold Futures",
-        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients.",
-        "The details of the revised margin levels can be found here .",
-        "Exchange Participants should set their margin requirements according to each client’s individual circumstances."
-      ],
-      "key_dates": [
-        {
-          "date": "25 November 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 25 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised."
-        }
-      ],
-      "affected_parties": [
-        "Exchange Participants"
-      ],
-      "evidence": [
-        "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 25 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised.",
-        "• MSCI Taiwan Net Total Return (USD) Index • MSCI AC Asia ex Japan Net Total Return Index • USD Gold Futures",
-        "Please be reminded that minimum margin rates are for your firm’s financially strongest clients."
-      ],
-      "source_excerpt": "Please be advised that pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that with effect from the commencement of trading on 25 November 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin levels for the following Futures Contracts will be revised. The details of the revised margin levels can be found here .\n\n• MSCI Taiwan Net Total Return (USD) Index • MSCI AC Asia ex Japan Net Total Return Index • USD Gold Futures\n\nPlease be reminded that minimum margin rates are for your firm’s financially strongest clients. Exchange Participants should set their margin requirements according to each client’s individual circumstances.\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Margin Rates Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/308/2026 日期 Date: 23/11/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-23",
-      "title": "Change of SZSE-Listed China Connect Securities List pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_185_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1523,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_185_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Change of SZSE-Listed China…》。正文：will be removed from the list of China Connect Securities and will be added to the list of Special China…",
-      "key_points": [
-        "With effect from 24 November 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.",
-        "The aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
-        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.",
-        "This circular has been issued in the English language with a separate Chinese language translation.",
-        "If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail."
-      ],
-      "key_dates": [
-        {
-          "date": "24 November 2026",
-          "kind": "effective",
-          "evidence": "With effect from 24 November 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "With effect from 24 November 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.",
-        "The aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
-        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website."
-      ],
-      "source_excerpt": "With effect from 24 November 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.\n\nThe aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.\n\nWhen providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Change of SZSE-Listed China Connect Securities List\n\nEnquiry: Participant General Enquiry Hotline 1 (Tel : 2840 3626 E-mail : trd@hkex.com.hk )\n\nOlivia Mak Senior Vice President Trading Department Operations Division\n\n1 All calls to and from the Participant General Enquiry Hotline may be recorded. HKEX Privacy Policy Statement is available here .\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-23",
-      "title": "Liquidity Risk Multiplier in Initial Margin calculation for FDR007 for Northbound Swaps pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCRM_Nov_2026_309.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 3031,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/OTC-Clear/2026/Circular_OTCRM_Nov_2026_309.pdf",
-      "regulatory_domain": "prudential",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Liquidity Risk Multiplier in…》。正文：Following the introduction of FDR007 for Northbound swaps with reference to the circular dated 20 November…",
-      "key_points": [
-        "Following the introduction of FDR007 for Northbound swaps with reference to the circular dated 20 November 2026 (Ref: OTCO/015/2026 ), pursuant to Chapter 4 of the OTC Clearing Hong Kong Limited (“OTC Clear”) Clearing Procedures, OTC Clear has completed the calibration of the Liquidity Risk Multiplier for such product, i.e.",
-        "Based on the poll results, OTC Clear calibrates the required levels of margin add-on with respect to the different level of risks as reflected by the Initial Margin requirements.",
-        "For example, if a Clearing Member ’ s cleared portfolio consists of only CNY IRS (FDR007) trades: ◼ Initial Margin for the portfolio is HKD 700 mn The margin add-on to be imposed would be HKD 182 mn, being the higher of i) Portfolio Level Add- on of HKD 700 mn x (1 – 1) = HKD 0 mn and ii) Component Level Add-on of HKD 700 mn x (1.26 – 1) = HKD 182 mn",
-        "The component levels of Liquidity Risk Multiplier are determined based on the results from the poll conducted with Clearing Members in September 2026.",
-        "The following tables summarize the levels of Liquidity Risk Multiplier which will be effective from 30 November 2026."
-      ],
-      "key_dates": [
-        {
-          "date": "30 November 2026",
-          "kind": "effective",
-          "evidence": "The following tables summarize the levels of Liquidity Risk Multiplier which will be effective from 30 November 2026."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Following the introduction of FDR007 for Northbound swaps with reference to the circular dated 20 November 2026 (Ref: OTCO/015/2026 ), pursuant to Chapter 4 of the OTC Clearing Hong Kong Limited (“OTC Clear”) Clearing Procedures, OTC Clear has completed the calibration of the Liquidity Risk Multiplier for such product, i.e.",
-        "Based on the poll results, OTC Clear calibrates the required levels of margin add-on with respect to the different level of risks as reflected by the Initial Margin requirements.",
-        "For example, if a Clearing Member ’ s cleared portfolio consists of only CNY IRS (FDR007) trades: ◼ Initial Margin for the portfolio is HKD 700 mn The margin add-on to be imposed would be HKD 182 mn, being the higher of i) Portfolio Level Add- on of HKD 700 mn x (1 – 1) = HKD 0 mn and ii) Component Level Add-on of HKD 700 mn x (1.26 – 1) = HKD 182 mn"
-      ],
-      "source_excerpt": "Following the introduction of FDR007 for Northbound swaps with reference to the circular dated 20 November 2026 (Ref: OTCO/015/2026 ), pursuant to Chapter 4 of the OTC Clearing Hong Kong Limited (“OTC Clear”) Clearing Procedures, OTC Clear has completed the calibration of the Liquidity Risk Multiplier for such product, i.e. CNY IRS (FDR007). The component levels of Liquidity Risk Multiplier are determined based on the results from the poll conducted with Clearing Members in September 2026. The following tables summarize the levels of Liquidity Risk Multiplier which will be effective from 30 November 2026.\n\nTo mitigate the added risk associated with large cleared portfolios, OTC Clear imposes a margin add-on on portfolios that present material liquidation risk in the potential event of default. Based on the poll results, OTC Clear calibrates the required levels of margin add-on with respect to the different level of risks as reflected by the Initial Margin requirements. OTC Clear will apply the relevant Liquidity Risk Multiplier to calculate a margin add-on for the entire cleared portfolio (Portfolio Level Add-on) and a margin add-on with reference to the product group within the cleared portfolio (Component Level Add-on). The higher between the Portfolio Level Add-on and the Component Level Add-on shall be the margin add-on to be imposed on the Clearing Member.\n\n通告 CIRCULAR\n\nClassification – Internal\n\nPortfolio Level Liquidity Risk Multiplier :\n\n>2,000 & ≤ 2,500\n\n編號 Ref.",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 4,
+    "attempted": 5,
     "succeeded": 3,
-    "failed": 1,
+    "failed": 2,
     "pending": 0
   }
 }
