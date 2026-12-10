@@ -1,109 +1,142 @@
 {
-  "generated_at": "2026-12-09T11:18:25.932Z",
+  "generated_at": "2026-12-10T02:59:24.533Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 9924,
+  "duration_ms": 5432,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4137,
+      "duration_ms": 2277,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 4376,
+      "duration_ms": 2490,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4362,
+      "duration_ms": 3420,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4444,
+      "duration_ms": 3518,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 6157,
+      "duration_ms": 4119,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3611,
+      "duration_ms": 3578,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 5041,
+      "duration_ms": 3241,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1827,
+      "duration_ms": 1922,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 3373,
+      "duration_ms": 2348,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 3370,
+      "duration_ms": 2346,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 3370,
+      "duration_ms": 2346,
       "count": 6
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 3370,
+      "duration_ms": 2346,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 3370,
+      "duration_ms": 2346,
       "count": 1
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 3370,
+      "duration_ms": 2346,
       "count": 5
     }
   ],
   "items": [
+    {
+      "publication_date": "2026-12-10",
+      "title": "Adjustment of Base Rate",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 1055,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Adjustment of Base Rate》。正文：announced today (10 December) that the Base Rate has been set at 4.5% with immediate effect according to a…",
+      "key_points": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (10 December) that the Base Rate has been set at 4.5% with immediate effect according to a pre-set formula.",
+        "The Base Rate is the interest rate forming the foundation upon which the Discount Rates for repurchase transactions through the Discount Window are computed.",
+        "Following the 25-basis point upward adjustment in the target range for the US federal funds rate on 9 December (US time), 50 basis points above the lower end of the prevailing target range for the US federal funds rate is 4.5%, while the average of the five-day moving averages of the overnight and one-month HIBORs is 3.14%.",
+        "The Base Rate is currently set at either 50 basis points above the lower end of the prevailing target range for the US federal funds rate or the average of the five-day moving averages of the overnight and one-month Hong Kong Interbank Offered Rates (HIBORs), whichever is the higher.",
+        "The Base Rate is therefore set at 4.5% according to the pre-set formula."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (10 December) that the Base Rate has been set at 4.5% with immediate effect according to a pre-set formula.",
+        "The Base Rate is the interest rate forming the foundation upon which the Discount Rates for repurchase transactions through the Discount Window are computed.",
+        "Following the 25-basis point upward adjustment in the target range for the US federal funds rate on 9 December (US time), 50 basis points above the lower end of the prevailing target range for the US federal funds rate is 4.5%, while the average of the five-day moving averages of the overnight and one-month HIBORs is 3.14%."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (10 December) that the Base Rate has been set at 4.5% with immediate effect according to a pre-set formula.\n\nThe Base Rate is the interest rate forming the foundation upon which the Discount Rates for repurchase transactions through the Discount Window are computed. The Base Rate is currently set at either 50 basis points above the lower end of the prevailing target range for the US federal funds rate or the average of the five-day moving averages of the overnight and one-month Hong Kong Interbank Offered Rates (HIBORs), whichever is the higher.\n\nFollowing the 25-basis point upward adjustment in the target range for the US federal funds rate on 9 December (US time), 50 basis points above the lower end of the prevailing target range for the US federal funds rate is 4.5%, while the average of the five-day moving averages of the overnight and one-month HIBORs is 3.14%. The Base Rate is therefore set at 4.5% according to the pre-set formula.\n\n10 December 2026",
+      "summary_method": "extractive"
+    },
     {
       "publication_date": "2026-12-09",
       "title": "Announcement - In relation to the matter of Lajin Entertainment Network Group Limited (Incorporated in the Cayman Islands and continued in Bermuda with limited liability) (Stock Code: 8172)Cancellation of listing",
@@ -4113,46 +4146,13 @@
       ],
       "source_excerpt": "Pursuant to Chapter 38 of the Rules Governing the Listing of Securities on The Stock Exchange of Hong Kong Limited, the Securities and Futures Commission regulates Hong Kong Exchanges and Clearing Limited in relation to the listing of its shares on The Stock Exchange of Hong Kong Limited. The Securities and Futures Commission takes no responsibility for the contents of this announcement, makes no representation as to its accuracy or completeness, and expressly disclaims any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the contents of this announcement.\n\nReference is made to the announcements issued by Hong Kong Exchanges and Clearing Limited (“HKEX”) on 8 October 2026, 6 November 2026 and 16 November 2026, which include, among others, the proposed adoption of HKEX’s new Articles of Association (“New Articles”), the passing of the special resolution for the proposed adoption of the New Articles at the general meeting of HKEX held on 6 November 2026, and notification of specified date under the Uncertificated Securities Market Regime, respectively.\n\nHKEX is pleased to announce that the New Articles have been approved by the Securities and Futures Commission (“SFC”) on 26 November 2026 and have taken effect immediately upon the SFC’s approval. The New Articles are published on the HKEXnews website ( www.hkexnews.hk ) and the HKEX Group website ( www.hkexgroup.com ).\n\nNew Articles of Association Approved",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-26",
-      "title": "Stock Admission - New Listing of Securities pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_421_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1709,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_421_2026.pdf",
-      "regulatory_domain": "listing_rules",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Stock Admission - New Listing of…》。正文：The following securities have been approved for admission into CCASS for clearing, settlement,",
-      "key_points": [
-        "The following securities have been approved for admission into CCASS for clearing, settlement,",
-        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
-        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty",
-        "case such trades will be settled on a trade-for-trade (TFT) basis.",
-        "Effective Date for Settlement (Exchange trades) and Deposits Note 2"
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The following securities have been approved for admission into CCASS for clearing, settlement,",
-        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
-        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty"
-      ],
-      "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nProvisional Allotment Letters relating to Nil-paid Rights\n\nTa Yang Group Holdings Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2975 10,000 27/11/2026 30/11/2026\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n編號 Ref. No.: PT/NIS/CCASS/421/2026\n\n日期 Date: 26/11/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n1.\n\n2.",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 10,
-    "succeeded": 7,
-    "failed": 3,
+    "attempted": 1,
+    "succeeded": 1,
+    "failed": 0,
     "pending": 0
   }
 }
