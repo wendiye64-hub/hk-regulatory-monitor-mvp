@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-10T02:59:24.533Z",
+  "generated_at": "2026-12-10T22:39:38.890Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 5432,
+  "duration_ms": 7132,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 2277,
+      "duration_ms": 5496,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 2490,
+      "duration_ms": 5785,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 3420,
+      "duration_ms": 3129,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 3518,
+      "duration_ms": 3889,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 4119,
+      "duration_ms": 4637,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3578,
+      "duration_ms": 3580,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3241,
+      "duration_ms": 4610,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1922,
+      "duration_ms": 1832,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2348,
+      "duration_ms": 1878,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2346,
+      "duration_ms": 1875,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2346,
+      "duration_ms": 1875,
       "count": 6
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2346,
+      "duration_ms": 1875,
       "count": 3
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2346,
+      "duration_ms": 1875,
       "count": 1
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2346,
+      "duration_ms": 1875,
       "count": 5
     }
   ],
@@ -135,6 +135,155 @@
         "Following the 25-basis point upward adjustment in the target range for the US federal funds rate on 9 December (US time), 50 basis points above the lower end of the prevailing target range for the US federal funds rate is 4.5%, while the average of the five-day moving averages of the overnight and one-month HIBORs is 3.14%."
       ],
       "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (10 December) that the Base Rate has been set at 4.5% with immediate effect according to a pre-set formula.\n\nThe Base Rate is the interest rate forming the foundation upon which the Discount Rates for repurchase transactions through the Discount Window are computed. The Base Rate is currently set at either 50 basis points above the lower end of the prevailing target range for the US federal funds rate or the average of the five-day moving averages of the overnight and one-month Hong Kong Interbank Offered Rates (HIBORs), whichever is the higher.\n\nFollowing the 25-basis point upward adjustment in the target range for the US federal funds rate on 9 December (US time), 50 basis points above the lower end of the prevailing target range for the US federal funds rate is 4.5%, while the average of the five-day moving averages of the overnight and one-month HIBORs is 3.14%. The Base Rate is therefore set at 4.5% according to the pre-set formula.\n\n10 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-10",
+      "title": "Trading Arrangements of Global X KOSPI 200 Daily (2x) Leveraged Product and Global X KOSPI 200 Daily (-2x) Inverse Product pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_196_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3602,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_196_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Trading Arrangements of Global X…》；对象：Exchange Participants。正文：Exchange Participants are requested to note that Global X KOSPI 200 Daily (2x)…",
+      "key_points": [
+        "Exchange Participants are requested to note that Global X KOSPI 200 Daily (2x) Leveraged Product (Stock Code: 7248 - HKD Counter, 9248 - USD Counter, 87248 - RMB Counter) and Global X KOSPI 200 Daily (-2x) Inverse Product (Stock Code: 7548 - HKD Counter, 9548 - USD Counter, 87548 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 11 December 2026 (Friday) .",
+        "Securities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned Product(s) effective the same day.",
+        "Please refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time.",
+        "Exchange Participants should advise their clients to carefully consider whether trading in the L&I Products is/are appropriate for them in light of their understanding of the product nature and characteristics, their own investment objectives, skills and experience, financial resources, risk tolerance and other relevant circumstances prior to making any decision.",
+        "As stated in the SFC’s “ Circular on listed structured funds ”, L&I Products are derivative products."
+      ],
+      "key_dates": [
+        {
+          "date": "11 December 2026",
+          "kind": "effective",
+          "evidence": "Exchange Participants are requested to note that Global X KOSPI 200 Daily (2x) Leveraged Product (Stock Code: 7248 - HKD Counter, 9248 - USD Counter, 87248 - RMB Counter) and Global X KOSPI 200 Daily (-2x) Inverse Product (Stock Code: 7548 - HKD Counter, 9548 - USD Counter, 87548 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 11 December 2026 (Friday) ."
+        }
+      ],
+      "affected_parties": [
+        "Exchange Participants"
+      ],
+      "evidence": [
+        "Exchange Participants are requested to note that Global X KOSPI 200 Daily (2x) Leveraged Product (Stock Code: 7248 - HKD Counter, 9248 - USD Counter, 87248 - RMB Counter) and Global X KOSPI 200 Daily (-2x) Inverse Product (Stock Code: 7548 - HKD Counter, 9548 - USD Counter, 87548 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 11 December 2026 (Friday) .",
+        "Securities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned Product(s) effective the same day.",
+        "Please refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time."
+      ],
+      "source_excerpt": "Exchange Participants are requested to note that Global X KOSPI 200 Daily (2x) Leveraged Product (Stock Code: 7248 - HKD Counter, 9248 - USD Counter, 87248 - RMB Counter) and Global X KOSPI 200 Daily (-2x) Inverse Product (Stock Code: 7548 - HKD Counter, 9548 - USD Counter, 87548 - RMB Counter) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 11 December 2026 (Friday) . Investors should always refer to the details about the Product(s) provided by the Fund Manager, e.g. Net Asset Value per Unit, before trading the Product(s). Detail of the trading arrangements ( Attachment 1 ) are attached for reference.\n\nSecurities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned Product(s) effective the same day. The Securities Market Maker(s) is/are listed in Attachment 1 for reference. The Securities Market Maker(s) is/are subject to the market making obligations set out in Attachment 2 of this circular and Securities Market Maker Regulations of the Rules of the Exchange.\n\nPlease refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time.\n\n通告 CIRCULAR\n\n編號 Ref. No.: CT/196/26 日期 Date: 10/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-10",
+      "title": "Discontinuation of the Eligibility of CCASS Stocks pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_440_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1463,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_440_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Participants are therefore requested to note the following CCASS arrangements.…",
+      "key_points": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 2",
+        "For more details, please refer to the announcement of the company on HKEXnews website.",
+        "Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 2"
+      ],
+      "source_excerpt": "With effect from the below-mentioned effective dates, the following securities will cease to be\n\nKong Limited. Participants are therefore requested to note the following CCASS arrangements.\n\nEffective Date for Discontinuing Eligibility in CCASS Note 2\n\n1. For more details, please refer to the announcement of the company on HKEXnews website.\n\n2. Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks Enquiry: Hotline at 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nEligible Securities in CCASS following the withdrawal of listing on The Stock Exchange of Hong\n\nStock Name Stock Code Last Dealing Date\n\nLast Settlement Date for Settlement Instructions Expiry Date\n\nOrdinary Shares Note 1\n\n1. Dadi International Group Limited 8130 30/06/2025 10/12/2026 N/A 11/12/2026\n\n2. China Evergrande New Energy Vehicle Group Limited 708 31/03/2025 11/12/2026 N/A 14/12/2026\n\n3. Lajin Entertainment Network Group Limited 8172 12/11/2025 11/12/2026 N/A 14/12/2026\n\n編號 Ref. No.: PT/NIS/CCASS/440/2026\n\n日期 Date: 10/12/2026\n\nS tanley Ng Vice President Post Trade Operations Division\n\nNotes:",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-10",
+      "title": "Inter-commodity Spread pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_328_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 816,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_328_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Inter-commodity Spread》。正文：determined that, with effect from the commencement of trading on 14 December 2026 (including the mandatory…",
+      "key_points": [
+        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 14 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended.",
+        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng Index (Gross Total Return Index)"
+      ],
+      "key_dates": [
+        {
+          "date": "14 December 2026",
+          "kind": "effective",
+          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 14 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 14 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended.",
+        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng Index (Gross Total Return Index)"
+      ],
+      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 14 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended. The details can be found here .\n\n• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng Index (Gross Total Return Index)\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Inter-commodity Spread Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/328/2026 日期 Date: 10/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-10",
+      "title": "Arrangement of OMD Index Feed for Index Names Change for CSIC Indices",
+      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-10%20Arrangement%20of%20OMD%20Index%20Feed%20for%20Index%20Name%20Changes%20for%20CSIC%20Indexes.pdf",
+      "reference": "MDD/26/755",
+      "source_id": "HKEX-MARKET-DATA-NOTICES",
+      "source_label": "HKEX Market Data Client Notices",
+      "detection": "new_official_publication",
+      "source_text_chars": 2069,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-10%20Arrangement%20of%20OMD%20Index%20Feed%20for%20Index%20Name%20Changes%20for%20CSIC%20Indexes.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_notice",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Arrangement of OMD Index Feed for…》。正文：will change the index names of the following indices effective from 14 December 2026 (Monday) .",
+      "key_points": [
+        "Please be informed that China Securities Index Company Limited (CSIC) will change the index names of the following indices effective from 14 December 2026 (Monday) .",
+        "The name changes are updated in the Appendix A of OMD-C Interface Specifications (version 1.48) and OMD-C MMDH Interface Specifications (version 2.4) as enclosed.",
+        "The requirement on the use of index information shall remain unchanged.",
+        "Should you have any queries, please contact us at (852) 2211 6558 or send your questions to IVSupport@hkex.com.hk .",
+        "All document changes are summarised in the document history and highlighted with “|” on the left margin in the documents ."
+      ],
+      "key_dates": [
+        {
+          "date": "14 December 2026",
+          "kind": "effective",
+          "evidence": "Please be informed that China Securities Index Company Limited (CSIC) will change the index names of the following indices effective from 14 December 2026 (Monday) ."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Please be informed that China Securities Index Company Limited (CSIC) will change the index names of the following indices effective from 14 December 2026 (Monday) .",
+        "The name changes are updated in the Appendix A of OMD-C Interface Specifications (version 1.48) and OMD-C MMDH Interface Specifications (version 2.4) as enclosed.",
+        "The requirement on the use of index information shall remain unchanged."
+      ],
+      "source_excerpt": "Please be informed that China Securities Index Company Limited (CSIC) will change the index names of the following indices effective from 14 December 2026 (Monday) .\n\nThe name changes are updated in the Appendix A of OMD-C Interface Specifications (version 1.48) and OMD-C MMDH Interface Specifications (version 2.4) as enclosed. All document changes are summarised in the document history and highlighted with “|” on the left margin in the documents .\n\nThe requirement on the use of index information shall remain unchanged. Please refer to the Guiding Note on Use of Index Information Supplied by China Securities Index Company Limited published on HKEX website for the complete list of indexes and the terms and conditions.\n\nShould you have any queries, please contact us at (852) 2211 6558 or send your questions to IVSupport@hkex.com.hk .\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n10 December 2026 By Email Our Ref: MDD/26/755\n\nTo: Direct Connection Securities and Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”); and Independent Software Vendors (ISVs)\n\nCopy: Indirect Connection Securities and Derivatives Market Data Vendors and End Users\n\nArrangement of OMD Index Feed for Index Names Change for CSIC Indices\n\nH11143 CSI Hong Kong Connect Mainland Real Estate Index\n\n中證港股通內地 地產指數\n\n中證港股通內地 地產 產業 指數\n\nH11152",
       "summary_method": "extractive"
     },
     {
@@ -4014,144 +4163,12 @@
       ],
       "source_excerpt": "Pursuant to the share consolidation timetable issued by China Castson 81 Finance Company Limited (“ China Castson ”), the share consolidation of 20 existing shares of HK$0.01 each in China Castson into 1 consolidated share of HK$0.20 each will become effective on 27 November 2026. Shareholders, investors and market participants should read the China Castson ’s circulars and regulatory announcements in full including the terms and conditions of China Castson ’s share consolidation in dealing with China Castson ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of China Castson ’s OTP -C temporary stock page (stock code 2970) on 27 November 2026 . Calculation of the Adjusted Previous Closing Price will be based on China Castson ’s closing price on 26 November 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nFOR REFERENCE ONLY\n\nEnquiry Tel : Ms.\n\nCynthia Chiu (Tel: 2840 3076) or Mr.",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-26",
-      "title": "Display of Adjusted Previous Closing Price of Asiasec Properties Limited (stock code 271) on OTP-C for its 10-into-1 Share Consolidation on 27 November 2026 pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026192_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 3138,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026192_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will become effective on 27 November 2026.",
-      "key_points": [
-        "Pursuant to the share consolidation timetable issued by Asiasec Properties Limited (“ Asiasec Properties ”), the share consolidation of 10 existing shares into 1 consolidated share will become effective on 27 November 2026.",
-        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
-        "For illustration purpose, depending on Asiasec Properties’s closing price on 26 November 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Asiasec Properties’s OTP - C temporary stock page on 27 November 2026 as follows: -",
-        "Shareholders, investors and market participants should read the Asiasec Properties ’s circulars and regulatory announcements in full including the terms and conditions of Asiasec Properties ’s share consolidation in dealing with Asiasec Properties ’s shares.",
-        "If they are in doubt, they should consult their professional adviser(s)."
-      ],
-      "key_dates": [
-        {
-          "date": "27 November 2026",
-          "kind": "effective",
-          "evidence": "Pursuant to the share consolidation timetable issued by Asiasec Properties Limited (“ Asiasec Properties ”), the share consolidation of 10 existing shares into 1 consolidated share will become effective on 27 November 2026."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share consolidation timetable issued by Asiasec Properties Limited (“ Asiasec Properties ”), the share consolidation of 10 existing shares into 1 consolidated share will become effective on 27 November 2026.",
-        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
-        "For illustration purpose, depending on Asiasec Properties’s closing price on 26 November 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Asiasec Properties’s OTP - C temporary stock page on 27 November 2026 as follows: -"
-      ],
-      "source_excerpt": "Pursuant to the share consolidation timetable issued by Asiasec Properties Limited (“ Asiasec Properties ”), the share consolidation of 10 existing shares into 1 consolidated share will become effective on 27 November 2026. Shareholders, investors and market participants should read the Asiasec Properties ’s circulars and regulatory announcements in full including the terms and conditions of Asiasec Properties ’s share consolidation in dealing with Asiasec Properties ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Asiasec Properties ’s OTP -C temporary stock page (stock code 2966) on 27 November 2026 . Calculation of the Adjusted Previous Closing Price will be based on Asiasec Properties ’s closing price on 26 November 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n香港聯合交易所有限公司竭力確保其提供之資料準確可靠，惟不保證該等資料絕對正確，亦不對由於任何資料不確或遺漏所引之損失或損 害負上責任 ( 不論是民事侵權行為責任或合約責任或其他 ) 。\n\n…/2\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-26",
-      "title": "USD and CNH London Mini Futures Contracts Daily Maximum Fluctuation Price Band Reference Price pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_244_26_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1536,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_244_26_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《USD and CNH London Mini Futures…》。正文：published by the London Metal Exchange (LME) for the corresponding LME contract is greater than 5%, LME…",
-      "key_points": [
-        "Due to the difference between the HKFE T-session Close of the following USD London Mini Futures Contract and the Closing Price published by the London Metal Exchange (LME) for the corresponding LME contract is greater than 5%, LME Closing Price is used as the reference price to determine the Maximum Fluctuation price band effective on 26 November 2026 (Thursday) for below markets:",
-        "This circular has been issued in the English language with a separate Chinese language translation.",
-        "Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/Global/Exchange/Privacy-Policy?sc_lang=en",
-        "If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail."
-      ],
-      "key_dates": [
-        {
-          "date": "26 November 2026",
-          "kind": "effective",
-          "evidence": "Due to the difference between the HKFE T-session Close of the following USD London Mini Futures Contract and the Closing Price published by the London Metal Exchange (LME) for the corresponding LME contract is greater than 5%, LME Closing Price is used as the reference price to determine the Maximum Fluctuation price band effective on 26 November 2026 (Thursday) for below markets:"
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Due to the difference between the HKFE T-session Close of the following USD London Mini Futures Contract and the Closing Price published by the London Metal Exchange (LME) for the corresponding LME contract is greater than 5%, LME Closing Price is used as the reference price to determine the Maximum Fluctuation price band effective on 26 November 2026 (Thursday) for below markets:",
-        "This circular has been issued in the English language with a separate Chinese language translation.",
-        "Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/Global/Exchange/Privacy-Policy?sc_lang=en"
-      ],
-      "source_excerpt": "Due to the difference between the HKFE T-session Close of the following USD London Mini Futures Contract and the Closing Price published by the London Metal Exchange (LME) for the corresponding LME contract is greater than 5%, LME Closing Price is used as the reference price to determine the Maximum Fluctuation price band effective on 26 November 2026 (Thursday) for below markets:\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n1 All calls to the HKATS hotline would be recorded. Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/Global/Exchange/Privacy-Policy?sc_lang=en\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nDaily Maximum Fluctuation Price Band Product Name Lower Limit Upper Limit USD London Tin Mini Futures (LUS) 31,603 42,756\n\nCNH London Tin Mini Futures (LRS) 210,940 285,380\n\nThomas Lam Senior Vice President Trading Department Operations Division\n\nSubject: USD and CNH London Mini Futures Contracts Daily Maximum Fluctuation Price Band Reference Price\n\nEnquiry: H KATS ( Hotline 1 : 2211 - 6360 E - mail: hkatssupport@hkex.com.hk )\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-11-26",
-      "title": "Exchange’s Disciplinary Action against China Evergrande Group (In Liquidation) (Delisted, Previous Stock Code: 3333), Evergrande Property Services Group Limited (Stock Code: 6666) and Seven Directors",
-      "official_url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261126news?sc_lang=en",
-      "source_id": "DEDUP-00033",
-      "source_label": "HKEX Regulatory Announcements",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "enforcement",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-11-26",
-      "title": "New Articles of Association Approved pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2026/2611262news/2611262news_e.pdf",
-      "source_id": "HKEX-CORP-NEWS",
-      "source_label": "HKEX Corporate News Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 2128,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/News/News-Release/2026/2611262news/2611262news_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "corporate_news",
-      "impact_status": "no_clear_impact",
-      "human_review_required": true,
-      "summary": "HKEX发布《New Articles of Association…》。正文：Pursuant to Chapter 38 of the Rules Governing the Listing of Securities on The Stock Exchange of Hong Kong…",
-      "key_points": [
-        "Pursuant to Chapter 38 of the Rules Governing the Listing of Securities on The Stock Exchange of Hong Kong Limited, the Securities and Futures Commission regulates Hong Kong Exchanges and Clearing Limited in relation to the listing of its shares on The Stock Exchange of Hong Kong Limited.",
-        "Reference is made to the announcements issued by Hong Kong Exchanges and Clearing Limited (“HKEX”) on 8 October 2026, 6 November 2026 and 16 November 2026, which include, among others, the proposed adoption of HKEX’s new Articles of Association (“New Articles”), the passing of the special resolution for the proposed adoption of the New Articles at the general meeting of HKEX held on 6 November 2026, and notification of specified date under the Uncertificated Securities Market Regime, respectively.",
-        "HKEX is pleased to announce that the New Articles have been approved by the Securities and Futures Commission (“SFC”) on 26 November 2026 and have taken effect immediately upon the SFC’s approval.",
-        "As at the date of this announcement, HKEX’s Board of Directors comprises 12 Independent Non-executive Directors, namely Mr Carlson TONG (Chairman), Mr Nicholas Charles ALLEN, Mr Peter Wilhelm Hubert BRIEN, Mr Chan Kam Wing, Clement, Mr CHAN Kin Por, Ms CHEUNG Ming Ming, Anna, Mr CHIA Pun Kok, Herbert, Ms DING Chen, Ms KWOK Pui Fong, Miranda, Mr Gordon Robert Halyburton ORR, Mr YAM Chi Kwong, Joseph and Mr ZHANG Yichen, and one Executive Director, Ms CHAN Yiting, Bonnie, who is also the Chief Executive of HKEX.",
-        "The New Articles are published on the HKEXnews website ( www.hkexnews.hk ) and the HKEX Group website ( www.hkexgroup.com )."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to Chapter 38 of the Rules Governing the Listing of Securities on The Stock Exchange of Hong Kong Limited, the Securities and Futures Commission regulates Hong Kong Exchanges and Clearing Limited in relation to the listing of its shares on The Stock Exchange of Hong Kong Limited.",
-        "Reference is made to the announcements issued by Hong Kong Exchanges and Clearing Limited (“HKEX”) on 8 October 2026, 6 November 2026 and 16 November 2026, which include, among others, the proposed adoption of HKEX’s new Articles of Association (“New Articles”), the passing of the special resolution for the proposed adoption of the New Articles at the general meeting of HKEX held on 6 November 2026, and notification of specified date under the Uncertificated Securities Market Regime, respectively.",
-        "HKEX is pleased to announce that the New Articles have been approved by the Securities and Futures Commission (“SFC”) on 26 November 2026 and have taken effect immediately upon the SFC’s approval."
-      ],
-      "source_excerpt": "Pursuant to Chapter 38 of the Rules Governing the Listing of Securities on The Stock Exchange of Hong Kong Limited, the Securities and Futures Commission regulates Hong Kong Exchanges and Clearing Limited in relation to the listing of its shares on The Stock Exchange of Hong Kong Limited. The Securities and Futures Commission takes no responsibility for the contents of this announcement, makes no representation as to its accuracy or completeness, and expressly disclaims any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the contents of this announcement.\n\nReference is made to the announcements issued by Hong Kong Exchanges and Clearing Limited (“HKEX”) on 8 October 2026, 6 November 2026 and 16 November 2026, which include, among others, the proposed adoption of HKEX’s new Articles of Association (“New Articles”), the passing of the special resolution for the proposed adoption of the New Articles at the general meeting of HKEX held on 6 November 2026, and notification of specified date under the Uncertificated Securities Market Regime, respectively.\n\nHKEX is pleased to announce that the New Articles have been approved by the Securities and Futures Commission (“SFC”) on 26 November 2026 and have taken effect immediately upon the SFC’s approval. The New Articles are published on the HKEXnews website ( www.hkexnews.hk ) and the HKEX Group website ( www.hkexgroup.com ).\n\nNew Articles of Association Approved",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 1,
-    "succeeded": 1,
+    "attempted": 4,
+    "succeeded": 4,
     "failed": 0,
     "pending": 0
   }
