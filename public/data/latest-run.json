@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-16T08:32:29.340Z",
+  "generated_at": "2026-12-16T21:02:50.759Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 7685,
+  "duration_ms": 6124,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 3498,
+      "duration_ms": 3461,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 5338,
+      "duration_ms": 2495,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 2109,
+      "duration_ms": 4142,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 5179,
+      "duration_ms": 2800,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2163,
-      "count": 10
+      "duration_ms": 4892,
+      "count": 4
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 2845,
+      "duration_ms": 3685,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3933,
+      "duration_ms": 4157,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1779,
+      "duration_ms": 2225,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2285,
+      "duration_ms": 2516,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2283,
+      "duration_ms": 2514,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2283,
+      "duration_ms": 2514,
       "count": 6
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2283,
+      "duration_ms": 2514,
       "count": 6
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2283,
+      "duration_ms": 2514,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2283,
+      "duration_ms": 2514,
       "count": 5
     }
   ],
@@ -320,6 +320,113 @@
         "Mr Daniel Leong, Executive Director and Chief Executive Officer of the HKMCA, said, “We are delighted to partner with Lok Sin Tong to promote the concept of a sustainable retirement lifestyle and share information on cross-boundary retirement."
       ],
       "source_excerpt": "HKMC Annuity Limited (HKMCA), a wholly-owned subsidiary of The Hong Kong Mortgage Corporation Limited, and The Lok Sin Tong Benevolent Society, Kowloon (Lok Sin Tong), have recently collaborated to organise a series of public education activities aimed at providing the public with more information regarding cross-boundary retirement in the Greater Bay Area (GBA) and retirement financial planning.\n\nSince early 2026, both parties have co-organised various public education and outreach events, reaching over 1,000 participants. Notably, the HKMCA participated in two seminars organised by Lok Sin Tong's Neighbourhood Elderly Centres, where licensed annuity consultants of the HKMCA addressed common misconceptions about the HKMC Annuity Plan among the silver-aged community. Lok Sin Tong also shared information about its two partnered residential care homes for the elderly (RCHEs) in Guangzhou, and healthcare services and facilities in the GBA, helping the public understand various aspects of retirement and promoting the concept of a sustainable retirement lifestyle.\n\nMr Daniel Leong, Executive Director and Chief Executive Officer of the HKMCA, said, “We are delighted to partner with Lok Sin Tong to promote the concept of a sustainable retirement lifestyle and share information on cross-boundary retirement.\n\nPublic Education Activities Reach Over 1,000 Participants\n\nOn-site Visit to Guangdong RCHE Helps Understand Cross-boundary Retirement Arrangements in the GBA\n\n16 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-16",
+      "title": "Stock Admission - China Connect Securities under Shenzhen-Hong Kong Stock Connect pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_452_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 5197,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_452_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Stock Admission - China Connect…》。正文：will be eligible for trading under Shenzhen- Hong Kong Stock Connect as announced by the Exchange on 11…",
+      "key_points": [
+        "The following China Connect Securities, which will be eligible for trading under Shenzhen- Hong Kong Stock Connect as announced by the Exchange on 11 Dec 2026, will be admitted to CCASS as Eligible Securities with effect from their respective commencement date of trading.",
+        "- China Connect Securities under Shenzhen-Hong Kong Stock Connect",
+        "(1) The list of China Connect Securities for trading on the next trading day (“T Day”) is normally confirmed one business day before T Day.",
+        "(2) China Connect Securities are represented by 6-digit stock codes on the Shenzhen Stock Exchange (“S ZSE Stock Code”).",
+        "(3) The English stock short names will follow the official English stock short names published by Shenzhen Stock Exchange ( http://www.szse.cn/English/siteMarketData/siteMarketDatas/stocks/index.html ) for China Connect Securities as far as possible in CCASS."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following China Connect Securities, which will be eligible for trading under Shenzhen- Hong Kong Stock Connect as announced by the Exchange on 11 Dec 2026, will be admitted to CCASS as Eligible Securities with effect from their respective commencement date of trading.",
+        "- China Connect Securities under Shenzhen-Hong Kong Stock Connect",
+        "(1) The list of China Connect Securities for trading on the next trading day (“T Day”) is normally confirmed one business day before T Day."
+      ],
+      "source_excerpt": "The following China Connect Securities, which will be eligible for trading under Shenzhen- Hong Kong Stock Connect as announced by the Exchange on 11 Dec 2026, will be admitted to CCASS as Eligible Securities with effect from their respective commencement date of trading. Trades in such China Connect Securities will be cleared and settled in Renminbi under the Continuous Net Settlement System of CCASS in accordance with the General Rules of HKSCC and the HKSCC Operational Procedures. No deposit and withdrawal services will be provided by HKSCC in respect of China Connect Securities.\n\n- China Connect Securities under Shenzhen-Hong Kong Stock Connect\n\n(1) The list of China Connect Securities for trading on the next trading day (“T Day”) is normally confirmed one business day before T Day. Should there be any changes in the information provided in this circular, a separate circular will be published by HKSCC.\n\n(2) China Connect Securities are represented by 6-digit stock codes on the Shenzhen Stock Exchange (“S ZSE Stock Code”). The same 6 -digit SZSE Stock Codes will be used for trading under Shenzhen -Hong Kong Stock Connect. As CCASS currently adopts a 5-digit stock code system, each SZSE Stock Code will be mapped to a unique 5-digit stock code for use in CCASS (“CCASS Stock Code”) .\n\nEnglish stock short names in CCASS will carry a suffix “+A” and will be for use in CCASS only.\n\n通告 CIRCULAR\n\nCompany Name\n\nSZSE Stock Code CCASS Stock Code Par Value (RMB)\n\n1.\n\n2.\n\n編號 Ref.\n\n4.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-16",
+      "title": "Stock Admission - China Connect Securities under Shanghai-Hong Kong Stock Connect pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_451_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 5620,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_451_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Stock Admission - China Connect…》。正文：will be eligible for trading under Shanghai- Hong Kong Stock Connect as announced by the Exchange on 11…",
+      "key_points": [
+        "The following China Connect Securities, which will be eligible for trading under Shanghai- Hong Kong Stock Connect as announced by the Exchange on 11 Dec 2026, will be admitted to CCASS as Eligible Securities with effect from their respective commencement date of trading.",
+        "- China Connect Securities under Shanghai-Hong Kong Stock Connect",
+        "(1) The list of China Connect Securities for trading on the next trading day (“T Day”) is normally confirmed one business day bef ore T Day.",
+        "Trades in such China Connect Securities will be cleared and settled in Renminbi under the Continuous Net Settlement System of CCASS in accordance with the General Rules of HKSCC and the HKSCC Operational Procedures.",
+        "No deposit and withdrawal services will be provided by HKSCC in respect of China Connect Securities."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following China Connect Securities, which will be eligible for trading under Shanghai- Hong Kong Stock Connect as announced by the Exchange on 11 Dec 2026, will be admitted to CCASS as Eligible Securities with effect from their respective commencement date of trading.",
+        "- China Connect Securities under Shanghai-Hong Kong Stock Connect",
+        "(1) The list of China Connect Securities for trading on the next trading day (“T Day”) is normally confirmed one business day bef ore T Day."
+      ],
+      "source_excerpt": "The following China Connect Securities, which will be eligible for trading under Shanghai- Hong Kong Stock Connect as announced by the Exchange on 11 Dec 2026, will be admitted to CCASS as Eligible Securities with effect from their respective commencement date of trading. Trades in such China Connect Securities will be cleared and settled in Renminbi under the Continuous Net Settlement System of CCASS in accordance with the General Rules of HKSCC and the HKSCC Operational Procedures. No deposit and withdrawal services will be provided by HKSCC in respect of China Connect Securities.\n\n- China Connect Securities under Shanghai-Hong Kong Stock Connect\n\n(1) The list of China Connect Securities for trading on the next trading day (“T Day”) is normally confirmed one business day bef ore T Day.\n\nShould there be any changes in the information provided in this circular, a separate circular will be published by HKSCC. (2) China Connect Securities are represented by 6- digit stock codes on the Shanghai Stock Exchange (“SSE Stock Code”).\n\nThe same 6 - digit SSE Stock Codes will be used for trading under Shanghai-Hong Kong Stock Connect.\n\nHowever, due to the difference in system design, the two sets of names may differ in some cases.\n\nEnglish stock short names for China Connect Securities in CCASS will carry a suffix “ - A”.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n1.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-16",
+      "title": "Trading Arrangements of E Fund (HK) HKEX Tech 100 Index Daily (2x) Leveraged Product and E Fund (HK) HKEX Tech 100 Index Daily (-2x) Inverse Product pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_201_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3546,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_201_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Trading Arrangements of E Fund…》；对象：Exchange Participants。正文：Exchange Participants are requested to note that E Fund (HK) HKEX Tech 100 Index…",
+      "key_points": [
+        "Exchange Participants are requested to note that E Fund (HK) HKEX Tech 100 Index Daily (2x) Leveraged Product (Stock Code: 7225) and E Fund (HK) HKEX Tech 100 Index Daily (-2x) Inverse Product (Stock Code: 7525) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 17 December 2026 (Thursday) .",
+        "Securities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned Product(s) effective the same day.",
+        "Please refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time.",
+        "Exchange Participants should advise their clients to carefully consider whether trading in the L&I Products is/are appropriate for them in light of their understanding of the product nature and characteristics, their own investment objectives, skills and experience, financial resources, risk tolerance and other relevant circumstances prior to making any decision.",
+        "As stated in the SFC’s “ Circular on listed structured funds ”, L&I Products are derivative products."
+      ],
+      "key_dates": [
+        {
+          "date": "17 December 2026",
+          "kind": "effective",
+          "evidence": "Exchange Participants are requested to note that E Fund (HK) HKEX Tech 100 Index Daily (2x) Leveraged Product (Stock Code: 7225) and E Fund (HK) HKEX Tech 100 Index Daily (-2x) Inverse Product (Stock Code: 7525) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 17 December 2026 (Thursday) ."
+        }
+      ],
+      "affected_parties": [
+        "Exchange Participants"
+      ],
+      "evidence": [
+        "Exchange Participants are requested to note that E Fund (HK) HKEX Tech 100 Index Daily (2x) Leveraged Product (Stock Code: 7225) and E Fund (HK) HKEX Tech 100 Index Daily (-2x) Inverse Product (Stock Code: 7525) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 17 December 2026 (Thursday) .",
+        "Securities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned Product(s) effective the same day.",
+        "Please refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time."
+      ],
+      "source_excerpt": "Exchange Participants are requested to note that E Fund (HK) HKEX Tech 100 Index Daily (2x) Leveraged Product (Stock Code: 7225) and E Fund (HK) HKEX Tech 100 Index Daily (-2x) Inverse Product (Stock Code: 7525) have been authorized under collective investment scheme by the Securities and Futures Commission and are expected to commence trading on the Exchange and admitted to the list of Designated Securities eligible for short selling on 17 December 2026 (Thursday) . Investors should always refer to the details about the Product(s) provided by the Fund Manager, e.g. Net Asset Value per Unit, before trading the Product(s). Detail of the trading arrangements ( Attachment 1 ) are attached for reference.\n\nSecurities Market Maker permit(s) has/have been granted for relevant Exchange Participant(s) to make market for the abovementioned Product(s) effective the same day. The Securities Market Maker(s) is/are listed in Attachment 1 for reference. The Securities Market Maker(s) is/are subject to the market making obligations set out in Attachment 2 of this circular and Securities Market Maker Regulations of the Rules of the Exchange.\n\nPlease refer to ETP webpage for any changes of trading arrangement, including but not limited to Spread Table applied, Market Making Obligations applicable for Securities Market Maker(s), etc., from time to time.\n\nTrading in the Leveraged and Inverse Product(s) (L&I Product(s)) may not be suitable for all members of the public.\n\n通告 CIRCULAR\n\n編號 Ref.",
       "summary_method": "extractive"
     },
     {
@@ -4088,117 +4195,12 @@
       ],
       "source_excerpt": "Further to the circular issued by The Stock Exchange of Hong Kong Limited (“Exchange”) on 01 December 2026 (Ref. No. CT/191/26 ) regarding the trading arrangements on the upcoming Christmas’ Eve, New Year’s Eve and Lunar New Year’s Eve, CCASS Participants (“CPs”) please be reminde d of the below arrangements for the Hong Kong securities market as prescribed by Hong Kong Securities Clearing Company Limited (“HKSCC”).\n\nThere will be no afternoon trading session for the Hong Kong securities market on the coming Christmas Eve (Thursday, 24 December 2026) and New Year’s Eve (Thursday, 31 December 2026). Moreover, it is an Non-Settlement Day for all Exchange Trades and Non-Exchange Trades (i.e. Settlement Instruction and Investor Settlement Instruction) on these holiday eves. With reference to the circulars issued by HKSCC on 27 November 2026 (Ref. No. PT/SCS/CCASS/044/2026 ), the half- day trading (“HDT”) day with settlement services will be implemented with effect from Friday, 29 January 2027 and the first HDT settlement day will be Lunar New Year’s Eve, 5 February 2027 .\n\nAs there will be an Non-Settlement Day on the Christmas Eve and New Year ’ s Eve mentioned above, Exchange Trades concluded by Clearing Participants and Non-Clearing Participants (where applicable) originally to be settled on holiday eve will be postponed to the next Settlement Day.\n\nPlease refer to Appendix for more details.\n\nOther buy-in procedures will be conducted as usual.\n\n通告 CIRCULAR\n\n編號 Ref.\n\n1.\n\n2.\n\n3.",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-01",
-      "title": "Clearing Arrangements during eves of Christmas, New Year and Lunar New Year pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_092_Eng_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2168,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEOCH/2026/ce_SEOCH_092_Eng_2026.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Clearing Arrangements during eves…》。正文：SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of…",
-      "key_points": [
-        "SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027):",
-        "There will only be Half Day trading for Monthly and Weekly Stock Options",
-        "Deadline for input and submission of post-trade transaction requests at DCASS Please note that 14:30 is the deadline for CPs to input and submit post-trade transaction requests at DCASS.",
-        "DCASS report availability time The preliminary risk parameter file will be available at around 15:00 and the DCASS day end clearing reports will be available after 15:30.",
-        "CCMS processing and services schedule There will be no change to the daily CCMS services schedule, including the 11: 00 deadline for submission of collateral deposit / withdrawal instructions and the CCMS report availability time."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027):",
-        "There will only be Half Day trading for Monthly and Weekly Stock Options",
-        "Deadline for input and submission of post-trade transaction requests at DCASS Please note that 14:30 is the deadline for CPs to input and submit post-trade transaction requests at DCASS."
-      ],
-      "source_excerpt": "SEOCH Participants (“CPs”) please be reminded of the clearing arrangements on upcoming eves of Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027):\n\n1. There will only be Half Day trading for Monthly and Weekly Stock Options\n\n2. Deadline for input and submission of post-trade transaction requests at DCASS Please note that 14:30 is the deadline for CPs to input and submit post-trade transaction requests at DCASS. CPs should report to SEOCH as early as possible should they encounter or expect to encounter any issue that may result in their inability to complete the post-trade transactions by 14:30.\n\n3. DCASS report availability time The preliminary risk parameter file will be available at around 15:00 and the DCASS day end clearing reports will be available after 15:30. There will be no change to remaining DCASS risk management reports and data files availability time.\n\n4. CCMS processing and services schedule There will be no change to the daily CCMS services schedule, including the 11: 00 deadline for submission of collateral deposit / withdrawal instructions and the CCMS report availability time.\n\n香 港 聯 合 交 易 所 期 權 結 算 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE SEHK OPTIONS CLEARING HOUSE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n1 All calls to and from the Enquiry Hotline may be recorded. HKEX Privacy Notice is available here .\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-01",
-      "title": "Clearing Arrangements during Christmas, New Year and Lunar New Year pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_091_Eng_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 7597,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_091_Eng_2026.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Clearing Arrangements during…》。正文：HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming…",
-      "key_points": [
-        "HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming Christmas, New Year and Lunar New Year:",
-        "• for T Session is 20:30 • for T+1 Session is 03:00",
-        "HKEX Privacy Notice is available here . 2 Holiday trading exchange contracts include: MSCI Index Futures and Options, Currency Futures and Options, and 5-Year China Government Bond Futures.",
-        "Note: • Holiday Trading Clearing Participants ( “ H CPs 4 ” ) are reminded that the preliminary risk parameter files will be released at approximately 15:00, 19:00, and 20:00, respectively. • Non-H CPs are reminded that the preliminary risk parameter file will be released at approximately 15:00.",
-        "Christmas Day (Friday, 25 December 2026) The upcoming Christmas Day is a Holiday Trading Day."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming Christmas, New Year and Lunar New Year:",
-        "• for T Session is 20:30 • for T+1 Session is 03:00",
-        "HKEX Privacy Notice is available here . 2 Holiday trading exchange contracts include: MSCI Index Futures and Options, Currency Futures and Options, and 5-Year China Government Bond Futures."
-      ],
-      "source_excerpt": "HKCC Participants (“CPs”) please be reminded of the clearing arrangements during the period of upcoming Christmas, New Year and Lunar New Year:\n\n• for T Session is 20:30 • for T+1 Session is 03:00\n\n1 All calls to and from the Enquiry Hotline may be recorded. HKEX Privacy Notice is available here . 2 Holiday trading exchange contracts include: MSCI Index Futures and Options, Currency Futures and Options, and 5-Year China Government Bond Futures. For details, please visit HKEX website 3 T+1 Session only applicable for MSCI Index Futures and Currency Futures\n\nNote: • Holiday Trading Clearing Participants ( “ H CPs 4 ” ) are reminded that the preliminary risk parameter files will be released at approximately 15:00, 19:00, and 20:00, respectively. • Non-H CPs are reminded that the preliminary risk parameter file will be released at approximately 15:00.\n\n2. Christmas Day (Friday, 25 December 2026) The upcoming Christmas Day is a Holiday Trading Day. CPs please refer to the below table for details: Items Details\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Clearing Arrangements during Christmas, New Year and Lunar New Year Enquiry: DCASS Hotline: 2979 7222 1 / Email: clearingpsd@hkex.com.hk\n\n1. Christmas Eve (Thursday, 24 December 2026) and Lunar New Year ’s Eve (Friday, 5 February 2027)\n\n5-Year China Government Bond Futures:\n\nHalf Trading Day only\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-01",
-      "title": "(1) Trading Arrangements; and (2) Submission of Stamp Duty Daily Return, Options Market Maker Jobbing Transaction Composite Reporting Form, ETF Market Makers Underlying Stock Transactions Reporting Form, ETF Market Makers Underlying Stock Transactions Reporting Form (Supplemental) and DCMM Activity Form During Eves of Christmas, New Year and Lunar New Year pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 6012,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_191_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《(1) Trading Arrangements; and (2)…》。正文：will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas…",
-      "key_points": [
-        "Exchange Participants (EPs) are requested to note that in accordance with Rule 501 of the Rules of the Exchange on trading hours, there will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027).",
-        "Also, there will be no settlement services on eves of coming Christmas and New Year.",
-        "With reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027.",
-        "The special arrangements below apply because settlement services will not be available on coming Christmas Eve or New Year’s Eve.",
-        "For reference, the respective first days of ex-entitlements quotation of securities which are different from the normal schedule is summarized below:"
-      ],
-      "key_dates": [
-        {
-          "date": "29 January 2027",
-          "kind": "effective",
-          "evidence": "With reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Exchange Participants (EPs) are requested to note that in accordance with Rule 501 of the Rules of the Exchange on trading hours, there will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027).",
-        "Also, there will be no settlement services on eves of coming Christmas and New Year.",
-        "With reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027."
-      ],
-      "source_excerpt": "Exchange Participants (EPs) are requested to note that in accordance with Rule 501 of the Rules of the Exchange on trading hours, there will be no afternoon trading session in Hong Kong securities market on the eves of coming Christmas (Thursday, 24 December 2026), New Year (Thursday, 31 December 2026) and Lunar New Year (Friday, 5 February 2027).\n\nAlso, there will be no settlement services on eves of coming Christmas and New Year.\n\nWith reference to the Exchange circular dated 27 November 2026 (Ref No.: CT/186/26 ), settlement services in Hong Kong securities market on half- day trading (“HDT”) days will be implemented with effect from 29 January 2027. Upon implementation, HDT days will be treated as normal settlement days. The first HDT settlement day will be the Lunar New Year’s Eve , 5 February 2027.\n\nThe special arrangements below apply because settlement services will not be available on coming Christmas Eve or New Year’s Eve.\n\nFor reference, the respective first days of ex-entitlements quotation of securities which are different from the normal schedule is summarized below:\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n1. Trading Arrangements\n\nFor an issue of securities with its book closure date(s) commencing from First Ex-Entitlements Trading Date due to no settlement on the eve day\n\nHKEX Privacy Policy Statement is available here.\n\n編號 Ref.",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 11,
-    "succeeded": 11,
+    "attempted": 3,
+    "succeeded": 3,
     "failed": 0,
     "pending": 0
   }
