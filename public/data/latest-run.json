@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-17T13:00:24.521Z",
+  "generated_at": "2026-12-17T22:03:09.889Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 6746,
+  "duration_ms": 6021,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4899,
+      "duration_ms": 4842,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 5424,
+      "duration_ms": 4866,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 3158,
+      "duration_ms": 3664,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 2698,
+      "duration_ms": 3104,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 4354,
+      "duration_ms": 5516,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 1893,
+      "duration_ms": 2723,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 4357,
+      "duration_ms": 2731,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1567,
+      "duration_ms": 1159,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2520,
+      "duration_ms": 2730,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2516,
+      "duration_ms": 2728,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2516,
+      "duration_ms": 2728,
       "count": 6
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2516,
+      "duration_ms": 2728,
       "count": 6
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2516,
+      "duration_ms": 2728,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2516,
+      "duration_ms": 2728,
       "count": 5
     }
   ],
@@ -237,6 +237,38 @@
         "- 11 December 2026 - the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB)."
       ],
       "source_excerpt": "Holders of Futures Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on the following dates:\n\n- 16 December 2026 - the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and\n\n- 11 December 2026 - the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB).\n\nPlease refer to the lists which are available on the Government website ( http://www.gld.gov.hk/egazette/ ) and the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) respectively for details and if in doubt, consult your legal advisers.\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: LSD/096/2026 日期 Date: 17/12/2026\n\nSubject: United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575) United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB)\n\nEnquiry: Ms Ruby Chan 2840 3044\n\n(A) in the Gazette:\n\n(B) on the website of the Commerce and Economic Development Bureau (“CEDB”):\n\nLau Bik Yun, Vanessa Chief Executive",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-17",
+      "title": "United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575) / United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB) pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/098_26_SEHKUNSanctions_AntiTerrorism_Measures_ISIL_and_AlQaida_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1290,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/098_26_SEHKUNSanctions_AntiTerrorism_Measures_ISIL_and_AlQaida_e.pdf",
+      "regulatory_domain": "enforcement",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《United Nations (Anti-Terrorism…》。正文：published on the following dates: - 16 December 2026 - the updated list of terrorists and terrorist…",
+      "key_points": [
+        "Holders of Stock Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on the following dates:",
+        "- 16 December 2026 - the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and",
+        "- 11 December 2026 - the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB).",
+        "Please refer to the lists which are available on the Government website ( http://www.gld.gov.hk/egazette/ ) and the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) respectively for details and if in doubt, consult your legal advisers."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Holders of Stock Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on the following dates:",
+        "- 16 December 2026 - the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and",
+        "- 11 December 2026 - the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB)."
+      ],
+      "source_excerpt": "Holders of Stock Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on the following dates:\n\n- 16 December 2026 - the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and\n\n- 11 December 2026 - the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB).\n\nPlease refer to the lists which are available on the Government website ( http://www.gld.gov.hk/egazette/ ) and the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) respectively for details and if in doubt, consult your legal advisers.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: LSD/098/2026 日期 Date: 17/12/2026\n\nSubject: United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575) United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB)\n\nEnquiry: Ms Ruby Chan 2840 3044\n\n(A) in the Gazette:\n\n(B) on the website of the Commerce and Economic Development Bureau (“CEDB”):\n\nLau Bik Yun, Vanessa Chief Executive",
       "summary_method": "extractive"
     },
     {
@@ -4159,45 +4191,12 @@
       ],
       "source_excerpt": "The Hong Kong Monetary Authority (HKMA), as representative of the Hong Kong Special Administrative Region Government (HKSAR Government), announced that a tender of 5-year HKD institutional Government Bonds through the re-opening of existing Government Bond (issue number 05GB3106001) under the Infrastructure Bond Programme was held today (2 December).\n\nA total of HK$1.75 billion 5-year Government Bonds were offered today. A total of HK$6.762 billion tender applications were received. The bid-to-cover ratio, i.e. the ratio of bonds applied for to bonds issued, is 3.86. The average price accepted is 96.54, implying an annualised yield of 3.829%.\n\n* Calculated as the amount of bonds applied for over the amount of bonds issued.\n\n2 December 2026\n\nHKSAR INSTITUTIONAL GOVERNMENT BONDS TENDER RESULTS\n\nTender results of 5-year HKD HKSAR Institutional Government Bonds:-\n\nTender Date\n\nIssue Number\n\n05GB3106001 (Re-open)\n\nStock Code\n\n4206 (HKGB 2.96 3106)\n\nIssue and Settlement Date\n\n3 December 2026\n\nTenor\n\n5 years\n\nMaturity Date\n\n25 June 2031\n\nCoupon Rate\n\n2.96%\n\nAmount Applied\n\nAmount Allotted\n\nBid-to-Cover Ratio*\n\nAverage Price Accepted (Yield)\n\n96.54 (3.829%)\n\nLowest Price Accepted (Yield)\n\n96.25 (3.902%)\n\nPro-rata Ratio\n\nAbout 48%\n\nAverage Tender Price (Yield)\n\n95.83 (4.009%)",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-02",
-      "title": "HKMA, SFC, IA and MPFA Urge Public to Guard Against Scams and Frauds Following Data Breaches",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 4413,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/",
-      "regulatory_domain": "enforcement",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《HKMA, SFC, IA and MPFA Urge Public…》。正文：In recent weeks, cybersecurity incidents globally have resulted in data breaches at institutions…",
-      "key_points": [
-        "In recent weeks, cybersecurity incidents globally have resulted in data breaches at institutions across various sectors, including in Hong Kong.",
-        "Stolen data, which may include personal and financial information can be used to launch targeted scams and frauds with a financial nexus.",
-        "In view of these escalating risks, the Government announced measures on 30 November 2026 to strengthen cyber defences, personal data protection, post-incident handling and public education.",
-        "The fact that the other party can provide personal information and/or service subscription details does not supersede the need for verification.",
-        "Unsolicited authentication requests/notifications for funds transfer or transactions are major red flags."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "In recent weeks, cybersecurity incidents globally have resulted in data breaches at institutions across various sectors, including in Hong Kong.",
-        "Stolen data, which may include personal and financial information can be used to launch targeted scams and frauds with a financial nexus.",
-        "In view of these escalating risks, the Government announced measures on 30 November 2026 to strengthen cyber defences, personal data protection, post-incident handling and public education."
-      ],
-      "source_excerpt": "In recent weeks, cybersecurity incidents globally have resulted in data breaches at institutions across various sectors, including in Hong Kong. This trend is expected to persist as threat actors increasingly misuse emerging technologies to commit crimes with higher frequency, sophistication and impact.\n\nStolen data, which may include personal and financial information can be used to launch targeted scams and frauds with a financial nexus. For example, bad actors may impersonate service providers or financial institutions to deceive victims into disclosing further sensitive information, making payments or investments, or subscribing to financial services.\n\nIn view of these escalating risks, the Government announced measures on 30 November 2026 to strengthen cyber defences, personal data protection, post-incident handling and public education. In support of these measures, the Hong Kong Monetary Authority (HKMA), Securities and Futures Commission (SFC), Insurance Authority (IA) and Mandatory Provident Fund Schemes Authority (MPFA) urge members of the public to remain vigilant and adopt the following precautions:\n\nVerify communications: Do not trust unsolicited contacts. The fact that the other party can provide personal information and/or service subscription details does not supersede the need for verification. Verify sender phone numbers, addresses and links carefully and only act on requests received via official, verified channels.\n\n2 December 2026",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 4,
-    "succeeded": 4,
+    "attempted": 1,
+    "succeeded": 1,
     "failed": 0,
     "pending": 0
   }
