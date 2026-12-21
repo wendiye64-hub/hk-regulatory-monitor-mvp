@@ -1,109 +1,218 @@
 {
-  "generated_at": "2026-12-20T21:35:35.042Z",
+  "generated_at": "2026-12-21T05:38:00.682Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 4568,
+  "duration_ms": 6404,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 1863,
+      "duration_ms": 4681,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 4348,
+      "duration_ms": 2436,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 2610,
+      "duration_ms": 2284,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 2743,
+      "duration_ms": 4359,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2862,
+      "duration_ms": 5196,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3387,
+      "duration_ms": 1538,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 4542,
+      "duration_ms": 3994,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 2100,
+      "duration_ms": 1623,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 1806,
+      "duration_ms": 2858,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 1804,
+      "duration_ms": 2856,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 1804,
+      "duration_ms": 2856,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 1804,
+      "duration_ms": 2856,
       "count": 6
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 1804,
+      "duration_ms": 2856,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 1804,
+      "duration_ms": 2856,
       "count": 5
     }
   ],
   "items": [
+    {
+      "publication_date": "2026-12-21",
+      "title": "Bloks Group Limited (Stock Code : 325) - Change in Board Lot Size pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_457_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 4547,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_457_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Bloks Group Limited (Stock Code :…》。正文：will be changed from 300 shares to 100 shares with effect from 29 December 2026.",
+      "key_points": [
+        "Pursuant to the announcement of Bloks Group Limited (\"the Company\"), the board lot size of shares for trading will be changed from 300 shares to 100 shares with effect from 29 December 2026.",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
+        "However, for stock positions that remain unsettled between 29 December 2026 and 28 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
+        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
+        "With effect from 29 December 2026 until 28 January 2027, CCASS Depository will accept deposits of the existing share certificates under temporary stock code: 2903 and the new share certificates under stock code: 325 in accordance with the schedule as listed in Appendix II."
+      ],
+      "key_dates": [
+        {
+          "date": "29 December 2026",
+          "kind": "effective",
+          "evidence": "Pursuant to the announcement of Bloks Group Limited (\"the Company\"), the board lot size of shares for trading will be changed from 300 shares to 100 shares with effect from 29 December 2026."
+        },
+        {
+          "date": "22 January 2027",
+          "kind": "effective",
+          "evidence": "With effect from 22 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 325."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the announcement of Bloks Group Limited (\"the Company\"), the board lot size of shares for trading will be changed from 300 shares to 100 shares with effect from 29 December 2026.",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
+        "However, for stock positions that remain unsettled between 29 December 2026 and 28 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
+      ],
+      "source_excerpt": "Pursuant to the announcement of Bloks Group Limited (\"the Company\"), the board lot size of shares for trading will be changed from 300 shares to 100 shares with effect from 29 December 2026.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 29 December 2026 and 28 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\nWith effect from 22 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 325.\n\n1 Calls to and from the CCASS Hotline may be recorded. HKEX Privacy Notice is available here.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "2027 HKEX Calendar, Operation Calendar for Market Data Systems, and Index Feed Arrangement in Hong Kong Holidays",
+      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-21%202027%20HKEX%20Calendar,%20Operation%20Calendar%20for%20Market%20Data%20Systems,%20and%20Index%20Feed%20Arrangement%20in%20Hong%20Kong%20Holidays.pdf",
+      "reference": "MDD/26/779",
+      "source_id": "HKEX-MARKET-DATA-NOTICES",
+      "source_label": "HKEX Market Data Client Notices",
+      "detection": "new_official_publication",
+      "source_text_chars": 2466,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-21%202027%20HKEX%20Calendar,%20Operation%20Calendar%20for%20Market%20Data%20Systems,%20and%20Index%20Feed%20Arrangement%20in%20Hong%20Kong%20Holidays.pdf",
+      "regulatory_domain": "market_infrastructure",
+      "change_type": "official_notice",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《2027 HKEX Calendar, Operation…》。正文：The 2027 HKEX Calendar is now available on HKEX website via th e path “News Centre” > “ HKEX Calendar ”.",
+      "key_points": [
+        "The 2027 HKEX Calendar is now available on HKEX website via th e path “News Centre” > “ HKEX Calendar ”.",
+        "For Market Data Systems in HKEX, please refer to the enclosed 2027 Operation Calendar of Market Data Systems and 2027 Index Feed Arrangement in Hong Kong Holidays.",
+        "1) Orion Market Data – China Connect (“OMD-CC”) will only be operating on the Northbound Trading days.",
+        "2) Issuer Information feed Service (“IIS”) will be operating in accordance with the publication window.",
+        "3) For Orion Market Data Index Feed (“OMD Index Feed”), please refer to 2027 Index Feed Arrangement in Hong Kong Holidays."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The 2027 HKEX Calendar is now available on HKEX website via th e path “News Centre” > “ HKEX Calendar ”.",
+        "For Market Data Systems in HKEX, please refer to the enclosed 2027 Operation Calendar of Market Data Systems and 2027 Index Feed Arrangement in Hong Kong Holidays.",
+        "1) Orion Market Data – China Connect (“OMD-CC”) will only be operating on the Northbound Trading days."
+      ],
+      "source_excerpt": "The 2027 HKEX Calendar is now available on HKEX website via th e path “News Centre” > “ HKEX Calendar ”.\n\nFor Market Data Systems in HKEX, please refer to the enclosed 2027 Operation Calendar of Market Data Systems and 2027 Index Feed Arrangement in Hong Kong Holidays. Please note that:\n\n1) Orion Market Data – China Connect (“OMD-CC”) will only be operating on the Northbound Trading days. Please refer to the Trading Calendar of Stock Connect in HKEX website;\n\n2) Issuer Information feed Service (“IIS”) will be operating in accordance with the publication window. Please refer to the IIS Transmission Specification for the arrangement;\n\n3) For Orion Market Data Index Feed (“OMD Index Feed”), please refer to 2027 Index Feed Arrangement in Hong Kong Holidays. Index data will be disseminating on some non-trading days of Hong Kong for the real-time index data which is calculated and disseminated by the index complier on that day. For those OMD Index Feed channels which do not have index data calculated by the index compiler on the non-trading days, only heartbeat message will be transmitted.\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n21 December 2026 By Email Our Ref: MDD/26/779\n\nCopy: Indirect Connection Market Data Vendors and End Users; and Independent Software Vendors (“ISVs”)",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "The People’s Bank of China will issue Renminbi Bills through Central Moneymarkets Unit of Hong Kong Monetary Authority",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 532,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《The People’s Bank of China will…》。正文：will issue Renminbi Bills through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (the…",
+      "key_points": [
+        "The People’s Bank of China (the PBOC) will issue Renminbi Bills through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (the HKMA).",
+        "Please find attached the tender notice and the tender information memorandum of the Renminbi Bills to be issued by the PBOC.",
+        "Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The People’s Bank of China (the PBOC) will issue Renminbi Bills through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (the HKMA).",
+        "Please find attached the tender notice and the tender information memorandum of the Renminbi Bills to be issued by the PBOC.",
+        "Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA."
+      ],
+      "source_excerpt": "The People’s Bank of China (the PBOC) will issue Renminbi Bills through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (the HKMA). Please find attached the tender notice and the tender information memorandum of the Renminbi Bills to be issued by the PBOC. Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA.\n\nAnnexes:\n\n1. Tender notice\n\n2. Tender information memorandum\n\n3. Tender-related information\n\n21 December 2026",
+      "summary_method": "extractive"
+    },
     {
       "publication_date": "2026-12-18",
       "title": "Double-Spread Arrangement for Selected Stock Option Classes pdf",
@@ -4093,114 +4202,12 @@
       "evidence": [],
       "source_excerpt": "",
       "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-12-03",
-      "title": "December 2026 - Discussion Paper on Extended Trading Hours for the Hong Kong Securities Market",
-      "official_url": "https://www.hkex.com.hk/News/Market-Consultations/2016-to-Present/December-2026-Extended-Trading-Hours-for-the-Hong-Kong-Securities-Market?sc_lang=en",
-      "source_id": "HKEX-MARKET-CONSULT",
-      "source_label": "HKEX Market Consultations",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "consultation_paper",
-      "impact_status": "potential_impact",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-12-03",
-      "title": "Changes of SZSE-Listed China Connect Securities List, List of Eligible SZSE Securities for Margin Trading and List of Eligible SZSE Securities for Short Selling pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_193_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1817,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_193_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Changes of SZSE-Listed China…》。正文：will be removed from the list of China Connect Securities and will be added to the list of Special China…",
-      "key_points": [
-        "With effect from 4 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.",
-        "Effective the same day , the above security will also be removed from the List of Eligible SZSE Securities for Margin Trading and the List of Eligible SZSE Securities for Short Selling.",
-        "The aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
-        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.",
-        "This circular has been issued in the English language with a separate Chinese language translation."
-      ],
-      "key_dates": [
-        {
-          "date": "4 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 4 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "With effect from 4 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.",
-        "Effective the same day , the above security will also be removed from the List of Eligible SZSE Securities for Margin Trading and the List of Eligible SZSE Securities for Short Selling.",
-        "The aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage."
-      ],
-      "source_excerpt": "With effect from 4 December 2026 , 1 security which is listed on Shenzhen Stock Exchange (\"SZSE\") will be removed from the list of China Connect Securities and will be added to the list of Special China Connect Securities which will be eligible for sell only in Northbound trading.\n\nEffective the same day , the above security will also be removed from the List of Eligible SZSE Securities for Margin Trading and the List of Eligible SZSE Securities for Short Selling.\n\nThe aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.\n\nWhen providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nOlivia Mak Senior Vice President Trading Department Operations Division\n\n1 All calls to and from the Participant General Enquiry Hotline may be recorded.\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-03",
-      "title": "Renminbi (RMB) Haircut pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CM2_048_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2463,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CM2_048_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Renminbi (RMB) Haircut》；对象：Clearing Participants。正文：determined to maintain the haircut rates of RMB as 1.0% with settlement currency…",
-      "key_points": [
-        "Please be advised that pursuant to CCASS Operational Procedures Sections 10.10.1 and 10.10A.1, HKSCC has determined to maintain the haircut rates of RMB as 1.0% with settlement currency prescribed in HKD and USD respectively after the close of business on 7 December 2026 .",
-        "Please be advised that pursuant to CCASS Operational Procedures Sections 10.10.1 and 10.10A.1, HKSCC has determined to maintain the haircut rate of USD as 0.7% with settlement currency prescribed in HKD after the close of business on 7 December 2026 .",
-        "Renminbi haircut rate applied to acceptance of HKD or USD as collateral for the early release of China Connect Securities that are Securities-on-hold",
-        "HKSCC has also determined to maintain the haircut rates of acceptance of HKD or USD as collateral for the early release of China Connect Securities that are Securities-on-hold.",
-        "Should you have any enquiries in relation to the above, please contact our hotline at 2979-7111 / 2979-7123."
-      ],
-      "key_dates": [
-        {
-          "date": "7 December 2026",
-          "kind": "effective",
-          "evidence": "The RMB haircut rates applied to HKD and USD will be 2.0% effective from 7 December 2026 ."
-        }
-      ],
-      "affected_parties": [
-        "Clearing Participants"
-      ],
-      "evidence": [
-        "Please be advised that pursuant to CCASS Operational Procedures Sections 10.10.1 and 10.10A.1, HKSCC has determined to maintain the haircut rates of RMB as 1.0% with settlement currency prescribed in HKD and USD respectively after the close of business on 7 December 2026 .",
-        "Please be advised that pursuant to CCASS Operational Procedures Sections 10.10.1 and 10.10A.1, HKSCC has determined to maintain the haircut rate of USD as 0.7% with settlement currency prescribed in HKD after the close of business on 7 December 2026 .",
-        "Renminbi haircut rate applied to acceptance of HKD or USD as collateral for the early release of China Connect Securities that are Securities-on-hold"
-      ],
-      "source_excerpt": "Please be advised that pursuant to CCASS Operational Procedures Sections 10.10.1 and 10.10A.1, HKSCC has determined to maintain the haircut rates of RMB as 1.0% with settlement currency prescribed in HKD and USD respectively after the close of business on 7 December 2026 . The haircut rates shall be applied when a Clearing Participant selects HKD or USD to settle Marks, Margin and Collateral requirements with settlement currency in RMB or vice versa. Clearing Participants should make necessary funding arrangements in relation to the adjustment on the haircut rate of RMB.\n\nPlease be advised that pursuant to CCASS Operational Procedures Sections 10.10.1 and 10.10A.1, HKSCC has determined to maintain the haircut rate of USD as 0.7% with settlement currency prescribed in HKD after the close of business on 7 December 2026 . The haircut rate shall be applied when a Clearing Participant selects HKD to settle Marks, Margin and Collateral requirements with settlement currency in USD or vice versa. Clearing Participants should make necessary funding arrangements to cover any shortfall to their Marks, Margin and Collateral requirements in relation to the adjustment on the haircut rate of USD.\n\n3. Renminbi haircut rate applied to acceptance of HKD or USD as collateral for the early release of China Connect Securities that are Securities-on-hold\n\nThe RMB haircut rates applied to HKD and USD will be 2.0% effective from 7 December 2026 .\n\n通告 CIRCULAR\n\nHKEX Privacy Notice is available here .",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 0,
-    "succeeded": 0,
+    "attempted": 3,
+    "succeeded": 3,
     "failed": 0,
     "pending": 0
   }
