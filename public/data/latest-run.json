@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-21T05:38:00.682Z",
+  "generated_at": "2026-12-21T15:16:37.362Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 6404,
+  "duration_ms": 7011,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4681,
+      "duration_ms": 2430,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 2436,
+      "duration_ms": 4478,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 2284,
+      "duration_ms": 2724,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4359,
+      "duration_ms": 4431,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 5196,
+      "duration_ms": 3222,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 1538,
+      "duration_ms": 1723,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3994,
+      "duration_ms": 4202,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1623,
+      "duration_ms": 666,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2858,
+      "duration_ms": 2605,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2856,
+      "duration_ms": 2604,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2856,
+      "duration_ms": 2604,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2856,
+      "duration_ms": 2604,
       "count": 6
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2856,
+      "duration_ms": 2604,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2856,
+      "duration_ms": 2604,
       "count": 5
     }
   ],
@@ -211,6 +211,270 @@
         "Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA."
       ],
       "source_excerpt": "The People’s Bank of China (the PBOC) will issue Renminbi Bills through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (the HKMA). Please find attached the tender notice and the tender information memorandum of the Renminbi Bills to be issued by the PBOC. Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA.\n\nAnnexes:\n\n1. Tender notice\n\n2. Tender information memorandum\n\n3. Tender-related information\n\n21 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "HKEX in 2026: Year in Review",
+      "official_url": "https://www.hkex.com.hk/News/News-Release/2026/261221news?sc_lang=en",
+      "source_id": "HKEX-CORP-NEWS",
+      "source_label": "HKEX Corporate News Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "corporate_news",
+      "impact_status": "no_clear_impact",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "Discontinuation of the Eligibility of CCASS Stocks pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_459_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1291,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_459_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Participants are therefore requested to note the following CCASS arrangements.…",
+      "key_points": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 1",
+        "Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 1"
+      ],
+      "source_excerpt": "With effect from the below-mentioned effective dates, the following securities will cease to be\n\nKong Limited. Participants are therefore requested to note the following CCASS arrangements.\n\nEffective Date for Discontinuing Eligibility in CCASS Note 1\n\n1. Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks Enquiry: Hotline at 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nEligible Securities in CCASS following the withdrawal of listing on The Stock Exchange of Hong\n\nStock Name Stock Code Last Dealing Date\n\nLast Settlement Date for Settlement Instructions Expiry Date\n\nProvisional Allotment Letters relating to Nil-paid Rights\n\nJIADING INTERNATIONAL GROUP HOLDINGS LIMITED – Provisional Allotment Letters relating to Nil-paid Rights\n\n8589 22/12/2026 29/12/2026 N/A 30/12/2026\n\nS tanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n編號 Ref. No.: PT/NIS/CCASS/459/2026\n\n日期 Date: 21/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "Stock Admission - New Listing of Securities pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_458_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1712,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_458_2026.pdf",
+      "regulatory_domain": "listing_rules",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Stock Admission - New Listing of…》。正文：The following securities have been approved for admission into CCASS for clearing, settlement,",
+      "key_points": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty",
+        "case such trades will be settled on a trade-for-trade (TFT) basis.",
+        "Effective Date for Settlement (Exchange trades) and Deposits Note 2"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty"
+      ],
+      "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nProvisional Allotment Letters relating to Nil-paid Rights\n\nLitian Pictures Holdings Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2995 10,000 23/12/2026 24/12/2026\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational\n\nProcedures.\n\n編號 Ref. No.: PT/NIS/CCASS/458/2026\n\n日期 Date: 21/12/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n1.\n\n2.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "Display of Adjusted Previous Closing Price of Wing Chi Holdings Limited (stock code 6080) on OTP-C for its 1-for-2 Rights Issue on Ex-Rights Date, 23 December 2026 pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026214_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3557,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026214_e.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will be marked “ex - rights” on 23 December 2026, the Ex-Rights Date.",
+      "key_points": [
+        "Pursuant to the rights issue timetable issued by Wing Chi Holdings Limited (“ Wing Chi ”), Wing Chi ’s shares (stock code 6080) will be marked “ex - rights” on 23 December 2026, the Ex-Rights Date.",
+        "HK$0.07 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 1 rights share Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 2 shares",
+        "Note: Price adjustment for rights issue will not be made and the previous closing price will remain unchanged on ex-rights date when the subscription price is higher than the closing price of the shares on the last cum-rights trading day.",
+        "For illustration purpose, depending on Wing Chi’s closing price on 22 December 2026, the Exchange shall base on the above standard formula for rights issue generally to calculate and display the Adjusted Previous Closing Price on Wing Chi’s OTP - C stock page on 23 December 2026 as follows: -",
+        "Shareholders, investors and market participants should read the Wing Chi ’s announcements and prospectus documents in full including the terms and conditions of the rights issue of Wing Chi in dealing with Wing Chi ’s shares."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the rights issue timetable issued by Wing Chi Holdings Limited (“ Wing Chi ”), Wing Chi ’s shares (stock code 6080) will be marked “ex - rights” on 23 December 2026, the Ex-Rights Date.",
+        "HK$0.07 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 1 rights share Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 2 shares",
+        "Note: Price adjustment for rights issue will not be made and the previous closing price will remain unchanged on ex-rights date when the subscription price is higher than the closing price of the shares on the last cum-rights trading day."
+      ],
+      "source_excerpt": "Pursuant to the rights issue timetable issued by Wing Chi Holdings Limited (“ Wing Chi ”), Wing Chi ’s shares (stock code 6080) will be marked “ex - rights” on 23 December 2026, the Ex-Rights Date. Shareholders, investors and market participants should read the Wing Chi ’s announcements and prospectus documents in full including the terms and conditions of the rights issue of Wing Chi in dealing with Wing Chi ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for ex-rights issue and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Wing Chi ’ s OTP-C stock page on 23 December 2026, the Ex-Rights Date. The unadjusted previous closing price will instead be displayed in the free text field. Calculation of the Adjusted Previous Closing Price will be based on Wing Chi ’s closing price on 22 December 2026 (i.e. last cum-rights trading day) and by using the following standard adjustment formula for rights issue generally.\n\nwhere: S = Subscription price per rights share, i.e. HK$0.07 X = Number of rights shares a shareholder is entitled to subscribe when he/she holds Y existing shares on the record date, i.e. 1 rights share Y = Number of existing shares a shareholder has to hold on the record date for entitling him/herself to subscribe for X rights shares, i.e. 2 shares\n\n通告 CIRCULAR\n\nFOR REFERENCE ONLY\n\nEnquiry Tel : Ms.\n\nCynthia Chiu (Tel: 2840 3076) or Mr.\n\n…/2\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "Display of Adjusted Previous Closing Price of Lai Group Holding Company Limited (stock code 8455) on OTP-C for its 20-into-1 Share Consolidation on 22 December 2026 pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026213_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3125,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026213_e.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will become effective on 22 December 2026.",
+      "key_points": [
+        "Pursuant to the share consolidation timetable issued by Lai Group Holding Company Limited (“ Lai Group ”), the share consolidation of 20 existing shares in Lai Group into 1 consolidated share will become effective on 22 December 2026.",
+        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
+        "For illustration purpose, depending on Lai Group’s closing price on 21 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Lai Group’s OTP - C temporary stock page on 22 December 2026 as follows: -",
+        "Shareholders, investors and market participants should read the Lai Group ’s circulars and regulatory announcements in full including the terms and conditions of Lai Group ’s share consolidation in dealing with Lai Group ’s shares.",
+        "If they are in doubt, they should consult their professional adviser(s) ."
+      ],
+      "key_dates": [
+        {
+          "date": "22 December 2026",
+          "kind": "effective",
+          "evidence": "Pursuant to the share consolidation timetable issued by Lai Group Holding Company Limited (“ Lai Group ”), the share consolidation of 20 existing shares in Lai Group into 1 consolidated share will become effective on 22 December 2026."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the share consolidation timetable issued by Lai Group Holding Company Limited (“ Lai Group ”), the share consolidation of 20 existing shares in Lai Group into 1 consolidated share will become effective on 22 December 2026.",
+        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
+        "For illustration purpose, depending on Lai Group’s closing price on 21 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Lai Group’s OTP - C temporary stock page on 22 December 2026 as follows: -"
+      ],
+      "source_excerpt": "Pursuant to the share consolidation timetable issued by Lai Group Holding Company Limited (“ Lai Group ”), the share consolidation of 20 existing shares in Lai Group into 1 consolidated share will become effective on 22 December 2026. Shareholders, investors and market participants should read the Lai Group ’s circulars and regulatory announcements in full including the terms and conditions of Lai Group ’s share consolidation in dealing with Lai Group ’s shares. If they are in doubt, they should consult their professional adviser(s) . As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Lai Group ’s OTP -C temporary stock page (stock code 8591) on 22 December 2026 . Calculation of the Adjusted Previous Closing Price will be based on Lai Group ’s closing price on 21 December 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\nFor illustration purpose, depending on Lai Group’s closing price on 21 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Lai Group’s OTP - C temporary stock page on 22 December 2026 as follows: -",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "Display of Adjusted Previous Closing Price of Macau Legend Development Limited (stock code 1680) on OTP-C for its 10-into-1 Share Consolidation on 22 December 2026 pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026212_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 3119,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026212_e.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will become effective on 22 December 2026.",
+      "key_points": [
+        "Pursuant to the share consolidation timetable issued by Macau Legend Development Limited (“ Macau Legend ”), the share consolidation of 10 existing shares in Macau Legend into 1 consolidated share will become effective on 22 December 2026.",
+        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
+        "For illustration purpose, depending on Macau Legend’s closing price on 21 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Macau Legend’s OTP - C temporary stock page on 22 December 2026 as follows: -",
+        "Shareholders, investors and market participants should read the Macau Legend ’s circulars and regulatory announcements in full including the terms and conditions of Macau Legend ’s share consolidation in dealing with Macau Legend ’s shares.",
+        "If they are in doubt, they should consult their professional adviser(s)."
+      ],
+      "key_dates": [
+        {
+          "date": "22 December 2026",
+          "kind": "effective",
+          "evidence": "Pursuant to the share consolidation timetable issued by Macau Legend Development Limited (“ Macau Legend ”), the share consolidation of 10 existing shares in Macau Legend into 1 consolidated share will become effective on 22 December 2026."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the share consolidation timetable issued by Macau Legend Development Limited (“ Macau Legend ”), the share consolidation of 10 existing shares in Macau Legend into 1 consolidated share will become effective on 22 December 2026.",
+        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
+        "For illustration purpose, depending on Macau Legend’s closing price on 21 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Macau Legend’s OTP - C temporary stock page on 22 December 2026 as follows: -"
+      ],
+      "source_excerpt": "Pursuant to the share consolidation timetable issued by Macau Legend Development Limited (“ Macau Legend ”), the share consolidation of 10 existing shares in Macau Legend into 1 consolidated share will become effective on 22 December 2026. Shareholders, investors and market participants should read the Macau Legend ’s circulars and regulatory announcements in full including the terms and conditions of Macau Legend ’s share consolidation in dealing with Macau Legend ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Macau Legend ’s OTP -C temporary stock page (stock code 2994) on 22 December 2026 . Calculation of the Adjusted Previous Closing Price will be based on Macau Legend ’s closing price on 21 December 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n香港聯合交易所有限公司竭力確保其提供之資料準確可靠，惟不保證該等資料絕對正確，亦不對由於任何資料不確或遺漏所引之損失或損 害負上責任 ( 不論是民事侵權行為責任或合約責任或其他 ) 。\n\nFOR REFERENCE ONLY\n\n…/2",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "Hong Kong Monetary Authority and Bank Indonesia hold high-level bilateral meeting and announce implementation of framework for promoting bilateral transactions in Indonesian Rupiah and offshore Chinese Renminbi",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 3342,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Hong Kong Monetary Authority and…》。正文：announced the official implementation of the framework to promote bilateral transactions in Indonesian…",
+      "key_points": [
+        "Following the meeting, the two authorities announced the official implementation of the framework to promote bilateral transactions in Indonesian Rupiah (IDR) and offshore Chinese Renminbi (CNH) between Indonesia and Hong Kong.",
+        "In addition, in the spirit of the MoU signed on 24 September 2026, HKMA and BI have strengthened cooperation on QR code-based cross-border payments, and made an important achievement of facilitating Hong Kong users to make payments at QRIS merchants under the “FPS x UnionPay QR payment” service launched on 14 December 2026.",
+        "Going forward, the HKMA and BI will continue to promote the use of local currencies and enhance cross-border payment connectivity to facilitate bilateral transactions, deepen economic and financial linkages between Indonesia and Hong Kong, while promoting greater use of regional currencies and contributing to regional financial stability.",
+        "Under this framework, banks designated as Appointed Cross Currency Dealers (ACCDs) can conduct direct conversion and settlement of the two currencies to facilitate cross-border transactions, including trade and investment transactions.",
+        "To support its implementation, the HKMA and BI have designated 19 banks in Hong Kong and 17 banks in Indonesia as ACCDs, as listed in the Annex."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Following the meeting, the two authorities announced the official implementation of the framework to promote bilateral transactions in Indonesian Rupiah (IDR) and offshore Chinese Renminbi (CNH) between Indonesia and Hong Kong.",
+        "In addition, in the spirit of the MoU signed on 24 September 2026, HKMA and BI have strengthened cooperation on QR code-based cross-border payments, and made an important achievement of facilitating Hong Kong users to make payments at QRIS merchants under the “FPS x UnionPay QR payment” service launched on 14 December 2026.",
+        "Going forward, the HKMA and BI will continue to promote the use of local currencies and enhance cross-border payment connectivity to facilitate bilateral transactions, deepen economic and financial linkages between Indonesia and Hong Kong, while promoting greater use of regional currencies and contributing to regional financial stability."
+      ],
+      "source_excerpt": "Following the meeting, the two authorities announced the official implementation of the framework to promote bilateral transactions in Indonesian Rupiah (IDR) and offshore Chinese Renminbi (CNH) between Indonesia and Hong Kong. This milestone follows the signing of a Memorandum of Understanding (MoU) between BI, the HKMA, and the People’s Bank of China on 11 June 2026. Under this framework, banks designated as Appointed Cross Currency Dealers (ACCDs) can conduct direct conversion and settlement of the two currencies to facilitate cross-border transactions, including trade and investment transactions. To support its implementation, the HKMA and BI have designated 19 banks in Hong Kong and 17 banks in Indonesia as ACCDs, as listed in the Annex.\n\nIn addition, in the spirit of the MoU signed on 24 September 2026, HKMA and BI have strengthened cooperation on QR code-based cross-border payments, and made an important achievement of facilitating Hong Kong users to make payments at QRIS merchants under the “FPS x UnionPay QR payment” service launched on 14 December 2026. The two authorities will continue efforts to enhance two-way payment connectivity between Indonesia and Hong Kong.\n\nThe Hong Kong Monetary Authority (HKMA) and Bank Indonesia (BI) held a high-level bilateral meeting in Jakarta today (21 December).\n\nBoth sides reaffirmed their commitment to strengthening bilateral cooperation to advance economic and financial linkages between Indonesia and Hong Kong.\n\n21 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-21",
+      "title": "HKMA establishes Quantum Finance Expert Group to prepare financial sector for quantum era",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 2772,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《HKMA establishes Quantum Finance…》。正文：announced today (21 December) the establishment of the Quantum Finance Expert Group (the Expert Group)…",
+      "key_points": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (21 December) the establishment of the Quantum Finance Expert Group (the Expert Group) to advance quantum readiness in Hong Kong’s financial sector.",
+        "Members will develop safeguards against quantum risks and identify practical uses for quantum computing in financial sector.",
+        "The Expert Group’s initial work will cover the following three areas.",
+        "Strengthen cryptographic agility so they can switch algorithms with minimal disruption;",
+        "While no known quantum computer can break the public-key cryptography widely used in banking today, replacing it takes time."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (21 December) the establishment of the Quantum Finance Expert Group (the Expert Group) to advance quantum readiness in Hong Kong’s financial sector.",
+        "Members will develop safeguards against quantum risks and identify practical uses for quantum computing in financial sector.",
+        "The Expert Group’s initial work will cover the following three areas."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (21 December) the establishment of the Quantum Finance Expert Group (the Expert Group) to advance quantum readiness in Hong Kong’s financial sector.\n\nThe Expert Group brings together representatives of financial institutions and experts from academia, the technology sector and public bodies (see Annex). Members will develop safeguards against quantum risks and identify practical uses for quantum computing in financial sector.\n\nThe Expert Group’s initial work will cover the following three areas.\n\nPost-Quantum Cryptography (PQC): Develop and test ways for financial institutions to phase in PQC across their systems and services. Strengthen cryptographic agility so they can switch algorithms with minimal disruption;\n\nWhile no known quantum computer can break the public-key cryptography widely used in banking today, replacing it takes time. To assess banks’ readiness and support their transition to PQC, the HKMA earlier introduced the Quantum Preparedness Index (QPI)1 and jointly developed the PQC Toolkit2 with the Hong Kong University of Science and Technology.\n\nQuantum Key Distribution (QKD): Run pilots to assess where QKD could make financial communications more secure. Weigh any added protection against the cost and the changes needed to existing networks; and\n\nQuantum Computing (QC): Develop and test financial applications of quantum computing, such as risk modelling and portfolio optimisation.\n\n21 December 2026",
       "summary_method": "extractive"
     },
     {
@@ -3957,258 +4221,13 @@
       ],
       "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nOrdinary Shares\n\nHefei Kuxin Microelectronics Co., Ltd. 977 50 07/12/2026 08/12/2026\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational\n\nProcedures.\n\n編號 Ref. No.: PT/NIS/CCASS/431/2026\n\n日期 Date: 04/12/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n1.\n\n2. Tentative listing date of the securities on The Stock Exchange of Hong Kong Limited (the \"Exchange\").",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "Inter-commodity Spread pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_326_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 849,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_326_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Inter-commodity Spread》。正文：determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory…",
-      "key_points": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised.",
-        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng China Enterprises Index Products"
-      ],
-      "key_dates": [
-        {
-          "date": "8 December 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised.",
-        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng China Enterprises Index Products"
-      ],
-      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 8 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the delta/spread ratio and spread credit rate for the following product pair(s) will be revised. The details can be found here .\n\n• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng China Enterprises Index Products\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Inter-commodity Spread Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/326/2026 日期 Date: 04/12/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "Comparative Table of Strike Prices of MGM China Holdings Limited Stock Option Contracts pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_251_26_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 3153,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_251_26_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Comparative Table of Strike Prices…》；对象：the same exercise prices for。正文：Reference is made to the circular dated 27 November 2026 (Ref.",
-      "key_points": [
-        "Reference is made to the circular dated 27 November 2026 (Ref.",
-        "A comparative table of the strike prices of MGM Stock Options before and after the capital adjustments is provided for reference.",
-        "Please refer to the following link for HKEX privacy policy statement: General Privacy Notice",
-        "* Applicable to the same exercise prices for all contract months",
-        "#The adjustments are made according to the following adjustment formulae:"
-      ],
-      "key_dates": [],
-      "affected_parties": [
-        "the same exercise prices for all contract months"
-      ],
-      "evidence": [
-        "Reference is made to the circular dated 27 November 2026 (Ref.",
-        "A comparative table of the strike prices of MGM Stock Options before and after the capital adjustments is provided for reference.",
-        "Please refer to the following link for HKEX privacy policy statement: General Privacy Notice"
-      ],
-      "source_excerpt": "Reference is made to the circular dated 27 November 2026 (Ref. No.: MO/DT/245/26) relating to the capital adjustment of MGM China Holdings Limited (“MGM China”) stock option contracts under trading symbol of MGM for Special Dividend of HKD 0.722 per share with ex-date on 7 December 2026.\n\nA comparative table of the strike prices of MGM Stock Options before and after the capital adjustments is provided for reference.\n\n1 All calls to the HKATS hotline would be recorded. Please refer to the following link for HKEX privacy policy statement: General Privacy Notice\n\n* Applicable to the same exercise prices for all contract months\n\n#The adjustments are made according to the following adjustment formulae:\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Comparative Table of Strike Prices of MGM China Holdings Limited Stock Option Contracts Enquiry: HKATS Hotline 1 Tel: 2211-6360\n\nClosing Price of MGM China on 4 Decmeber 2026 : HK$ 10.010\n\nAdjustment Ratio #: 0.9279 (rounded to 4 decimal places)\n\n編號 Ref No: MO/DT/251/26 日期 Date: 04/12/2026\n\nComparative Table of the Strike Prices of MGM Stock Options\n\nAmanda Ng Senior Vice President Trading Department Operations Division\n\nThis circular has been issued in the English language with a separate Chinese language translation.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "Latest Updates on Arrangement in HKEX Orion Market Data Platform - Derivatives Market (OMD-D) for the Orion Derivatives Platform Migration",
-      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-04%20Latest%20Updates%20on%20Arrangement%20in%20OMD-D%20for%20the%20Orion%20Derivatives%20Platform%20Migration.pdf",
-      "reference": "MDD/26/739",
-      "source_id": "HKEX-MARKET-DATA-NOTICES",
-      "source_label": "HKEX Market Data Client Notices",
-      "detection": "new_official_publication",
-      "source_text_chars": 6590,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-04%20Latest%20Updates%20on%20Arrangement%20in%20OMD-D%20for%20the%20Orion%20Derivatives%20Platform%20Migration.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_notice",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Latest Updates on Arrangement in…》；对象：Derivatives Market Data。正文：With reference to our client notices issued on 16 September 2025 (Our Ref:…",
-      "key_points": [
-        "With reference to our client notices issued on 16 September 2025 (Our Ref: MDD/25/490 ), 11 February 2026 (Our Ref: MDD/26/082 ), 28 April 2026 (Our Ref: MDD/26/200 ) and 10 August 2026 (Our Ref: MDD/26/441 ) regarding the arrangement in OMD-D for the Orion Derivatives Platform (“ODP”) migration, the latest updates on the technical documents and ODP migration implementation schedule are provided as follows:",
-        "In view of more information becoming available and the latest changes in the technical design of the ODP, the OMD-D Interface Specification, OMD-D Developers Guide and OMD-D Connectivity Guide designed for the ODP Migration have been further updated.",
-        "S ome high-level changes in each OMD-D technical document are provided in the table below for your easy reference.",
-        "Remove the OMD-D connectivity information for Partition 3 – 6 channels in ODP-TR External Testing Environment 2 due to only two ODP-TR matching engines are available",
-        "The tentative OMD-D implementation schedule for the ODP migration is set out as follows:"
-      ],
-      "key_dates": [
-        {
-          "date": "31 January 2027",
-          "kind": "deadline",
-          "evidence": "Please assess your system development status and submit your declaration by completing Online OMD- D Readiness Survey on or before 31 January 2027 ."
-        }
-      ],
-      "affected_parties": [
-        "Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)"
-      ],
-      "evidence": [
-        "With reference to our client notices issued on 16 September 2025 (Our Ref: MDD/25/490 ), 11 February 2026 (Our Ref: MDD/26/082 ), 28 April 2026 (Our Ref: MDD/26/200 ) and 10 August 2026 (Our Ref: MDD/26/441 ) regarding the arrangement in OMD-D for the Orion Derivatives Platform (“ODP”) migration, the latest updates on the technical documents and ODP migration implementation schedule are provided as follows:",
-        "In view of more information becoming available and the latest changes in the technical design of the ODP, the OMD-D Interface Specification, OMD-D Developers Guide and OMD-D Connectivity Guide designed for the ODP Migration have been further updated.",
-        "S ome high-level changes in each OMD-D technical document are provided in the table below for your easy reference."
-      ],
-      "source_excerpt": "With reference to our client notices issued on 16 September 2025 (Our Ref: MDD/25/490 ), 11 February 2026 (Our Ref: MDD/26/082 ), 28 April 2026 (Our Ref: MDD/26/200 ) and 10 August 2026 (Our Ref: MDD/26/441 ) regarding the arrangement in OMD-D for the Orion Derivatives Platform (“ODP”) migration, the latest updates on the technical documents and ODP migration implementation schedule are provided as follows:\n\nIn view of more information becoming available and the latest changes in the technical design of the ODP, the OMD-D Interface Specification, OMD-D Developers Guide and OMD-D Connectivity Guide designed for the ODP Migration have been further updated. All document changes are summarised in the change history and highlighted with “|” on the left margin in the documents .\n\nS ome high-level changes in each OMD-D technical document are provided in the table below for your easy reference.\n\nRemove the OMD-D connectivity information for Partition 3 – 6 channels in ODP-TR External Testing Environment 2 due to only two ODP-TR matching engines are available\n\nThe tentative OMD-D implementation schedule for the ODP migration is set out as follows:\n\nPlease assess your system development status and submit your declaration by completing Online OMD- D Readiness Survey on or before 31 January 2027 .\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\nTechnical Documents Updates",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "Record of Discussion of the Meeting of the Exchange Fund Advisory Committee Currency Board Sub-Committee held on 26 October 2026",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261204-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 4619,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261204-3/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Record of Discussion of the…》。正文：The Report on Currency Board Operations for the review period is at Annex.",
-      "key_points": [
-        "The Report on Currency Board Operations for the review period is at Annex."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Report on Currency Board Operations for the review period is at Annex."
-      ],
-      "source_excerpt": "The Report on Currency Board Operations for the review period is at Annex.\n\n(Approved for Issue by the Exchange Fund Advisory Committee on 30 November 2026)\n\nReport on Currency Board Operations (23 June 2026 – 14 October 2026)\n\nThe Currency Board Sub-Committee noted that Hong Kong dollar (HKD) traded within a range of 7.8370 – 7.8481 against the US dollar (USD) during the review period. The HKD was soft but remained broadly stable. Its movements were largely driven by net inflows in the Southbound Stock Connect, countered by selling flows from the repatriation of dividends received by southbound investors as well as the repatriation of proceeds from initial public offerings and private placements. While HKD interbank rates (HIBORs) generally tracked their USD counterparts under the Linked Exchange Rate System, they were also influenced by the local supply and demand of HKD funding. The overnight HIBOR recorded occasional upticks amid capital market activities and month-end funding demands, while HIBORs at longer tenors remained broadly stable during the review period. The Convertibility Undertakings were not triggered and the Aggregate Balance was stable at around HK$54 billion. No abnormality was noted in the usage of the Discount Window. Overall, the HKD exchange and interbank markets continued to trade in a smooth and orderly manner.\n\nThe Sub-Committee noted that the Monetary Base increased to HK$2,087.58 billion at the end of the review period.\n\n4 December 2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "Circular on Adoption of “iAM Smart” Step-up Authentication",
-      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261204-4-EN",
-      "reference": "20261204-4-EN",
-      "document_type": "CIR - Circular",
-      "source_id": "HKMA-CIRCULARS",
-      "source_label": "HKMA Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "regulatory_circular",
-      "impact_status": "potential_impact",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "Circular on Adoption of “iAM Smart” Step-up Authentication Annex: Implementation Expectations for “iAM Smart” Step-up Authentication",
-      "official_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261204-5-EN",
-      "reference": "20261204-5-EN",
-      "document_type": "CIR - Circular",
-      "source_id": "HKMA-CIRCULARS",
-      "source_label": "HKMA Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 910,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261204-5-EN",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "regulatory_circular",
-      "impact_status": "potential_impact",
-      "human_review_required": true,
-      "summary": "HKMA发布《Circular on Adoption of “iAM…》。正文：Annex: Implementation Expectations for “iAM Smart” Step-up Authentication",
-      "key_points": [
-        "Annex: Implementation Expectations for “iAM Smart” Step-up Authentication"
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Annex: Implementation Expectations for “iAM Smart” Step-up Authentication"
-      ],
-      "source_excerpt": "Annex: Implementation Expectations for “iAM Smart” Step-up Authentication\n\nCIR\n\nCurrent\n\nCircular on Adoption of “iAM Smart” Step-up Authentication\n\nIssue Date:\n\n04 Dec 2026\n\n20261204-5-EN.pdf (106.7 KB)\n\nTopic:\n\nTechnology Risk Management - E-banking\n\nGroup:\n\nAll Authorized Institutions\n\nDirectly related Document\n\nCross referenced Document\n\nVersion History\n\nSuperseded Document\n\nYou may also be interested in\n\n+\n\nSPM-NGL\n\nArchive\n\n17 Feb 2004\n\nTM-E-1 Supervision of E-banking\n\n24 Oct 2019\n\nTM-E-1 Risk Management of E-banking\n\n02 Sep 2015",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-03",
-      "title": "Ministry of Finance issues Renminbi Sovereign Bonds through Central Moneymarkets Unit of Hong Kong Monetary Authority",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261203-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 548,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261203-3/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Ministry of Finance issues…》。正文：will issue Renminbi Sovereign Bonds through the Central Moneymarkets Unit of the Hong Kong Monetary Authority…",
-      "key_points": [
-        "The Ministry of Finance will issue Renminbi Sovereign Bonds through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (HKMA).",
-        "Please find attached the tender notice and the tender information memorandum of the Renminbi Sovereign Bonds to be issued by the Ministry of Finance.",
-        "Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Ministry of Finance will issue Renminbi Sovereign Bonds through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (HKMA).",
-        "Please find attached the tender notice and the tender information memorandum of the Renminbi Sovereign Bonds to be issued by the Ministry of Finance.",
-        "Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA."
-      ],
-      "source_excerpt": "The Ministry of Finance will issue Renminbi Sovereign Bonds through the Central Moneymarkets Unit of the Hong Kong Monetary Authority (HKMA). Please find attached the tender notice and the tender information memorandum of the Renminbi Sovereign Bonds to be issued by the Ministry of Finance. Please also find attached the tender-related information provided by the Issuing and Lodging Agent through the HKMA.\n\nAnnexes:\n\n1. Tender notice\n\n2. Tender information memorandum\n\n3. Tender-related information\n\n3 December 2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-03",
-      "title": "HKEX Publishes Discussion Paper on Extension of Securities Market Trading Hours",
-      "official_url": "https://www.hkex.com.hk/News/Market-Communications/2026/261203news?sc_lang=en",
-      "source_id": "HKEX-MARKET-COMMS",
-      "source_label": "HKEX Market Communications",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "market_communication",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 3,
-    "succeeded": 3,
-    "failed": 0,
+    "attempted": 8,
+    "succeeded": 7,
+    "failed": 1,
     "pending": 0
   }
 }
