@@ -1,109 +1,136 @@
 {
-  "generated_at": "2026-12-22T23:04:31.877Z",
+  "generated_at": "2026-12-23T05:59:14.252Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 4399,
+  "duration_ms": 6042,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 3084,
+      "duration_ms": 2388,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 3055,
+      "duration_ms": 4552,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4377,
+      "duration_ms": 3477,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 3840,
+      "duration_ms": 5007,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2038,
+      "duration_ms": 3188,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 1579,
+      "duration_ms": 1738,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3630,
+      "duration_ms": 1766,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 2011,
+      "duration_ms": 701,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2247,
+      "duration_ms": 2424,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2244,
+      "duration_ms": 2423,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2244,
+      "duration_ms": 2423,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2244,
+      "duration_ms": 2423,
       "count": 5
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2244,
+      "duration_ms": 2423,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2244,
+      "duration_ms": 2423,
       "count": 5
     }
   ],
   "items": [
+    {
+      "publication_date": "2026-12-23",
+      "title": "Result of the tenders of the People's Bank of China RMB Bills held on 23 December 2026",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261223-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 1286,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261223-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Result of the tenders of the…》。正文：*************************************************************************",
+      "key_points": [
+        "*************************************************************************"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "*************************************************************************"
+      ],
+      "source_excerpt": "*************************************************************************\n\nTender Result\n\nTender Date\n\n:\n\n23 December 2026\n\nBills available for Tender\n\nSix-Month RMB Bills\n\nIssuer\n\nThe People’s Bank of China\n\nIssue Number\n\nBCHKFP26099\n\nIssue Date\n\n28 December 2026\n\nMaturity Date\n\n28 June 2027 (or the closest coupon payment date)\n\nApplication Amount\n\nRMB 83,735 million\n\nIssue Amount\n\nRMB 40,000 million\n\nAverage accepted Coupon Rate\n\n1.35 %\n\nHighest accepted Coupon Rate (Bills’ Coupon)\n\n1.40 %\n\nLowest accepted Coupon Rate\n\n1.10 %\n\nAllocation Ratio (At Highest accepted Coupon Rate)\n\nApproximately 33.91 %\n\nOne-Year RMB Bills\n\nBCHKFP26100\n\n28 December 2027 (or the closest coupon payment date)\n\nRMB 65,080 million\n\nRMB 20,000 million\n\n1.34 %\n\n1.38 %\n\n1.15 %\n\nApproximately 4.81 %",
+      "summary_method": "extractive"
+    },
     {
       "publication_date": "2026-12-22",
       "title": "HKEX Launches Advanced Manufacturing Index",
@@ -4246,34 +4273,12 @@
       "evidence": [],
       "source_excerpt": "",
       "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-12-07",
-      "title": "Announcement - In relation to the matter of Greatview Aseptic Packaging Company Limited (Incorporated in the Cayman Islands with limited liability) (Stock Code: 468) Cancellation of listing",
-      "official_url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/2612072news?sc_lang=en",
-      "source_id": "DEDUP-00033",
-      "source_label": "HKEX Regulatory Announcements",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "listing_rules",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 0,
-    "succeeded": 0,
+    "attempted": 1,
+    "succeeded": 1,
     "failed": 0,
     "pending": 0
   }
