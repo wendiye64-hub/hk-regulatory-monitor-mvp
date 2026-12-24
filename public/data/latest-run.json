@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-24T06:01:17.159Z",
+  "generated_at": "2026-12-24T13:50:58.073Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 5444,
+  "duration_ms": 5971,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4083,
+      "duration_ms": 4340,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 3976,
+      "duration_ms": 3322,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 3331,
+      "duration_ms": 1883,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4828,
+      "duration_ms": 3308,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2175,
+      "duration_ms": 3103,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3580,
+      "duration_ms": 3581,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 2593,
+      "duration_ms": 3234,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1912,
+      "duration_ms": 1688,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2715,
+      "duration_ms": 2706,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2712,
+      "duration_ms": 2704,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2712,
+      "duration_ms": 2704,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2712,
+      "duration_ms": 2704,
       "count": 5
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2712,
+      "duration_ms": 2704,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2712,
+      "duration_ms": 2704,
       "count": 5
     }
   ],
@@ -195,6 +195,178 @@
         "For illustration purpose, depending on Ever Harvest’s closing price on 24 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on Ever Harvest’s OTP - C temporary stock page on 28 December 2026 as follows: -"
       ],
       "source_excerpt": "Pursuant to the share consolidation timetable issued by Ever Harvest Group Holdings Limited (“ Ever Harvest ”), the share consolidation of 20 existing shares in Ever Harvest into 1 consolidated share will become effective on 28 December 2026 . Shareholders, investors and market participants should read the Ever Harvest ’s circulars and regulatory announcements in full including the terms and conditions of Ever Harvest ’s share consolidation in dealing with Ever Harvest ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of Ever Harvest ’s OTP -C temporary stock page (stock code 2901) on 28 December 2026 . Calculation of the Adjusted Previous Closing Price will be based on Ever Harvest ’s closing price on 24 December 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n香港聯合交易所有限公司竭力確保其提供之資料準確可靠，惟不保證該等資料絕對正確，亦不對由於任何資料不確或遺漏所引之損失或損 害負上責任 ( 不論是民事侵權行為責任或合約責任或其他 ) 。\n\nFOR REFERENCE ONLY\n\n…/2",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-24",
+      "title": "Risk Management Arrangements in respect of the New Year’s Day Holiday pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_336_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 4290,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_336_2026.pdf",
+      "regulatory_domain": "prudential",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Risk Management Arrangements in…》。正文：will be closed for business on 1 January 2027.",
+      "key_points": [
+        "All markets operated by the Hong Kong Futures Exchange will be closed for business on 1 January 2027.",
+        "A mandatory intra-day variation adjustment call will be made based on open positions for all HKCC products at around 12:30 p.m. on 31 December 2026 .",
+        "The Clearing House has decided to temporarily increase the margin levels 1 of MSCI Taiwan (USD) Index (“MTW”) and USD/CNH (“CUS”) Futures Contracts after the close of business of the T Session on 30 December 2026 .",
+        "1 The spread margin rate will remain unchanged during this period. 2 For the purpose of the Capital-Based Position Limit (CBPL) assessment and the calculation of any required additional margin, the normal margin rates, instead of the temporarily increased holiday margin rates, will be applied.",
+        "The margin levels of MTW and CUS Futures Contracts will be restored to the normal levels after the close of business on 31 December 2026 ."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "All markets operated by the Hong Kong Futures Exchange will be closed for business on 1 January 2027.",
+        "A mandatory intra-day variation adjustment call will be made based on open positions for all HKCC products at around 12:30 p.m. on 31 December 2026 .",
+        "The Clearing House has decided to temporarily increase the margin levels 1 of MSCI Taiwan (USD) Index (“MTW”) and USD/CNH (“CUS”) Futures Contracts after the close of business of the T Session on 30 December 2026 ."
+      ],
+      "source_excerpt": "All markets operated by the Hong Kong Futures Exchange will be closed for business on 1 January 2027. To ensure that adequate safeguards against potential market risks during the holiday period, when some major markets remain open. Participants are advised of the following risk management measures:\n\n1. A mandatory intra-day variation adjustment call will be made based on open positions for all HKCC products at around 12:30 p.m. on 31 December 2026 . Participants are required to ensure completion of payments within one hour after receiving notification of details on the variation adjustment requirements, if any.\n\n2. The Clearing House has decided to temporarily increase the margin levels 1 of MSCI Taiwan (USD) Index (“MTW”) and USD/CNH (“CUS”) Futures Contracts after the close of business of the T Session on 30 December 2026 . The temporarily increased margin levels for MTW and CUS are set out below:\n\n1 The spread margin rate will remain unchanged during this period. 2 For the purpose of the Capital-Based Position Limit (CBPL) assessment and the calculation of any required additional margin, the normal margin rates, instead of the temporarily increased holiday margin rates, will be applied. A tailor-made risk parameter file containing the normal margin rates will be available for download from the HKEX website after the close of business on 30 December 2026:\n\n通告 CIRCULAR\n\n編號 Ref. No.: ORM/CRC/336/2026 日期 Date: 24/12/2026\n\n(USD) (USD)\n\n(RMB) (RMB)",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-24",
+      "title": "United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/101_26_SEHKUNSanctions_Congo_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 941,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/101_26_SEHKUNSanctions_Congo_e.pdf",
+      "regulatory_domain": "enforcement",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《United Nations Sanctions…》。正文：published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.",
+      "key_points": [
+        "Holders of Stock Exchange Trading Rights and Exchange Participants are requested to note that the updated list of individuals and entities under the United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) was published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.",
+        "Please refer to the updated list which is available on the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) for details and if in doubt, consult your legal advisers."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Holders of Stock Exchange Trading Rights and Exchange Participants are requested to note that the updated list of individuals and entities under the United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) was published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.",
+        "Please refer to the updated list which is available on the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) for details and if in doubt, consult your legal advisers."
+      ],
+      "source_excerpt": "Holders of Stock Exchange Trading Rights and Exchange Participants are requested to note that the updated list of individuals and entities under the United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) was published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.\n\nPlease refer to the updated list which is available on the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) for details and if in doubt, consult your legal advisers.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: LSD/101/2026 日期 Date: 24/12/2026\n\nSubject: United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ)\n\nEnquiry: Ms Ruby Chan 2840 3044\n\nChow Koon Ying Director",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-24",
+      "title": "Stock Admission - New Listing of Securities pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_464_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 2128,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_464_2026.pdf",
+      "regulatory_domain": "listing_rules",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Stock Admission - New Listing of…》。正文：The following securities have been approved for admission into CCASS for clearing, settlement,",
+      "key_points": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty",
+        "case such trades will be settled on a trade-for-trade (TFT) basis.",
+        "Effective Date for Settlement (Exchange trades) and Deposits Note 2"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty"
+      ],
+      "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nOrdinary Shares\n\n1. Kunlun New Energy Materials Technology (Yichang) Co., Ltd. 3917 500 28/12/2026 29/12/2026\n\n2. Alkaidsemi (Shanghai) Technologies Corporation 9875 100 28/12/2026 29/12/2026\n\n3. PRM Technology Co., Ltd. 3257 100 29/12/2026 30/12/2026\n\n4. Hefei Youibot Robotics Co., Ltd. 3671 200 29/12/2026 30/12/2026\n\n編號 Ref. No.: PT/NIS/CCASS/464/2026\n\n日期 Date: 24/12/2026\n\n5. Shenzhen CVA Innovation Co., Ltd. 6155 100 29/12/2026 30/12/2026\n\n6. XTX Technology Inc. 6678 100 29/12/2026 30/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-24",
+      "title": "Orient Overseas (International) Limited (Stock Code : 316) - Change in Board Lot Size pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_465_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 4624,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_465_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Orient Overseas (International)…》。正文：will be changed from 500 shares to 100 shares with effect from 4 January 2027.",
+      "key_points": [
+        "Pursuant to the announcement of Orient Overseas (International) Limited (\"the Company\"), the board lot size of shares for trading will be changed from 500 shares to 100 shares with effect from 4 January 2027.",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
+        "However, for stock positions that remain unsettled between 4 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
+        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
+        "With effect from 4 January 2027 until 2 February 2027, CCASS Depository will accept deposits of the existing share certificates under temporary stock code: 2905 and the new share certificates under stock code: 316 in accordance with the schedule as listed in Appendix II."
+      ],
+      "key_dates": [
+        {
+          "date": "4 January 2027",
+          "kind": "effective",
+          "evidence": "Pursuant to the announcement of Orient Overseas (International) Limited (\"the Company\"), the board lot size of shares for trading will be changed from 500 shares to 100 shares with effect from 4 January 2027."
+        },
+        {
+          "date": "27 January 2027",
+          "kind": "effective",
+          "evidence": "With effect from 27 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 316."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the announcement of Orient Overseas (International) Limited (\"the Company\"), the board lot size of shares for trading will be changed from 500 shares to 100 shares with effect from 4 January 2027.",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
+        "However, for stock positions that remain unsettled between 4 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
+      ],
+      "source_excerpt": "Pursuant to the announcement of Orient Overseas (International) Limited (\"the Company\"), the board lot size of shares for trading will be changed from 500 shares to 100 shares with effect from 4 January 2027.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 4 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\nWith effect from 27 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 316.\n\n1 Calls to and from the CCASS Hotline may be recorded.\n\n通告 CIRCULAR\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-24",
+      "title": "HKMA launches new Christmas anti-scam campaign to alert public against “socially engineered scams”",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 3233,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《HKMA launches new Christmas…》。正文：The public is reminded to stay vigilant and remember the rule of “Don't click, don't share, don't transfer”…",
+      "key_points": [
+        "The public is reminded to stay vigilant and remember the rule of “Don't click, don't share, don't transfer” when encountering suspicious messages.",
+        "Socially engineered scams: Alerting the public that fraudsters can use leaked names, membership records, and account details to tailor-make scams;",
+        "Zero trust: Emphasising the need to adopt a “zero trust” mindset towards anyone and first verify information through official channels whenever money is involved;",
+        "In light of the upcoming Christmas holidays, the HKMA is launching a new round of anti-scam publicity today:",
+        "The HKMA reminds the public once again that a caller being able to accurately state names and membership records does not prove that their identity is genuine."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The public is reminded to stay vigilant and remember the rule of “Don't click, don't share, don't transfer” when encountering suspicious messages.",
+        "Socially engineered scams: Alerting the public that fraudsters can use leaked names, membership records, and account details to tailor-make scams;",
+        "Zero trust: Emphasising the need to adopt a “zero trust” mindset towards anyone and first verify information through official channels whenever money is involved;"
+      ],
+      "source_excerpt": "In response to data leak incidents since late November, the HKMA rolled out a series of social media posts advising the public to watch out for scams tailored using leaked personal information. The public is reminded to stay vigilant and remember the rule of “Don't click, don't share, don't transfer” when encountering suspicious messages.\n\nSocially engineered scams: Alerting the public that fraudsters can use leaked names, membership records, and account details to tailor-make scams;\n\nZero trust: Emphasising the need to adopt a “zero trust” mindset towards anyone and first verify information through official channels whenever money is involved;\n\nIn light of the upcoming Christmas holidays, the HKMA is launching a new round of anti-scam publicity today:\n\nThe HKMA reminds the public once again that a caller being able to accurately state names and membership records does not prove that their identity is genuine. If anyone claims to be a bank staff member and requests a fund transfer or one-time password, member of the public should end the conversation immediately and verify with banks via official channels.\n\nThe Hong Kong Monetary Authority (HKMA) today (24 December) launched a series of festive public education messages aimed at preventing “socially engineered scams” (also known as targeted scams).\n\nThe HKMA followed up in December by a three-episode video mini-campaign titled “What If World”, which draws on a popular “What if…” short-form video format on social media.",
       "summary_method": "extractive"
     },
     {
@@ -4114,192 +4286,12 @@
       ],
       "source_excerpt": "Pursuant to the share consolidation proposal of Satu Holdings Limited (“the Company”), every 10 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.10 (“Consolidated Share”).\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 5 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\n3",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-09",
-      "title": "Milan Station Holdings Limited (Stock Code: 1150) - Proposal of Share Consolidation and Change in Board Lot Size pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_436_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 7710,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_436_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Milan Station Holdings Limited…》。正文：will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”).",
-      "key_points": [
-        "Pursuant to the share consolidation proposal of Milan Station Holdings Limited (“the Company”), every 5 existing shares of HK$0.04 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 4 January 2027 and 1 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
-        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
-        "From 18 December 2026 until 1 February 2027, Existing Share certificates (red in colour) will be accepted for deposit under stock code: 2988 (Temp)."
-      ],
-      "key_dates": [
-        {
-          "date": "2 February 2027",
-          "kind": "effective",
-          "evidence": "Effective from 2 February 2027, Existing Share certificates will only be accepted for deposit for custody purpose under stock code: 1150 (New)."
-        },
-        {
-          "date": "31 December 2026",
-          "kind": "effective",
-          "evidence": "Effective from 31 December 2026, the CCASS Depository will accept deposit of Consolidated"
-        },
-        {
-          "date": "18 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 18 December 2026 until 4 January 2027, the CCASS Depository will only accept withdrawal of shares under the temporary stock code: 2988."
-        },
-        {
-          "date": "5 January 2027",
-          "kind": "effective",
-          "evidence": "With effect from 5 January 2027, the CCASS Depository will only accept withdrawal of Consolidated Shares under the new stock code: 1150."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share consolidation proposal of Milan Station Holdings Limited (“the Company”), every 5 existing shares of HK$0.04 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 4 January 2027 and 1 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
-      ],
-      "source_excerpt": "Pursuant to the share consolidation proposal of Milan Station Holdings Limited (“the Company”), every 5 existing shares of HK$0.04 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.20 (“Consolidated Share”). Upon the Share Consolidation becoming effective, the board lot size for trading will be changed from 10,000 Existing Shares to 5,000 Consolidated Shares.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\nFrom 18 December 2026 until 1 February 2027, Existing Share certificates (red in colour) will be accepted for deposit under stock code: 2988 (Temp).\n\n2.\n\nHKEX Privacy Notice is available here.\n\n3.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-09",
-      "title": "Planned Activities and Initiatives in Relation to Market Data Systems for 2027",
-      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-09%20Planned%20Activities%20and%20Initiatives%20in%20Relation%20to%20Market%20Data%20Systems%20for%202027.pdf",
-      "reference": "MDD/26/753",
-      "source_id": "HKEX-MARKET-DATA-NOTICES",
-      "source_label": "HKEX Market Data Client Notices",
-      "detection": "new_official_publication",
-      "source_text_chars": 7916,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-09%20Planned%20Activities%20and%20Initiatives%20in%20Relation%20to%20Market%20Data%20Systems%20for%202027.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_notice",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Planned Activities and Initiatives…》。正文：To facilitate Clients’ planning and preparation, the planned activities and initiatives in relation…",
-      "key_points": [
-        "To facilitate Clients’ planning and preparation, the planned activities and initiatives in relation to Market Data Systems 1 for 2027, along with their corresponding tentative schedules, are listed below.",
-        "The regular Data Centre Failover Rehearsal will be arranged to allow Clients to practise their contingency procedures by simulating the scenario of primary data centre outage and failing over all HKEX’s systems (including market data systems) to the secondary data centre to continue the operation.",
-        "The schedule and test details of Data Centre Failover Rehearsal will be provided around the second quarter / third quarter of 2027.",
-        "To maintain market data systems ’ robustness and stability, the OS and security patch of the market data systems ’ servers will be upgraded as part of regular maintenance.",
-        "New order timestamps propagated from the trading engine will be introduced in OMD-C Securities FullTick (SF) with precision consistent with the existing trade timestamps."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "To facilitate Clients’ planning and preparation, the planned activities and initiatives in relation to Market Data Systems 1 for 2027, along with their corresponding tentative schedules, are listed below.",
-        "The regular Data Centre Failover Rehearsal will be arranged to allow Clients to practise their contingency procedures by simulating the scenario of primary data centre outage and failing over all HKEX’s systems (including market data systems) to the secondary data centre to continue the operation.",
-        "The schedule and test details of Data Centre Failover Rehearsal will be provided around the second quarter / third quarter of 2027."
-      ],
-      "source_excerpt": "To facilitate Clients’ planning and preparation, the planned activities and initiatives in relation to Market Data Systems 1 for 2027, along with their corresponding tentative schedules, are listed below. In the event of a change priority or new market needs, the schedule may be adjusted, and new initiatives may be introduced. We will communicate any changes in due course.\n\nThe regular Data Centre Failover Rehearsal will be arranged to allow Clients to practise their contingency procedures by simulating the scenario of primary data centre outage and failing over all HKEX’s systems (including market data systems) to the secondary data centre to continue the operation. The Rehearsal will also cover trading and clearing systems of HKEX.\n\nThe schedule and test details of Data Centre Failover Rehearsal will be provided around the second quarter / third quarter of 2027. Throughout 2027 Operating System (OS) and Security Patch Upgrade\n\nTo maintain market data systems ’ robustness and stability, the OS and security patch of the market data systems ’ servers will be upgraded as part of regular maintenance.\n\nNew order timestamps propagated from the trading engine will be introduced in OMD-C Securities FullTick (SF) with precision consistent with the existing trade timestamps. New reference data fields will also be introduced in OMD-C and MMDH.\n\n9 December 2026 By Email Our Ref: MDD/26/753\n\nPlanned Activities and Initiatives in Relation to Market Data Systems for 2027\n\nHKT.\n\n4",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-09",
-      "title": "Result of the tenders of RMB Sovereign Bonds held on 09 December 2026",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261209-4/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 2740,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261209-4/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Result of the tenders of RMB…》。正文：*********************************************************************",
-      "key_points": [
-        "*********************************************************************"
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "*********************************************************************"
-      ],
-      "source_excerpt": "*********************************************************************\n\nTender Result\n\nTender Date\n\n:\n\n09 December 2026\n\nBonds available for Tender\n\n2-year RMB Bonds\n\nIssuer\n\nThe Ministry of Finance of the People’s Republic of China\n\nIssue Number\n\nBCMKFB26002 (Further Issuance)\n\nIssue and Settlement Date\n\n11 December 2026\n\nMaturity Date\n\n13 February 2028 (or the closest coupon payment date)\n\nCoupon Rate\n\n1.38 %\n\nApplication Amount\n\nRMB 10,419 million\n\nIssue Amount\n\nRMB 3,000 million\n\nAverage Accepted Price\n\n100.25\n\nLowest Accepted Price\n\n100.23\n\nHighest Accepted Price\n\n100.33\n\nAllocation Ratio (At Lowest Accepted Price)\n\nApproximately 97.18 %\n\n3-year RMB Bonds\n\nBCMKFB26003 (Further Issuance)\n\n13 February 2029 (or the closest coupon payment date)\n\n1.40 %\n\nRMB 10,319 million\n\n100.46\n\n100.42\n\n100.60\n\nApproximately 5.41 %\n\n5-year RMB Bonds\n\nBCMKFB26004 (Further Issuance)\n\n13 February 2031 (or the closest coupon payment date)\n\n1.57 %\n\nRMB 7,242 million\n\nRMB 2,000 million\n\n101.17\n\n101.06\n\n101.50\n\nApproximately 60.09 %\n\n15-year RMB Bonds\n\nBCMKFB26010 (Further Issuance)\n\n24 April 2041 (or the closest coupon payment date)\n\n2.08 %\n\nRMB 4,353 million\n\nRMB 1,000 million\n\n103.59\n\n103.15\n\n105.48\n\nApproximately 6.10 %",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-09",
-      "title": "Coin Collection Programme",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261209-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 2078,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261209-3/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Coin Collection Programme》。正文：announced a new service schedule of the two “Coin Carts” under the Coin Collection Programme, for the period of…",
-      "key_points": [
-        "The Hong Kong Monetary Authority (HKMA) today (9 December) announced a new service schedule of the two “Coin Carts” under the Coin Collection Programme, for the period of 4 January 2027 up to 21 March 2027.",
-        "The Coin Carts provide service at locations that are convenient to the public without affecting the normal flow of traffic and pedestrians.",
-        "Each vehicle is equipped with two coin counting machines and operational staff will be present to provide assistance.",
-        "The HKMA will review the Programme from time to time; and will regularly update the service schedule to give advance notice to the public.",
-        "The schedule and other details of the Programme are shown on the HKMA webpage (coincollection.hkma.gov.hk)."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Hong Kong Monetary Authority (HKMA) today (9 December) announced a new service schedule of the two “Coin Carts” under the Coin Collection Programme, for the period of 4 January 2027 up to 21 March 2027.",
-        "The Coin Carts provide service at locations that are convenient to the public without affecting the normal flow of traffic and pedestrians.",
-        "Each vehicle is equipped with two coin counting machines and operational staff will be present to provide assistance."
-      ],
-      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) today (9 December) announced a new service schedule of the two “Coin Carts” under the Coin Collection Programme, for the period of 4 January 2027 up to 21 March 2027. The schedule and other details of the Programme are shown on the HKMA webpage (coincollection.hkma.gov.hk).\n\nThe Coin Carts provide service at locations that are convenient to the public without affecting the normal flow of traffic and pedestrians. Locations that have suitable power supply facilities, such as the Leisure and Cultural Services Department mobile library service locations, are preferred so as to reduce the need for using the Coin Carts’ own stand-by generators. This makes the Programme more environmentally friendly. In selecting the service locations, the HKMA has taken into consideration comments and suggestions given by district councils and members of public; and has consulted the Transport Department and the Hong Kong Police Force as necessary.\n\nThe two Coin Carts collect coins from members of public in the 18 Districts of Hong Kong on a rotating basis.\n\nService hours are from 10 a.m. to 7 p.m.\n\nEach vehicle is equipped with two coin counting machines and operational staff will be present to provide assistance.\n\nAn electrical wheelchair lift is available for use.\n\nUsers can choose to exchange coins for banknotes or adding value to their stored value facilities, such as Octopus Cards or e-wallets (including AlipayHK, Octopus Wallet, Tap&Go and WeChat Pay).",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-08",
-      "title": "Discontinuation of the Eligibility of CCASS Stocks pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_434_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 2046,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_434_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Participants are therefore requested to note the following CCASS arrangements.…",
-      "key_points": [
-        "With effect from the below-mentioned effective dates, the following securities will cease to be",
-        "Participants are therefore requested to note the following CCASS arrangements.",
-        "For more details, please refer to the announcement of the company on HKEXnews website.",
-        "Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "With effect from the below-mentioned effective dates, the following securities will cease to be",
-        "Participants are therefore requested to note the following CCASS arrangements.",
-        "For more details, please refer to the announcement of the company on HKEXnews website."
-      ],
-      "source_excerpt": "With effect from the below-mentioned effective dates, the following securities will cease to be\n\nKong Limited. Participants are therefore requested to note the following CCASS arrangements.\n\n1. For more details, please refer to the announcement of the company on HKEXnews website.\n\n2. Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks Enquiry: Hotline at 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nEligible Securities in CCASS following the withdrawal of listing on The Stock Exchange of Hong\n\nStock Name Stock Code Last Dealing Date\n\nLast Settlement Date for Settlement Instructions Expiry Date\n\nEffective Date for Discontinuing Eligibility in CCASS\n\nI. Ordinary Shares Note 1\n\n1. Greatview Aseptic Packaging Company Limited 468 18/02/2025 08/12/2026 N/A 09/12/2026 Note 2\n\n2. PUBLIC FINANCIAL HOLDINGS LIMITED 626 24/11/2026 09/12/2026 N/A 10/12/2026 Note 2\n\nII. Debts\n\nMinistry of Finance of the People’s Republic of China - 10 Years 3.85% RMB Bonds due 12.12.2026\n\n86644 09/12/2026 11/12/2026 11/12/2026 14/12/2026\n\n編號 Ref. No.: PT/NIS/CCASS/434/2026\n\n日期 Date: 08/12/2026\n\nIII.\n\nNotes:",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 2,
-    "succeeded": 2,
+    "attempted": 5,
+    "succeeded": 5,
     "failed": 0,
     "pending": 0
   }
