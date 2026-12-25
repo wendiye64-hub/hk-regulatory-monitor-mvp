@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-25T13:44:04.959Z",
+  "generated_at": "2026-12-25T22:52:55.386Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 5070,
+  "duration_ms": 4851,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4611,
+      "duration_ms": 4047,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 3980,
+      "duration_ms": 3299,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 3558,
+      "duration_ms": 1961,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 3078,
+      "duration_ms": 3592,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 5050,
+      "duration_ms": 1935,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 1699,
+      "duration_ms": 3562,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3710,
+      "duration_ms": 4360,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 2101,
+      "duration_ms": 3350,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2908,
+      "duration_ms": 3027,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2905,
+      "duration_ms": 3025,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2905,
+      "duration_ms": 3025,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2905,
+      "duration_ms": 3025,
       "count": 5
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2905,
+      "duration_ms": 3025,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2905,
+      "duration_ms": 3025,
       "count": 5
     }
   ],
@@ -367,6 +367,35 @@
         "Zero trust: Emphasising the need to adopt a “zero trust” mindset towards anyone and first verify information through official channels whenever money is involved;"
       ],
       "source_excerpt": "In response to data leak incidents since late November, the HKMA rolled out a series of social media posts advising the public to watch out for scams tailored using leaked personal information. The public is reminded to stay vigilant and remember the rule of “Don't click, don't share, don't transfer” when encountering suspicious messages.\n\nSocially engineered scams: Alerting the public that fraudsters can use leaked names, membership records, and account details to tailor-make scams;\n\nZero trust: Emphasising the need to adopt a “zero trust” mindset towards anyone and first verify information through official channels whenever money is involved;\n\nIn light of the upcoming Christmas holidays, the HKMA is launching a new round of anti-scam publicity today:\n\nThe HKMA reminds the public once again that a caller being able to accurately state names and membership records does not prove that their identity is genuine. If anyone claims to be a bank staff member and requests a fund transfer or one-time password, member of the public should end the conversation immediately and verify with banks via official channels.\n\nThe Hong Kong Monetary Authority (HKMA) today (24 December) launched a series of festive public education messages aimed at preventing “socially engineered scams” (also known as targeted scams).\n\nThe HKMA followed up in December by a three-episode video mini-campaign titled “What If World”, which draws on a popular “What if…” short-form video format on social media.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-24",
+      "title": "United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/100_26_HKSCCUNSanctions_Congo_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 900,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/100_26_HKSCCUNSanctions_Congo_e.pdf",
+      "regulatory_domain": "enforcement",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《United Nations Sanctions…》。正文：published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.",
+      "key_points": [
+        "Participants of HKSCC are requested to note that the updated list of individuals and entities under the United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) was published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.",
+        "Please refer to the updated list which is available on the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) for details and if in doubt, consult your legal advisers."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Participants of HKSCC are requested to note that the updated list of individuals and entities under the United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) was published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.",
+        "Please refer to the updated list which is available on the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) for details and if in doubt, consult your legal advisers."
+      ],
+      "source_excerpt": "Participants of HKSCC are requested to note that the updated list of individuals and entities under the United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ) was published on the website of the Commerce and Economic Development Bureau (“CEDB”) on 23 December 2026.\n\nPlease refer to the updated list which is available on the CEDB ’ s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) for details and if in doubt, consult your legal advisers.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: LSD/100/2026 日期 Date: 24/12/2026\n\nSubject: United Nations Sanctions (Democratic Republic of the Congo) Regulation 2019 (Cap. 537CJ)\n\nEnquiry: Ms Ruby Chan 2840 3044\n\nChow Koon Ying Director",
       "summary_method": "extractive"
     },
     {
@@ -4232,66 +4261,12 @@
       ],
       "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nProvisional Allotment Letters relating to Nil-paid Rights\n\n1. Asiasec Properties Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2980 5,000 10/12/2026 11/12/2026\n\n2. Reach New Holdings Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n8588 10,000 10/12/2026 11/12/2026\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n編號 Ref. No.: PT/NIS/CCASS/438/2026\n\n日期 Date: 09/12/2026\n\nNotes:",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-09",
-      "title": "Satu Holdings Limited (Stock Code: 8392) - Proposal of Share Consolidation pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_437_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 7491,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_437_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Satu Holdings Limited (Stock Code:…》。正文：will be consolidated into 1 consolidated share of HK$0.10 (“Consolidated Share”).",
-      "key_points": [
-        "Pursuant to the share consolidation proposal of Satu Holdings Limited (“the Company”), every 10 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.10 (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 5 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
-        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
-        "From 18 December 2026 until 2 February 2027, Existing Share certificates (grey in colour) will be accepted for deposit under stock code: 8590 (Temp)."
-      ],
-      "key_dates": [
-        {
-          "date": "3 February 2027",
-          "kind": "effective",
-          "evidence": "Effective from 3 February 2027, Existing Share certificates will only be accepted for deposit for custody purpose under stock code: 8392 (New)."
-        },
-        {
-          "date": "4 January 2027",
-          "kind": "effective",
-          "evidence": "Effective from 4 January 2027, the CCASS Depository will accept deposit of Consolidated Share certificates (red in colour) under stock code: 8392 (New)."
-        },
-        {
-          "date": "18 December 2026",
-          "kind": "effective",
-          "evidence": "With effect from 18 December 2026 until 5 January 2027, the CCASS Depository will only accept withdrawal of shares under the temporary stock code: 8590."
-        },
-        {
-          "date": "6 January 2027",
-          "kind": "effective",
-          "evidence": "With effect from 6 January 2027, the CCASS Depository will only accept withdrawal of Consolidated Shares under the new stock code: 8392."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share consolidation proposal of Satu Holdings Limited (“the Company”), every 10 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.10 (“Consolidated Share”).",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company.",
-        "However, for stock positions that remain unsettled between 5 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
-      ],
-      "source_excerpt": "Pursuant to the share consolidation proposal of Satu Holdings Limited (“the Company”), every 10 existing shares of HK$0.01 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$0.10 (“Consolidated Share”).\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Consolidated Shares and Existing Shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 5 January 2027 and 2 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\n3",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 0,
-    "succeeded": 0,
+    "attempted": 1,
+    "succeeded": 1,
     "failed": 0,
     "pending": 0
   }
