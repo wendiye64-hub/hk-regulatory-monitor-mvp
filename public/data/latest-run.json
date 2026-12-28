@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-28T06:27:36.441Z",
+  "generated_at": "2026-12-28T22:26:15.217Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 6998,
+  "duration_ms": 4477,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 3680,
+      "duration_ms": 2912,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 4747,
+      "duration_ms": 3971,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4178,
+      "duration_ms": 4050,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 6361,
+      "duration_ms": 3207,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 3458,
+      "duration_ms": 2977,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 4760,
+      "duration_ms": 2447,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 2981,
+      "duration_ms": 3769,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1669,
+      "duration_ms": 994,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 3234,
+      "duration_ms": 2843,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 3231,
+      "duration_ms": 2841,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 3231,
+      "duration_ms": 2841,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 3231,
+      "duration_ms": 2841,
       "count": 5
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 3231,
+      "duration_ms": 2841,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 3231,
+      "duration_ms": 2841,
       "count": 5
     }
   ],
@@ -146,6 +146,38 @@
         "However, for stock positions that remain unsettled between 5 January 2027 and 3 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
       ],
       "source_excerpt": "Pursuant to the announcement of Huaibei GreenGold Industry Investment Co., Ltd. (\"the Company\"), the board lot size of shares for trading will be changed from 1,500 shares to 100 shares with effect from 5 January 2027.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 5 January 2027 and 3 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\nWith effect from 28 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 2450.\n\n1 Calls to and from the CCASS Hotline may be recorded.\n\n通告 CIRCULAR",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-28",
+      "title": "Discontinuation of the Eligibility of CCASS Stocks pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_466_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1269,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_466_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Participants are therefore requested to note the following CCASS arrangements.…",
+      "key_points": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 1",
+        "Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 1"
+      ],
+      "source_excerpt": "With effect from the below-mentioned effective dates, the following securities will cease to be\n\nKong Limited. Participants are therefore requested to note the following CCASS arrangements.\n\nEffective Date for Discontinuing Eligibility in CCASS Note 1\n\n1. Upon the discontinuation of eligibility, CCASS Participants are required to withdraw the above securities from the CCASS Depository according to the General Rules of HKSCC and HKSCC Operational Procedures.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks Enquiry: Hotline at 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nEligible Securities in CCASS following the withdrawal of listing on The Stock Exchange of Hong\n\nStock Name Stock Code Last Dealing Date\n\nLast Settlement Date for Settlement Instructions Expiry Date\n\nProvisional Allotment Letters relating to Nil-paid Rights\n\nArtgo Holdings Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2990 29/12/2026 05/01/2027 N/A 06/01/2027\n\nS tanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n編號 Ref. No.: PT/NIS/CCASS/466/2026\n\n日期 Date: 28/12/2026",
       "summary_method": "extractive"
     },
     {
@@ -4239,39 +4271,6 @@
       "evidence": [],
       "source_excerpt": "",
       "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-12-09",
-      "title": "Stock Admission – Global X KOSPI 200 Daily (2x) Leveraged Product - HKD traded Shares (stock code: 7248) (domain stock code) - RMB traded Shares (stock code: 87248) - USD traded Shares (stock code: 9248) Global X KOSPI 200 Daily (-2x) Inverse Product - HKD traded Shares (stock code: 7548) (domain stock code) - RMB trade Shares (stock code: 87548) - USD traded Shares (stock code: 9548) (Collectively, the “Global X KOSPI L&I Series”) pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_439_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 5708,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_439_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Stock Admission – Global X KOSPI…》。正文：will be admitted into CCASS as Multi-counter Eligible Securities (as defined in the General Rules of…",
-      "key_points": [
-        "HKD, RMB and USD traded Shares (collectively, the “Shares”) of the Global X KOSPI L&I Series will be admitted into CCASS as Multi-counter Eligible Securities (as defined in the General Rules of HKSCC) with effect from the commencement date of listing and dealing of the Shares on The Stock Exchange of Hong Kong Limited (“Exchange”), which is expected to be on 11 Dec 2026.",
-        "HKSCC Participants are advised to note the following arrangements in CCASS:",
-        "Accordingly, no physical deposit or withdrawal services will be provided for the Shares and any HKSCC Rules relating to physical deposit and withdrawal of securities will not be applicable.",
-        "Shares held in CCASS will be registered in the name of HKSCC Nominees Limited on the Register of Global X KOSPI L&I Series.",
-        "HKSCC Nominees Limited shall have the legal title of all the Shares held in CCASS."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "HKD, RMB and USD traded Shares (collectively, the “Shares”) of the Global X KOSPI L&I Series will be admitted into CCASS as Multi-counter Eligible Securities (as defined in the General Rules of HKSCC) with effect from the commencement date of listing and dealing of the Shares on The Stock Exchange of Hong Kong Limited (“Exchange”), which is expected to be on 11 Dec 2026.",
-        "HKSCC Participants are advised to note the following arrangements in CCASS:",
-        "Accordingly, no physical deposit or withdrawal services will be provided for the Shares and any HKSCC Rules relating to physical deposit and withdrawal of securities will not be applicable."
-      ],
-      "source_excerpt": "HKD, RMB and USD traded Shares (collectively, the “Shares”) of the Global X KOSPI L&I Series will be admitted into CCASS as Multi-counter Eligible Securities (as defined in the General Rules of HKSCC) with effect from the commencement date of listing and dealing of the Shares on The Stock Exchange of Hong Kong Limited (“Exchange”), which is expected to be on 11 Dec 2026. The stock code of the HKD trading counters (Stock Code: 7248 and 7548) will be used as the domain stock code for recording the activities and holdings in relation to such Multi-counter Eligible Security in CCASS with details as below:\n\nHKSCC Participants are advised to note the following arrangements in CCASS:\n\nAll Shares are issued in uncertificated form. Accordingly, no physical deposit or withdrawal services will be provided for the Shares and any HKSCC Rules relating to physical deposit and withdrawal of securities will not be applicable.\n\nShares held in CCASS will be registered in the name of HKSCC Nominees Limited on the Register of Global X KOSPI L&I Series. The Register of Global X KOSPI L&I Series is the evidence of ownership of Shares.\n\nHKSCC Nominees Limited shall have the legal title of all the Shares held in CCASS. Save as otherwise provided in the HKSCC Rules, HKSCC has no proprietary interests in the Shares to the extent that they are credited to the Stock Accounts of HKSCC Participants.\n\n通告 CIRCULAR\n\nEnquiry: Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\n編號 Ref.\n\n日期 Date: 9/12/2026\n\nI.",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
