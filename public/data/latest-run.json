@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-29T19:56:38.146Z",
+  "generated_at": "2026-12-30T06:22:06.026Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 7074,
+  "duration_ms": 4320,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 1941,
+      "duration_ms": 1790,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 2255,
+      "duration_ms": 2044,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4290,
+      "duration_ms": 3865,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 2556,
+      "duration_ms": 3067,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 4127,
+      "duration_ms": 3890,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 2623,
+      "duration_ms": 3361,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3023,
+      "duration_ms": 3943,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 873,
+      "duration_ms": 1134,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 3013,
+      "duration_ms": 2845,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 3010,
+      "duration_ms": 2843,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 3010,
+      "duration_ms": 2843,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 3010,
+      "duration_ms": 2843,
       "count": 5
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 3010,
+      "duration_ms": 2843,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 3010,
+      "duration_ms": 2843,
       "count": 5
     }
   ],
@@ -140,6 +140,39 @@
         "Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/Global/Exchange/Privacy-Policy?sc_lang=en"
       ],
       "source_excerpt": "Due to the difference between the HKFE T-session Close of the following USD London Mini Futures Contract and the Closing Price published by the London Metal Exchange (LME) for the corresponding LME contract is greater than 5%, LME Closing Price is used as the reference price to determine the Maximum Fluctuation price band effective on 30 December 2026 (Wednesday) for below markets:\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n1 All calls to the HKATS hotline would be recorded. Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/Global/Exchange/Privacy-Policy?sc_lang=en\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nDaily Maximum Fluctuation Price Band Product Name Lower Limit Upper Limit USD London Tin Mini Futures (LUS) 33,578 45,427\n\nCNH London Tin Mini Futures (LRS) 224,090 303,170\n\nThomas Lam Senior Vice President Trading Department Operations Division\n\nSubject: USD and CNH London Mini Futures Contracts Daily Maximum Fluctuation Price Band Reference Price\n\nEnquiry: H KATS ( Hotline 1 : 2211 - 6360 E - mail: hkatssupport@hkex.com.hk )\n\n編號 Ref.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 2280,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+      "regulatory_domain": "prudential",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Joint Task Force on A.I.-driven…》。正文：The two publications are available for free viewing and use by the public:",
+      "key_points": [
+        "The two publications are available for free viewing and use by the public:",
+        "Practice Guide for Addressing A.I.-driven Cyber Risks, which collates sound practices, based on members’ expertise and experience, that financial institutions can adopt across the end-to-end cyber risk management lifecycle; and",
+        "Cyber Defence Use Cases, setting out how financial institutions can adopt “A.I. versus A.I.” strategy for cyber defence in a safe and responsible manner.",
+        "Since its first meeting in June, the Joint Task Force has worked proactively to reduce information asymmetries and equip the industry to better manage A.I.-related cyber risks.",
+        "Mr Arthur Yuen, Deputy Chief Executive of the HKMA, said, “Uplifting cyber resilience is a collective effort."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The two publications are available for free viewing and use by the public:",
+        "Practice Guide for Addressing A.I.-driven Cyber Risks, which collates sound practices, based on members’ expertise and experience, that financial institutions can adopt across the end-to-end cyber risk management lifecycle; and",
+        "Cyber Defence Use Cases, setting out how financial institutions can adopt “A.I. versus A.I.” strategy for cyber defence in a safe and responsible manner."
+      ],
+      "source_excerpt": "The two publications are available for free viewing and use by the public:\n\nPractice Guide for Addressing A.I.-driven Cyber Risks, which collates sound practices, based on members’ expertise and experience, that financial institutions can adopt across the end-to-end cyber risk management lifecycle; and\n\nCatalogue on A.I. Cyber Defence Use Cases, setting out how financial institutions can adopt “A.I. versus A.I.” strategy for cyber defence in a safe and responsible manner. Use cases showing particularly high potential will be considered for admission to a new dedicated “cyber track” of the GenA.I. Sandbox++ for practical testing in 2027.\n\nSince its first meeting in June, the Joint Task Force has worked proactively to reduce information asymmetries and equip the industry to better manage A.I.-related cyber risks. A dedicated seminar series covering topical developments, such as potential attack vectors and response tactics, has been conducted. To date, over 6,000 participants from around 500 financial institutions across the banking, capital market, insurance and MPF sectors have taken part.\n\nMr Arthur Yuen, Deputy Chief Executive of the HKMA, said, “Uplifting cyber resilience is a collective effort.\n\nWe would like to express gratitude to Task Force members, especially the workstream co-leads, for turning their deep expertise into resources for the public good.\n\nHong Kong Monetary Authority\n\n30 December 2026",
       "summary_method": "extractive"
     },
     {
@@ -4281,47 +4314,12 @@
       ],
       "source_excerpt": "With effect from 21 December 2026 , 35 A shares listed on Shanghai Stock Exchange (\"SSE\") will be added to the list of China Connect Securities and will be eligible for both buy and sell in Northbound trading while 70 existing China Connect Securities will be removed from the list and become Special China Connect Securities which will be eligible for sell only.\n\nEffective the same day , 24 China Connect Securities will be added to the List of Eligible SSE Securities for Margin Trading and List of Eligible SSE Securities for Short Selling while 42 will be removed from the above two lists.\n\nThe aforementioned changes are also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.\n\nWhen providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SSE website.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nHKEX Privacy Policy Statement is available here .\n\n編號 Ref.",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-11",
-      "title": "Inter-commodity Spread pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_329_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 814,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_329_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Inter-commodity Spread》。正文：determined that, with effect from the commencement of trading on 15 December 2026 (including the mandatory…",
-      "key_points": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 15 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended.",
-        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng Index (Net Total Return Index)"
-      ],
-      "key_dates": [
-        {
-          "date": "15 December 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 15 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 15 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended.",
-        "• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng Index (Net Total Return Index)"
-      ],
-      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 15 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable), the margin offset for the following pair(s) will be suspended. The details can be found here .\n\n• MSCI EM ex Korea Net Total Return (USD) Index vs Hang Seng Index (Net Total Return Index)\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Inter-commodity Spread Enquiry: 2211-6901\n\nSally Tai Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/329/2026 日期 Date: 11/12/2026",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 11,
-    "succeeded": 11,
+    "attempted": 1,
+    "succeeded": 1,
     "failed": 0,
     "pending": 0
   }
