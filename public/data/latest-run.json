@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-31T06:18:07.140Z",
+  "generated_at": "2026-12-31T19:49:48.660Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 6254,
+  "duration_ms": 6659,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 2364,
+      "duration_ms": 4010,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 2610,
+      "duration_ms": 2800,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 3938,
+      "duration_ms": 4204,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 3538,
+      "duration_ms": 4287,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 5591,
-      "count": 10
+      "duration_ms": 2817,
+      "count": 3
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 3636,
+      "duration_ms": 1564,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 4156,
+      "duration_ms": 3443,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1623,
+      "duration_ms": 1411,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2230,
-      "count": 12
+      "duration_ms": 1326,
+      "count": 0
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2228,
+      "duration_ms": 1324,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2228,
-      "count": 7
+      "duration_ms": 1324,
+      "count": 0
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2228,
-      "count": 5
+      "duration_ms": 1324,
+      "count": 0
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2228,
+      "duration_ms": 1324,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2228,
-      "count": 5
+      "duration_ms": 1324,
+      "count": 0
     }
   ],
   "items": [
@@ -229,6 +229,283 @@
         "Should you have any enquiries regarding settlement procedures, please contact the CCASS hotline at 2979-7111."
       ],
       "source_excerpt": "Exchange Participants are requested to note that the Exchange has been notified by the following Exchange Participants of their suspension of trading on the Exchange until further notice.\n\nShould you have any enquiries regarding settlement procedures, please contact the CCASS hotline at 2979-7111.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: VOLUNTARY SUSPENSION OF TRADING 事項 ： 自願暫停營業\n\nEnquiry: Participant General Enquiry Hotline 1 (Tel :2840 3626 E-mail: trd@hkex.com.hk) 查詢 ： 參與者一般查詢熱線 1 ( 電話： 2840 3626 電子郵箱： trd@hkex.com.hk)\n\n請各交易所參與者注意， 交易所接獲下述交易所參與者通知在交易所暫停營業，直至另行通告為 止。\n\n交易所參與者名稱 暫停營業日期\n\n華贏東方 ( 亞洲 ) 控股有限公司 2026 年 12 月 31 日 弘勵資產管理有限公司 2026 年 12 月 31 日\n\n如有任何交收程序之查詢，請致電中央結算系統熱線 2979-7111 。\n\nExchange Participant Name Date of Suspension of Trading\n\nSolomon JFZ (Asia) Holdings Limited 31 December 2026 VI Asset Management Company Limited 31 December 2026\n\n營運科 客戶服務主管 林麗豹 謹啟 Jeffrey Lam Head of Client Services Operations Division\n\n________________________ 1 所有參與者一般查詢熱線之通話可能會被錄音。請 按此 參閲香港交易所的私隱政策聲明。 All calls to and from the Participant General Enquiry Hotline may be recorded. HKEX Privacy Policy Statement is available here .\n\n編號 Ref. No.: PA/025/2026 日期 Date: 31/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Report on Initial Public Offering Applications, Delisting and Suspensions (December 2026)",
+      "official_url": "https://www.hkex.com.hk/News/Market-Communications/2026/261231news?sc_lang=en",
+      "source_id": "HKEX-MARKET-COMMS",
+      "source_label": "HKEX Market Communications",
+      "detection": "new_official_publication",
+      "source_text_chars": 0,
+      "text_extraction": "failed",
+      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
+      "regulatory_domain": "listing_rules",
+      "change_type": "market_communication",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "仅能获取标题，未能抽取正文",
+      "key_points": [],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [],
+      "source_excerpt": "",
+      "summary_method": "title_only"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Discontinuation of the Eligibility of CCASS Stocks – China Connect Securities under Shanghai-Hong Kong Stock Connect pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_477_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 984,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_477_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Eligible Securities in CCASS with effect from the date of withdrawal of listing on…",
+      "key_points": [
+        "The following China Connect Securities will cease to be Eligible Securities in CCASS with effect from the date of withdrawal of listing on the Shanghai Stock Exchange.",
+        "Participants are therefore requested to note the following CCASS arrangements."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following China Connect Securities will cease to be Eligible Securities in CCASS with effect from the date of withdrawal of listing on the Shanghai Stock Exchange.",
+        "Participants are therefore requested to note the following CCASS arrangements."
+      ],
+      "source_excerpt": "The following China Connect Securities will cease to be Eligible Securities in CCASS with effect from the date of withdrawal of listing on the Shanghai Stock Exchange. Participants are therefore requested to note the following CCASS arrangements.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks – China Connect Securities under Shanghai-Hong Kong Stock Connect Enquiry: CCASS Hotline : 2979 7123/ E-mail : clg@hkex.com.hk\n\nCompany Name\n\nSSE Stock Code\n\nCCASS Stock Code\n\nLast Dealing Date\n\nLast Settlement Date for Settlement Instructions\n\nEffective Date for Discontinuing Eligibility in CCASS\n\nZHEJIANG OCEANKING DEVELOPMENT CO., LTD. 603213 93213 03/12/2026 05/01/2027 06/01/2027\n\nStanley Ng Vice President Post Trade Operations Division\n\n編號 Ref. No.: PT/NIS/CCASS/477/2026\n\n日期 Date: 31/12/2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Discontinuation of the Eligibility of CCASS Stocks pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_476_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1780,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_476_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Discontinuation of the Eligibility…》。正文：will cease to be Participants are therefore requested to note the following CCASS arrangements.…",
+      "key_points": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 2",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 1",
+        "For more details, please refer to the announcement of the company on HKEXnews website."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "With effect from the below-mentioned effective dates, the following securities will cease to be",
+        "Participants are therefore requested to note the following CCASS arrangements.",
+        "Effective Date for Discontinuing Eligibility in CCASS Note 2"
+      ],
+      "source_excerpt": "With effect from the below-mentioned effective dates, the following securities will cease to be\n\nKong Limited. Participants are therefore requested to note the following CCASS arrangements.\n\nEffective Date for Discontinuing Eligibility in CCASS Note 2\n\nEffective Date for Discontinuing Eligibility in CCASS Note 1\n\n1. For more details, please refer to the announcement of the company on HKEXnews website.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks Enquiry: Hotline at 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nEligible Securities in CCASS following the withdrawal of listing on The Stock Exchange of Hong\n\nStock Name Stock Code Last Dealing Date\n\nLast Settlement Date for Settlement Instructions Expiry Date\n\nI. Ordinary Shares Note 1\n\nAGTech Holdings Limited 8279 04/01/2027 04/01/2027 N/A 05/01/2027\n\nII. Provisional Allotment Letters relating to Nil-paid Rights\n\n1. Sheung Yue Group Holdings Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2986 04/01/2027 07/01/2027 N/A 08/01/2027\n\n編號 Ref. No.: PT/NIS/CCASS/476/2026\n\n日期 Date: 31/12/2026\n\n2. Litian Pictures Holdings Limited – Provisional Allotment Letters relating to Nil-paid Rights\n\n2995 04/01/2027 07/01/2027 N/A 08/01/2027\n\nS tanley Ng Vice President Post Trade Operations Division\n\nNotes:",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Stock Admission - New Listing of Securities pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_475_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1704,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_475_2026.pdf",
+      "regulatory_domain": "listing_rules",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Stock Admission - New Listing of…》。正文：The following securities have been approved for admission into CCASS for clearing, settlement,",
+      "key_points": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty",
+        "case such trades will be settled on a trade-for-trade (TFT) basis.",
+        "Effective Date for Settlement (Exchange trades) and Deposits Note 2"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The following securities have been approved for admission into CCASS for clearing, settlement,",
+        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
+        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty"
+      ],
+      "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nOrdinary Shares\n\nGoldRock Fintech Group Limited Note 3 1998 4,000 04/01/2027 05/01/2027\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational\n\nProcedures.\n\n編號 Ref. No.: PT/NIS/CCASS/475/2026\n\n日期 Date: 31/12/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n1.\n\n2. Tentative listing date of the securities on The Stock Exchange of Hong Kong Limited (the \"Exchange\").\n\n3.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Designation of Domestic Systemically Important Authorized Institutions",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-7/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 3798,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-7/",
+      "regulatory_domain": "licensing_benchmark",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Designation of Domestic…》；对象：a D-SIB (expressed as a ratio。正文：The Hong Kong Monetary Authority (HKMA) has completed its annual assessment of…",
+      "key_points": [
+        "The Hong Kong Monetary Authority (HKMA) has completed its annual assessment of the list of Domestic Systemically Important Authorized Institutions (D-SIBs).",
+        "Under the D-SIB framework, each of the authorized institutions designated as a D-SIB will be required to include a Higher Loss Absorbency (HLA) requirement into the calculation of its regulatory capital buffers within a period of 12 months after the formal notification of its designation.",
+        "Further details about the decision can be found on the HKMA website (Systemically Important Authorized Institutions (SIBs)).",
+        "The Banking (Capital) Rules and the HKMA’s regulatory framework for D-SIBs follow the provisions in “A framework for dealing with domestic systemically important banks” issued by the Basel Committee on Banking Supervision in October 2012, by enabling the Monetary Authority (i) to designate an authorized institution as a D-SIB if the Monetary Authority considers the authorized institution to be of systemic importance in the context of the Hong Kong banking and financial system and (ii) to require an authorized institution designated as a D-SIB to be subject to an HLA capital buffer.",
+        "The rationale for imposing an HLA requirement on D-SIBs is to reduce any probability of them becoming non-viable."
+      ],
+      "key_dates": [],
+      "affected_parties": [
+        "a D-SIB (expressed as a ratio of an authorized institution’s Common Equity Tier 1 (CET1) capital to its risk-weighted assets as calculated u"
+      ],
+      "evidence": [
+        "The Hong Kong Monetary Authority (HKMA) has completed its annual assessment of the list of Domestic Systemically Important Authorized Institutions (D-SIBs).",
+        "Under the D-SIB framework, each of the authorized institutions designated as a D-SIB will be required to include a Higher Loss Absorbency (HLA) requirement into the calculation of its regulatory capital buffers within a period of 12 months after the formal notification of its designation.",
+        "Further details about the decision can be found on the HKMA website (Systemically Important Authorized Institutions (SIBs))."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) has completed its annual assessment of the list of Domestic Systemically Important Authorized Institutions (D-SIBs). Based on the assessment results, the list of authorized institutions designated as D-SIBs remains unchanged compared to the list of D-SIBs published by the HKMA on 31 December 2025. The latest list of D-SIBs is shown in the Annex.\n\nUnder the D-SIB framework, each of the authorized institutions designated as a D-SIB will be required to include a Higher Loss Absorbency (HLA) requirement into the calculation of its regulatory capital buffers within a period of 12 months after the formal notification of its designation. The HLA requirement applicable to a D-SIB (expressed as a ratio of an authorized institution’s Common Equity Tier 1 (CET1) capital to its risk-weighted assets as calculated under the Banking (Capital) Rules) ranges between 1% and 3.5% (depending on the assessed level of the D-SIB’s systemic importance). Compared to the list of D-SIBs published on 31 December 2025, there is no change to the HLA requirements applied to the designated D-SIBs.\n\nFurther details about the decision can be found on the HKMA website (Systemically Important Authorized Institutions (SIBs)).\n\nThe rationale for imposing an HLA requirement on D-SIBs is to reduce any probability of them becoming non-viable.\n\nBackground\n\n1. D-SIB framework in Hong Kong\n\n2. HLA requirement for authorized institutions designated as D-SIBs\n\n31 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Monetary Statistics for November 2026",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-6/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 2192,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-6/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Monetary Statistics for November…》。正文：published today (31 December) by the Hong Kong Monetary Authority, total deposits with authorized…",
+      "key_points": [
+        "According to statistics published today (31 December) by the Hong Kong Monetary Authority, total deposits with authorized institutions increased by 0.2% in November 2026.",
+        "As monthly monetary statistics are subject to volatilities due to a wide range of transient factors, such as seasonal funding demand as well as business and investment-related activities, caution is required when interpreting the statistics.",
+        "It should be noted that changes in deposits are affected by a wide range of factors, such as interest rate movements and fund-raising activities.",
+        "It is therefore more appropriate to observe the longer-term trends, and not to over-generalise fluctuations in a single month."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "According to statistics published today (31 December) by the Hong Kong Monetary Authority, total deposits with authorized institutions increased by 0.2% in November 2026.",
+        "As monthly monetary statistics are subject to volatilities due to a wide range of transient factors, such as seasonal funding demand as well as business and investment-related activities, caution is required when interpreting the statistics.",
+        "It should be noted that changes in deposits are affected by a wide range of factors, such as interest rate movements and fund-raising activities."
+      ],
+      "source_excerpt": "According to statistics published today (31 December) by the Hong Kong Monetary Authority, total deposits with authorized institutions increased by 0.2% in November 2026. Among the total, Hong Kong dollar deposits decreased by 0.2%, while foreign currency deposits increased by 0.4% in November. In the year to end-November, total deposits and Hong Kong dollar deposits increased by 8.3% and 6.3% respectively. Renminbi deposits in Hong Kong increased by 4.8% in November to RMB1,192.9 billion at the end of November, mainly reflecting fund flows of corporates. The total remittance of renminbi for cross-border trade settlement amounted to RMB1,222.5 billion in November, compared with RMB1,144.1 billion in October. It should be noted that changes in deposits are affected by a wide range of factors, such as interest rate movements and fund-raising activities. It is therefore more appropriate to observe the longer-term trends, and not to over-generalise fluctuations in a single month.\n\nAs monthly monetary statistics are subject to volatilities due to a wide range of transient factors, such as seasonal funding demand as well as business and investment-related activities, caution is required when interpreting the statistics.\n\nTotal loans and advances increased by 0.2% in November, and increased by 8.0% in the year to end-November.\n\nAmong the total, loans for use in Hong Kong (including trade finance) decreased by 0.4% while loans for use outside Hong Kong increased by 1.9% in November.",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Residential Mortgage Survey Results for November 2026",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-5/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 1196,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-5/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Residential Mortgage Survey…》。正文：announced the results of the residential mortgage survey for November 2026.",
+      "key_points": [
+        "The Hong Kong Monetary Authority announced the results of the residential mortgage survey for November 2026."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Hong Kong Monetary Authority announced the results of the residential mortgage survey for November 2026."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority announced the results of the residential mortgage survey for November 2026.\n\nThe number of mortgage applications in November decreased month-on-month by 3.1% to 7,024.\n\nMortgage loans approved in November decreased by 2.7% compared with October to HK$29.8 billion. Among these, mortgage loans financing primary market transactions increased by 4.7% to HK$10.4 billion and those financing secondary market transactions decreased by 2.6% to HK$13.5 billion. Mortgage loans for refinancing decreased by 14% to HK$5.8 billion.\n\nMortgage loans drawn down during November increased by 13.2% compared with October to HK$21.7 billion.\n\nThe ratio of new mortgage loans priced with reference to HIBOR decreased from 53.4% in October to 51.5% in November. The ratio of new mortgage loans priced with reference to best lending rates increased from 12.9% in October to 22.3% in November.\n\nThe outstanding value of mortgage loans increased month-on-month by 0.2% to HK$1,983.1 billion at end-November.\n\nThe mortgage delinquency ratio stood at a low level of 0.11% and the rescheduled loan ratio was unchanged at nearly 0%.\n\nAnnex\n\n31 December 2026",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "International Reserves and Foreign Currency Liquidity",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-4/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 1462,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-4/",
+      "regulatory_domain": "prudential",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《International Reserves and Foreign…》。正文：published monthly in the Template on International Reserves and Foreign Currency Liquidity in…",
+      "key_points": [
+        "These data are published monthly in the Template on International Reserves and Foreign Currency Liquidity in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS).",
+        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month.",
+        "Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s SDDS.",
+        "The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency.",
+        "For the month of December 2026, the scheduled dates for issuing the press releases are as follows:"
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "These data are published monthly in the Template on International Reserves and Foreign Currency Liquidity in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS).",
+        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month.",
+        "Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s SDDS."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) released today (31 December) the analytical data on the Hong Kong Special Administrative Region’s foreign currency reserves and foreign currency liquidity as at the end of November 2026 (Annex). These data are published monthly in the Template on International Reserves and Foreign Currency Liquidity in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS).\n\nAt present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month. Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s SDDS. The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency. For the month of December 2026, the scheduled dates for issuing the press releases are as follows:\n\n31 December 2026\n\n****************************************************************\n\n7 December\n\n(Issued) SDDS International Reserves\n\n(Hong Kong’s Latest Foreign Currency Reserve Assets Figures)\n\n14 December\n\n(Issued) SDDS Analytical Accounts of the Central Bank\n\n(Analytical Accounts of the Exchange Fund)\n\n31 December SDDS Template on International Reserves and\n\n31 December Exchange Fund Abridged Balance Sheet and",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Exchange Fund Abridged Balance Sheet and Currency Board Account",
+      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-3/",
+      "source_id": "DEDUP-00031",
+      "source_label": "HKMA Press Releases",
+      "detection": "new_official_publication",
+      "source_text_chars": 2748,
+      "text_extraction": "success",
+      "source_format": "html",
+      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261231-3/",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "official_release",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKMA发布《Exchange Fund Abridged Balance…》。正文：announced today (31 December) that the total assets of the Exchange Fund amounted to HK$4,367.7 billion…",
+      "key_points": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (31 December) that the total assets of the Exchange Fund amounted to HK$4,367.7 billion as at 30 November 2026, HK$38.4 billion higher than that at the end of October 2026.",
+        "The growth was mainly due to the amortisation of discount on Exchange Fund Bills and Notes issued, which was partly offset by the decreases in the outstanding amount of Certificates of Indebtedness and the market value of Exchange Fund Bills and Notes outstanding.",
+        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month.",
+        "Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS).",
+        "The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "The Hong Kong Monetary Authority (HKMA) announced today (31 December) that the total assets of the Exchange Fund amounted to HK$4,367.7 billion as at 30 November 2026, HK$38.4 billion higher than that at the end of October 2026.",
+        "The growth was mainly due to the amortisation of discount on Exchange Fund Bills and Notes issued, which was partly offset by the decreases in the outstanding amount of Certificates of Indebtedness and the market value of Exchange Fund Bills and Notes outstanding.",
+        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month."
+      ],
+      "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (31 December) that the total assets of the Exchange Fund amounted to HK$4,367.7 billion as at 30 November 2026, HK$38.4 billion higher than that at the end of October 2026. Foreign currency assets increased by HK$38.3 billion and Hong Kong dollar assets increased by HK$0.1 billion.\n\nThe Currency Board Account shows that the Monetary Base at the end of November 2026 was HK$2,095.3 billion, grew by HK$0.6 billion, or 0.03% from the end of October 2026. The growth was mainly due to the amortisation of discount on Exchange Fund Bills and Notes issued, which was partly offset by the decreases in the outstanding amount of Certificates of Indebtedness and the market value of Exchange Fund Bills and Notes outstanding.\n\nAt present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month. Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS). The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency. For the month of December 2026, the scheduled dates for issuing the press releases are as follows:\n\nThe amount of Backing Assets decreased by HK$0.4 billion, or 0.02%, to HK$2,350.5 billion at the end of November 2026.\n\nAnnex 2: Currency Board Account\n\n7 December",
       "summary_method": "extractive"
     },
     {
@@ -4037,351 +4314,13 @@
       ],
       "source_excerpt": "Hong Kong Futures Exchange Limited (“HKFE” or the “Exchange”) is pleased to announce the proposed introduction of HKD/CNH Futures ( “ the Proposed Contract ” ), which are currently scheduled to commence trading on Monday, 1 March 2027 ( “ Launch Date ” ).\n\nThe introduction of the Proposed Contract will further expand HKEX’s RMB currency derivatives product suite and provide market participants with an additional exchange-traded instrument to manage HKD/CNH currency exposure.\n\nMarket participants are advised to make the necessary preparations for the launch of the new contract.\n\n1 All calls to the HKATS and DCASS hotlines would be recorded. Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/eng/global/privacy_policy.htm\n\nProposed Contract Specifications Key contract specifications of the Proposed Contract are summarised below:\n\nHoliday Trading EPs and CPs are highly recommended to participate in the Practice Session. Please complete the online registration form to enrol in the Practice Session on or before 8 January 2027 . Detailed activity rundown of the Practice Session will be sent to the registered EPs/ CPs by 12 January 2027.\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: FIC/010/26 日期 Date: 14/12/2026\n\nZhaoping Zhou (Email: zhouzhaoping@hkex.com.hk ; Tel: 2840-2051) • Mr.\n\nHKATS Code CHK\n\n3\n\na.\n\nb.",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Inter-commodity Spread pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_330_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1089,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKCC/2026/ce_HKCC_DCRC_330_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Inter-commodity Spread》。正文：determined that, with effect from the commencement of trading on 16 December 2026 (including the mandatory…",
-      "key_points": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 16 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable):",
-        "Margin offset of the following pair(s) will be suspended: • MSCI Emerging Markets Net Total Return (USD) Index vs Hang Seng TECH Index",
-        "Delta/spread ratio and spread credit rate of the following product pair(s) shall be revised and can be found here . • CES China 120 Index vs MSCI EM Asia Net Total Return (USD) Index • CES China 120 Index vs MSCI AC Asia ex Japan Net Total Return Index • Hang Seng TECH Index vs MSCI Emerging Markets (USD) Index"
-      ],
-      "key_dates": [
-        {
-          "date": "16 December 2026",
-          "kind": "effective",
-          "evidence": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 16 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable):"
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 16 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable):",
-        "Margin offset of the following pair(s) will be suspended: • MSCI Emerging Markets Net Total Return (USD) Index vs Hang Seng TECH Index",
-        "Delta/spread ratio and spread credit rate of the following product pair(s) shall be revised and can be found here . • CES China 120 Index vs MSCI EM Asia Net Total Return (USD) Index • CES China 120 Index vs MSCI AC Asia ex Japan Net Total Return Index • Hang Seng TECH Index vs MSCI Emerging Markets (USD) Index"
-      ],
-      "source_excerpt": "Please be advised that, pursuant to Exchange Rule 617(d) and HKCC Rule 402, the Exchange and the Clearing House have determined that, with effect from the commencement of trading on 16 December 2026 (including the mandatory intra-day variation adjustment and margin call, if applicable):\n\n1. Margin offset of the following pair(s) will be suspended: • MSCI Emerging Markets Net Total Return (USD) Index vs Hang Seng TECH Index\n\n2. Delta/spread ratio and spread credit rate of the following product pair(s) shall be revised and can be found here . • CES China 120 Index vs MSCI EM Asia Net Total Return (USD) Index • CES China 120 Index vs MSCI AC Asia ex Japan Net Total Return Index • Hang Seng TECH Index vs MSCI Emerging Markets (USD) Index\n\n香 港 期 貨 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HKFE CLEARING CORPORATION LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Inter-commodity Spread Enquiry: 2211-6901\n\nIrene Lee Senior Vice President Operations Risk Management Operations Division\n\n編號 Ref. No.: ORM/CRC/330/2026 日期 Date: 14/12/2026",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Majestic Dragon AeroTech Holdings Limited (Stock Code : 918) - Change in Board Lot Size pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_443_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 4647,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_443_2026.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Majestic Dragon AeroTech Holdings…》。正文：will be changed from 6,000 shares to 1,000 shares with effect from 21 December 2026.",
-      "key_points": [
-        "Pursuant to the announcement of Majestic Dragon AeroTech Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 1,000 shares with effect from 21 December 2026.",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
-        "However, for stock positions that remain unsettled between 21 December 2026 and 21 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
-        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
-        "With effect from 21 December 2026 until 21 January 2027, CCASS Depository will accept deposits of the existing share certificates under temporary stock code: 2900 and the new share certificates under stock code: 918 in accordance with the schedule as listed in Appendix II."
-      ],
-      "key_dates": [
-        {
-          "date": "21 December 2026",
-          "kind": "effective",
-          "evidence": "Pursuant to the announcement of Majestic Dragon AeroTech Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 1,000 shares with effect from 21 December 2026."
-        },
-        {
-          "date": "15 January 2027",
-          "kind": "effective",
-          "evidence": "With effect from 15 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 918."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the announcement of Majestic Dragon AeroTech Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 1,000 shares with effect from 21 December 2026.",
-        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
-        "However, for stock positions that remain unsettled between 21 December 2026 and 21 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
-      ],
-      "source_excerpt": "Pursuant to the announcement of Majestic Dragon AeroTech Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 1,000 shares with effect from 21 December 2026.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 21 December 2026 and 21 January 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\nWith effect from 15 January 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 918.\n\n1 Calls to and from the CCASS Hotline may be recorded.\n\n通告 CIRCULAR",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Display of Adjusted Previous Closing Price of China Healthwise Holdings Limited (stock code 348) on OTP-C for its 5-into-1 Share Consolidation on 15 December 2026 pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026204_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 3155,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/SMD2026204_e.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Display of Adjusted Previous…》。正文：will become effective on 15 December 2026.",
-      "key_points": [
-        "Pursuant to the share consolidation timetable issued by China Healthwise Holdings Limited (“ China Healthwise ”), the share consolidation of 5 existing shares of HK$0.01 each in China Healthwise into 1 consolidated share of HK$0.05 each will become effective on 15 December 2026.",
-        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
-        "For illustration purpose, depending on China Healthwise’s closing price on 14 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on China Healthwise’s OTP - C temporary stock page on 15 December 2026 as follows: -",
-        "Shareholders, investors and market participants should read the China Healthwise ’s circulars and regulatory announcements in full including the terms and conditions of China Healthwise ’s share consolidation in dealing with China Healthwise ’s shares.",
-        "If they are in doubt, they should consult their professional adviser(s)."
-      ],
-      "key_dates": [
-        {
-          "date": "15 December 2026",
-          "kind": "effective",
-          "evidence": "Pursuant to the share consolidation timetable issued by China Healthwise Holdings Limited (“ China Healthwise ”), the share consolidation of 5 existing shares of HK$0.01 each in China Healthwise into 1 consolidated share of HK$0.05 each will become effective on 15 December 2026."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Pursuant to the share consolidation timetable issued by China Healthwise Holdings Limited (“ China Healthwise ”), the share consolidation of 5 existing shares of HK$0.01 each in China Healthwise into 1 consolidated share of HK$0.05 each will become effective on 15 December 2026.",
-        "Adjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R",
-        "For illustration purpose, depending on China Healthwise’s closing price on 14 December 2026, the Exchange shall base on the above standard formula for share consolidation generally to calculate and display the Adjusted Previous Closing Price on China Healthwise’s OTP - C temporary stock page on 15 December 2026 as follows: -"
-      ],
-      "source_excerpt": "Pursuant to the share consolidation timetable issued by China Healthwise Holdings Limited (“ China Healthwise ”), the share consolidation of 5 existing shares of HK$0.01 each in China Healthwise into 1 consolidated share of HK$0.05 each will become effective on 15 December 2026. Shareholders, investors and market participants should read the China Healthwise ’s circulars and regulatory announcements in full including the terms and conditions of China Healthwise ’s share consolidation in dealing with China Healthwise ’s shares. If they are in doubt, they should consult their professional adviser(s). As an OTP-C standard practice for share consolidation and for reference only, an Adjusted Previous Closing Price will be displayed in the “PRV CLOSE” field of China Healthwise ’s OTP -C temporary stock page (stock code 2931) on 15 December 2026 . Calculation of the Adjusted Previous Closing Price will be based on China Healthwise ’s closing price on 14 December 2026 (i.e. the day immediately before the share consolidation becoming effective) and by using the following standard adjustment formula for share consolidation generally.\n\nAdjusted Previous Closing Price = Closing Price on the day immediately before Share Consolidation becoming effective x R\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nFOR REFERENCE ONLY\n\nEnquiry Tel : Ms.\n\nAdjustment Formula:\n\n…/2",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Trading and Clearing Operational Arrangements Relating to the Capital Adjustment of China Resources Land Limited Stock Option Contracts -Rights Issue pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_252_26_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 8461,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_252_26_e.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Trading and Clearing Operational…》。正文：will be made on the ex-rights date based on the corporate action announced:",
-      "key_points": [
-        "Participants are requested to note that capital adjustment to the stock option contracts below will be made on the ex-rights date based on the corporate action announced:",
-        "For details of the announcement made by China Res Land on 8 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801147.pdf",
-        "Please refer to the following link for HKEX privacy policy statement: Privacy Notice",
-        "The trading arrangements for the existing China Res Land stock options under trading symbol CRL will be as follows:",
-        "Open positions of China Res Land stock option series under trading symbol CRL which exist after market close on the business day immediately before the ex-rights date will be adjusted and transferred to stock option series under trading symbol CRB."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Participants are requested to note that capital adjustment to the stock option contracts below will be made on the ex-rights date based on the corporate action announced:",
-        "For details of the announcement made by China Res Land on 8 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801147.pdf",
-        "Please refer to the following link for HKEX privacy policy statement: Privacy Notice"
-      ],
-      "source_excerpt": "Participants are requested to note that capital adjustment to the stock option contracts below will be made on the ex-rights date based on the corporate action announced:\n\nFor details of the announcement made by China Res Land on 8 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1208/2026120801147.pdf\n\n1 All calls to the HKATS and DCASS hotlines would be recorded. Please refer to the following link for HKEX privacy policy statement: Privacy Notice\n\nThe trading arrangements for the existing China Res Land stock options under trading symbol CRL will be as follows:\n\nOpen positions of China Res Land stock option series under trading symbol CRL which exist after market close on the business day immediately before the ex-rights date will be adjusted and transferred to stock option series under trading symbol CRB.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Trading and Clearing Operational Arrangements Relating to the Capital Adjustment of China Resources Land Limited Stock Option Contracts – Rights Issue Enquiry: HKATS Hotline 1 Tel: 2211-6360 DCASS Hotline 1 Tel: 2979-7222\n\nUnderlying Stock Name of the Stock Option Contracts (Stock Code)\n\nChina Resources Land Limited ( “ China Res Land ” ) (01109) HKATS Code CRL\n\n編號 Ref. No.: MO/DT/252/26 日期 Date: 14/12/2026\n\nTrading Arrangements\n\n2.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Trading and Clearing Operational Arrangements Relating to the Capital Adjustment of New World Development Company Limited Stock Option Contracts -Rights Issue -Ex-rights Date Update pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_254_26_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 5923,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/MO_DT_254_26_e.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Trading and Clearing Operational…》。正文：will be made on the ex-rights date based on the corporate action announced:",
-      "key_points": [
-        "Participants are requested to note that capital adjustment to the stock option contracts below will be made on the ex-rights date based on the corporate action announced:",
-        "For details of the announcement made by New World Dev on 11 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100273.pdf",
-        "Please refer to the following link for HKEX privacy policy statement: Privacy Notice",
-        "The trading arrangements for the existing New World Dev stock options under trading symbol NWD will be as follows:",
-        "Open positions of New World Dev stock option series under trading symbol NWD which exist after market close on the business day immediately before the ex-rights date will be adjusted and transferred to stock option series under trading symbol NWA."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Participants are requested to note that capital adjustment to the stock option contracts below will be made on the ex-rights date based on the corporate action announced:",
-        "For details of the announcement made by New World Dev on 11 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100273.pdf",
-        "Please refer to the following link for HKEX privacy policy statement: Privacy Notice"
-      ],
-      "source_excerpt": "Participants are requested to note that capital adjustment to the stock option contracts below will be made on the ex-rights date based on the corporate action announced:\n\nFor details of the announcement made by New World Dev on 11 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100273.pdf\n\n1 All calls to the HKATS and DCASS hotlines would be recorded. Please refer to the following link for HKEX privacy policy statement: Privacy Notice\n\nThe trading arrangements for the existing New World Dev stock options under trading symbol NWD will be as follows:\n\nOpen positions of New World Dev stock option series under trading symbol NWD which exist after market close on the business day immediately before the ex-rights date will be adjusted and transferred to stock option series under trading symbol NWA.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Trading and Clearing Operational Arrangements Relating to the Capital Adjustment of New World Development Company Limited Stock Option Contracts – Rights Issue – Ex-rights Date Update Enquiry: HKATS Hotline 1 Tel: 2211-6360 DCASS Hotline 1 Tel: 2979-7222\n\nUnderlying Stock Name of the Stock Option Contracts (Stock Code)\n\n編號 Ref. No.: MO/DT/254/26 日期 Date: 14/12/2026\n\nTrading Arrangements\n\n1. Adjustment and Transfer of Outstanding Positions",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Trading and Clearing Operational Arrangements Relating to the Capital Adjustment of New World Development Company Limited Stock Futures Contracts -Rights Issue-Ex-rights Date Update pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_253_26_e.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 5940,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/MO_DT_253_26_e.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Trading and Clearing Operational…》。正文：will be made on the ex-rights date based on the corporate action announced:",
-      "key_points": [
-        "Participants are requested to note that capital adjustment to the stock futures contracts below will be made on the ex-rights date based on the corporate action announced:",
-        "For details of the announcement made by New World Dev on 11 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100273.pdf",
-        "Please refer to the following link for HKEX privacy policy statement: Privacy Notice",
-        "The trading arrangements for the existing New World Dev stock futures under trading symbol NWD will be as follows:",
-        "Open positions of New World Dev stock futures series under trading symbol NWD which exist after market close on the business day immediately before the ex-rights date will be adjusted and transferred to stock futures series under trading symbol NWA."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "Participants are requested to note that capital adjustment to the stock futures contracts below will be made on the ex-rights date based on the corporate action announced:",
-        "For details of the announcement made by New World Dev on 11 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100273.pdf",
-        "Please refer to the following link for HKEX privacy policy statement: Privacy Notice"
-      ],
-      "source_excerpt": "Participants are requested to note that capital adjustment to the stock futures contracts below will be made on the ex-rights date based on the corporate action announced:\n\nFor details of the announcement made by New World Dev on 11 December 2026, please refer to the hyperlink below: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100273.pdf\n\n1 All calls to the HKATS and DCASS hotlines would be recorded. Please refer to the following link for HKEX privacy policy statement: Privacy Notice\n\nThe trading arrangements for the existing New World Dev stock futures under trading symbol NWD will be as follows:\n\nOpen positions of New World Dev stock futures series under trading symbol NWD which exist after market close on the business day immediately before the ex-rights date will be adjusted and transferred to stock futures series under trading symbol NWA.\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Trading and Clearing Operational Arrangements Relating to the Capital Adjustment of New World Development Company Limited Stock Futures Contracts – Rights Issue – Ex-rights Date Update Enquiry: HKATS Hotline 1 Tel: 2211-6360 DCASS Hotline 1 Tel: 2979-7222\n\nUnderlying Stock Name of the Stock Futures Contracts (Stock Code)\n\n編號 Ref. No.: MO/DT/253/26 日期 Date: 14/12/2026\n\nTrading Arrangements\n\n1. Adjustment and Transfer of Outstanding Positions",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Update on the Capital Adjustment Arrangements in HKEX Orion Market Data Platform - Derivatives Market (OMD-D) for New World Development Company Limited Stock Futures and Options Contracts - Rights Issue",
-      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-14%20Update%20on%20the%20CA%20Arrangements%20in%20HKEX%20OMD-D%20for%20New%20World%20Dev%20Stock%20Futures%20and%20Options%20Contracts%20-%20Rights%20Issue.pdf",
-      "reference": "MDD/26/761",
-      "source_id": "HKEX-MARKET-DATA-NOTICES",
-      "source_label": "HKEX Market Data Client Notices",
-      "detection": "new_official_publication",
-      "source_text_chars": 1698,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-14%20Update%20on%20the%20CA%20Arrangements%20in%20HKEX%20OMD-D%20for%20New%20World%20Dev%20Stock%20Futures%20and%20Options%20Contracts%20-%20Rights%20Issue.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_notice",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Update on the Capital Adjustment…》；对象：Derivatives Market Data。正文：will be made on the ex-rights date, 8 January 2027 (Friday) .",
-      "key_points": [
-        "With reference to our client notice issued on 19 November 2026 (Our Ref: MDD/26/708 ) and the announcement made by New World Development Company Limited (“New World Dev”) on 11 December 2026, the capital adjustment to New World Dev stock futures and options contracts will be made on the ex-rights date, 8 January 2027 (Friday) .",
-        "In OMD-D, the information will be available via Reference Data on 7 January 2027 (Thursday).",
-        "Clients and ISVs are requested to review their systems and make adjustments where necessary to ensure that the above stock futures and options contracts information could be handled properly.",
-        "The relevant Exchange Circulars (Ref: MO/DT/253/26 and MO/DT/254/26 ) are attached herewith for your reference on the details of the capital adjustment and the related trading and clearing operational arrangements.",
-        "Should you have any queries, please contact us at (852) 2211 6558 or send your questions to IVSupport@hkex.com.hk ."
-      ],
-      "key_dates": [],
-      "affected_parties": [
-        "Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)"
-      ],
-      "evidence": [
-        "With reference to our client notice issued on 19 November 2026 (Our Ref: MDD/26/708 ) and the announcement made by New World Development Company Limited (“New World Dev”) on 11 December 2026, the capital adjustment to New World Dev stock futures and options contracts will be made on the ex-rights date, 8 January 2027 (Friday) .",
-        "In OMD-D, the information will be available via Reference Data on 7 January 2027 (Thursday).",
-        "Clients and ISVs are requested to review their systems and make adjustments where necessary to ensure that the above stock futures and options contracts information could be handled properly."
-      ],
-      "source_excerpt": "With reference to our client notice issued on 19 November 2026 (Our Ref: MDD/26/708 ) and the announcement made by New World Development Company Limited (“New World Dev”) on 11 December 2026, the capital adjustment to New World Dev stock futures and options contracts will be made on the ex-rights date, 8 January 2027 (Friday) .\n\nIn OMD-D, the information will be available via Reference Data on 7 January 2027 (Thursday).\n\nClients and ISVs are requested to review their systems and make adjustments where necessary to ensure that the above stock futures and options contracts information could be handled properly.\n\nThe relevant Exchange Circulars (Ref: MO/DT/253/26 and MO/DT/254/26 ) are attached herewith for your reference on the details of the capital adjustment and the related trading and clearing operational arrangements.\n\nShould you have any queries, please contact us at (852) 2211 6558 or send your questions to IVSupport@hkex.com.hk .\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n14 December 2026 By Email Our Ref: MDD/26/761\n\nTo: Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)\n\nCopy: Derivatives Market Independent Software Vendors (ISVs)\n\nKen KC Wong Vice President Connectivity Project & Support, Data Business Platform & Market Structure Development Division\n\nEnclosure: Exchange Circulars (English)",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Arrangement in HKEX Orion Market Data Platform - Derivatives Market (OMD-D) for the Capital Adjustment of China Resources Land Limited Stock Options Contracts - Rights Issue",
-      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-14%20Arrangement%20in%20OMD-D%20for%20the%20Capital%20Adjustment%20of%20China%20Resources%20Land%20Limited%20Stock%20Options%20Contracts%20-%20Rights%20Issue.pdf",
-      "reference": "MDD/26/756",
-      "source_id": "HKEX-MARKET-DATA-NOTICES",
-      "source_label": "HKEX Market Data Client Notices",
-      "detection": "new_official_publication",
-      "source_text_chars": 2186,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-14%20Arrangement%20in%20OMD-D%20for%20the%20Capital%20Adjustment%20of%20China%20Resources%20Land%20Limited%20Stock%20Options%20Contracts%20-%20Rights%20Issue.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_notice",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Arrangement in HKEX Orion Market…》；对象：Derivatives Market Data。正文：will be made to China Res Land stock options contracts with the following…",
-      "key_points": [
-        "With reference to the announcement made by China Resources Land Limited (“ China Res Land ”) on 8 December 2026, capital adjustment will be made to China Res Land stock options contracts with the following arrangements in OMD-D from the ex-rights date, 30 December 2026 (Wednesday) :",
-        "CRL 1109 New standard stock options contracts on China Res Land From the ex-rights date onwards # Contract expiry months: the spot month (i.e. the month in which the next expiring date occurs), any of the next three calendar months; and any of the next three calendar quarter months (i.e. quarterly months are March, June, September and December)",
-        "In OMD-D, the information will be available via Reference Data on 29 December 2026 (Tuesday).",
-        "Clients and ISVs are requested to review their systems and make adjustments where necessary to ensure that the above stock options contracts information could be handled properly.",
-        "The relevant Exchange Circular (Ref: MO/DT/252/26 ) is attached herewith for your reference on the details of the capital adjustment and the related trading and clearing operational arrangements."
-      ],
-      "key_dates": [],
-      "affected_parties": [
-        "Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)"
-      ],
-      "evidence": [
-        "With reference to the announcement made by China Resources Land Limited (“ China Res Land ”) on 8 December 2026, capital adjustment will be made to China Res Land stock options contracts with the following arrangements in OMD-D from the ex-rights date, 30 December 2026 (Wednesday) :",
-        "CRL 1109 New standard stock options contracts on China Res Land From the ex-rights date onwards # Contract expiry months: the spot month (i.e. the month in which the next expiring date occurs), any of the next three calendar months; and any of the next three calendar quarter months (i.e. quarterly months are March, June, September and December)",
-        "In OMD-D, the information will be available via Reference Data on 29 December 2026 (Tuesday)."
-      ],
-      "source_excerpt": "With reference to the announcement made by China Resources Land Limited (“ China Res Land ”) on 8 December 2026, capital adjustment will be made to China Res Land stock options contracts with the following arrangements in OMD-D from the ex-rights date, 30 December 2026 (Wednesday) :\n\nCRL 1109 New standard stock options contracts on China Res Land From the ex-rights date onwards # Contract expiry months: the spot month (i.e. the month in which the next expiring date occurs), any of the next three calendar months; and any of the next three calendar quarter months (i.e. quarterly months are March, June, September and December)\n\nIn OMD-D, the information will be available via Reference Data on 29 December 2026 (Tuesday).\n\nClients and ISVs are requested to review their systems and make adjustments where necessary to ensure that the above stock options contracts information could be handled properly.\n\nThe relevant Exchange Circular (Ref: MO/DT/252/26 ) is attached herewith for your reference on the details of the capital adjustment and the related trading and clearing operational arrangements.\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n14 December 2026 By Email Our Ref: MDD/26/756\n\nTo: Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)\n\nCopy: Derivatives Market Independent Software Vendors (ISVs)\n\nStock Options",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Arrangement in HKEX Orion Market Data Platform - Derivatives Market (OMD-D) for Introduction of the HKD/CNH Futures Contracts",
-      "official_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-14%20Arrangement%20in%20OMD-D%20for%20Introduction%20of%20HKD-CNH%20Futures%20Contracts.pdf",
-      "reference": "MDD/26/714",
-      "source_id": "HKEX-MARKET-DATA-NOTICES",
-      "source_label": "HKEX Market Data Client Notices",
-      "detection": "new_official_publication",
-      "source_text_chars": 2600,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/eng/prod/dataprod/Documents/26-12-14%20Arrangement%20in%20OMD-D%20for%20Introduction%20of%20HKD-CNH%20Futures%20Contracts.pdf",
-      "regulatory_domain": "market_infrastructure",
-      "change_type": "official_notice",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Arrangement in HKEX Orion Market…》；对象：Derivatives Market Data。正文：announced to introduce the HKD/CNH Futures contracts which are currently…",
-      "key_points": [
-        "Hong Kong Futures Exchange Limited announced to introduce the HKD/CNH Futures contracts which are currently scheduled to commence trading on 1 March 2027 (Monday) ( “Launch Date”) .",
-        "Please find below the Market Code, the Trading Symbol and the Commodity Code of the HKD/CNH Futures contracts below, as well as the enclosed Exchange Circular (Ref: FIC/010/26 ) for trading information.",
-        "Market Data Transmission Trading information on the HKD/CNH Futures contracts will be transmitted via OMD-D upon the product launch on the Launch Date.",
-        "Pre-launch Arrangement In OMD-D, the information of the HKD/CNH Futures contracts will be available via Reference Data messages one business day before the Launch Date, but they will not be tradable on that day.",
-        "Vendor Access Codes Confirmation For publicity purpose, Information Vendors (IVs), who plan to provide and display the information of the HKD/CNH Futures contracts in their service(s) after the product launch, please complete and return the attached Vendor Access Code Confirmation Form on or before 24 December 2026 (T hurs day) and keep us updated if there is any change."
-      ],
-      "key_dates": [
-        {
-          "date": "1 March 2027",
-          "kind": "effective",
-          "evidence": "Hong Kong Futures Exchange Limited announced to introduce the HKD/CNH Futures contracts which are currently scheduled to commence trading on 1 March 2027 (Monday) ( “Launch Date”) ."
-        },
-        {
-          "date": "24 December 2026",
-          "kind": "deadline",
-          "evidence": "Vendor Access Codes Confirmation For publicity purpose, Information Vendors (IVs), who plan to provide and display the information of the HKD/CNH Futures contracts in their service(s) after the product launch, please complete and return the attached Vendor Access Code Confirmation Form on or before 24 December 2026 (T hurs day) and keep us updated if there is any change."
-        }
-      ],
-      "affected_parties": [
-        "Derivatives Market Data Vendors, End Users and Application Service Providers (ASPs) (Collectively “Clients”)"
-      ],
-      "evidence": [
-        "Hong Kong Futures Exchange Limited announced to introduce the HKD/CNH Futures contracts which are currently scheduled to commence trading on 1 March 2027 (Monday) ( “Launch Date”) .",
-        "Please find below the Market Code, the Trading Symbol and the Commodity Code of the HKD/CNH Futures contracts below, as well as the enclosed Exchange Circular (Ref: FIC/010/26 ) for trading information.",
-        "Market Data Transmission Trading information on the HKD/CNH Futures contracts will be transmitted via OMD-D upon the product launch on the Launch Date."
-      ],
-      "source_excerpt": "Hong Kong Futures Exchange Limited announced to introduce the HKD/CNH Futures contracts which are currently scheduled to commence trading on 1 March 2027 (Monday) ( “Launch Date”) .\n\nPlease find below the Market Code, the Trading Symbol and the Commodity Code of the HKD/CNH Futures contracts below, as well as the enclosed Exchange Circular (Ref: FIC/010/26 ) for trading information.\n\ni. Market Data Transmission Trading information on the HKD/CNH Futures contracts will be transmitted via OMD-D upon the product launch on the Launch Date.\n\nii. Pre-launch Arrangement In OMD-D, the information of the HKD/CNH Futures contracts will be available via Reference Data messages one business day before the Launch Date, but they will not be tradable on that day.\n\niii. Vendor Access Codes Confirmation For publicity purpose, Information Vendors (IVs), who plan to provide and display the information of the HKD/CNH Futures contracts in their service(s) after the product launch, please complete and return the attached Vendor Access Code Confirmation Form on or before 24 December 2026 (T hurs day) and keep us updated if there is any change. The access codes collected may be published on the HKEX website and/or any promotional materials.\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n14 December 2026 By Email Our Ref: MDD/26/714",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 3,
-    "succeeded": 3,
-    "failed": 0,
+    "attempted": 9,
+    "succeeded": 8,
+    "failed": 1,
     "pending": 0
   }
 }
