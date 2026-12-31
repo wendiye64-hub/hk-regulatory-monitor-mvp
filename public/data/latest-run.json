@@ -1,109 +1,236 @@
 {
-  "generated_at": "2026-12-30T23:31:11.313Z",
+  "generated_at": "2026-12-31T06:18:07.140Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 6447,
+  "duration_ms": 6254,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 2234,
+      "duration_ms": 2364,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 4204,
+      "duration_ms": 2610,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4774,
+      "duration_ms": 3938,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 3498,
+      "duration_ms": 3538,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 4241,
-      "count": 8
+      "duration_ms": 5591,
+      "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 1462,
+      "duration_ms": 3636,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 2929,
+      "duration_ms": 4156,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 2181,
+      "duration_ms": 1623,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 2644,
+      "duration_ms": 2230,
       "count": 12
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 2643,
+      "duration_ms": 2228,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 2643,
+      "duration_ms": 2228,
       "count": 7
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 2643,
+      "duration_ms": 2228,
       "count": 5
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 2643,
+      "duration_ms": 2228,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 2643,
+      "duration_ms": 2228,
       "count": 5
     }
   ],
   "items": [
+    {
+      "publication_date": "2026-12-31",
+      "title": "Wing Chi Holdings Limited (Stock Code : 6080) - Change in Board Lot Size pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_474_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 4597,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_474_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Wing Chi Holdings Limited (Stock…》。正文：will be changed from 6,000 shares to 10,000 shares with effect from 8 January 2027.",
+      "key_points": [
+        "Pursuant to the announcement of Wing Chi Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 10,000 shares with effect from 8 January 2027.",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
+        "However, for stock positions that remain unsettled between 8 January 2027 and 10 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
+        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
+        "With effect from 8 January 2027 until 10 February 2027, CCASS Depository will accept deposits of the existing share certificates under temporary stock code: 2928 and the new share certificates under stock code: 6080 in accordance with the schedule as listed in Appendix II."
+      ],
+      "key_dates": [
+        {
+          "date": "8 January 2027",
+          "kind": "effective",
+          "evidence": "Pursuant to the announcement of Wing Chi Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 10,000 shares with effect from 8 January 2027."
+        },
+        {
+          "date": "2 February 2027",
+          "kind": "effective",
+          "evidence": "With effect from 2 February 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 6080."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the announcement of Wing Chi Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 10,000 shares with effect from 8 January 2027.",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company.",
+        "However, for stock positions that remain unsettled between 8 January 2027 and 10 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
+      ],
+      "source_excerpt": "Pursuant to the announcement of Wing Chi Holdings Limited (\"the Company\"), the board lot size of shares for trading will be changed from 6,000 shares to 10,000 shares with effect from 8 January 2027.\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) of participants in CCASS to facilitate settlement of shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 8 January 2027 and 10 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\nCCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -\n\n1.\n\n2.\n\nWith effect from 2 February 2027, the CCASS Depository will only accept withdrawal of shares under new stock code: 6080.\n\n1 Calls to and from the CCASS Hotline may be recorded.\n\n通告 CIRCULAR\n\n編號 Ref.\n\n3\n\n4",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "C&N Holdings Limited (Stock Code: 8430) - Proposal of Capital Reorganisation pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_473_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 7555,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_NOM_473_2026.pdf",
+      "regulatory_domain": "prudential",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《C&N Holdings Limited (Stock Code:…》。正文：will be consolidated into 1 consolidated share of HK$1.00 (“Consolidated Share”).",
+      "key_points": [
+        "Pursuant to the capital reorganisation proposal of C&N Holdings Limited (“the Company”), every 5 existing shares of HK$0.20 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$1.00 (“Consolidated Share”).",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Adjusted and Existing Shares of the Company.",
+        "However, for stock positions that remain unsettled between 25 January 2027 and 24 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.",
+        "CCASS Participants who wish to deposit shares to or withdraw shares from the CCASS Depository are requested to note the following: -",
+        "From 12 January 2027 until 24 February 2027, Existing Share certificates (yellow in colour) will be accepted for deposit under stock code: 8598 (Temp)."
+      ],
+      "key_dates": [
+        {
+          "date": "25 February 2027",
+          "kind": "effective",
+          "evidence": "Effective from 25 February 2027, Existing Share certificates will only be accepted for deposit for custody purpose under stock code: 8430 (New)."
+        },
+        {
+          "date": "22 January 2027",
+          "kind": "effective",
+          "evidence": "Effective from 22 January 2027, the CCASS Depository will accept deposit of Adjusted Share certificates (green in colour) under stock code: 8430 (New)."
+        },
+        {
+          "date": "12 January 2027",
+          "kind": "effective",
+          "evidence": "With effect from 12 January 2027 until 25 January 2027, the CCASS Depository will only accept withdrawal of shares under the temporary stock code: 8598."
+        },
+        {
+          "date": "26 January 2027",
+          "kind": "effective",
+          "evidence": "With effect from 26 January 2027, the CCASS Depository will only accept withdrawal of Adjusted Shares under the new stock code: 8430."
+        }
+      ],
+      "affected_parties": [],
+      "evidence": [
+        "Pursuant to the capital reorganisation proposal of C&N Holdings Limited (“the Company”), every 5 existing shares of HK$0.20 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$1.00 (“Consolidated Share”).",
+        "For the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Adjusted and Existing Shares of the Company.",
+        "However, for stock positions that remain unsettled between 25 January 2027 and 24 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period."
+      ],
+      "source_excerpt": "Pursuant to the capital reorganisation proposal of C&N Holdings Limited (“the Company”), every 5 existing shares of HK$0.20 each (“Existing Share”) will be consolidated into 1 consolidated share of HK$1.00 (“Consolidated Share”). Following the Share Consolidation, the par value of each Consolidated Share will be reduced from HK$1.00 to HK$0.01 (\"Adjusted Share\").\n\nFor the convenience of CCASS Participants, HKSCC will carry out the conversions of actual holdings, transactions (including Settlement Instruction Transaction (\"SI Transaction\"), Investor Settlement Instruction Transaction (\"ISI Transaction\") and Compulsory Stock Borrowing Transaction (\"CSB Transaction\")) and/or unsettled stock positions (including Continuous Net Settlement Position (\"CNS Position\") and Isolated Trade Position (\"IT Position\")) of participants in CCASS to facilitate settlement of both Adjusted and Existing Shares of the Company. A stock conversion schedule is attached herewith as per Appendix I.\n\nThe aforesaid conversion process would be carried out in the Central Clearing and Settlement System automatically on the scheduled dates. However, for stock positions that remain unsettled between 25 January 2027 and 24 February 2027, the CCASS Participants concerned who need to effect the relevant conversion of their holdings for the purpose of settling their short positions should submit the Parallel Trading Conversion Instruction through CCASS Terminals during the above- mentioned period.\n\n2.\n\n通告 CIRCULAR",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "VOLUNTARY SUSPENSION OF TRADING pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_PA_025_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1319,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_PA_025_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《VOLUNTARY SUSPENSION OF TRADING》。正文：Exchange Participants are requested to note that the Exchange has been notified by the following Exchange…",
+      "key_points": [
+        "Exchange Participants are requested to note that the Exchange has been notified by the following Exchange Participants of their suspension of trading on the Exchange until further notice.",
+        "Should you have any enquiries regarding settlement procedures, please contact the CCASS hotline at 2979-7111."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Exchange Participants are requested to note that the Exchange has been notified by the following Exchange Participants of their suspension of trading on the Exchange until further notice.",
+        "Should you have any enquiries regarding settlement procedures, please contact the CCASS hotline at 2979-7111."
+      ],
+      "source_excerpt": "Exchange Participants are requested to note that the Exchange has been notified by the following Exchange Participants of their suspension of trading on the Exchange until further notice.\n\nShould you have any enquiries regarding settlement procedures, please contact the CCASS hotline at 2979-7111.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: VOLUNTARY SUSPENSION OF TRADING 事項 ： 自願暫停營業\n\nEnquiry: Participant General Enquiry Hotline 1 (Tel :2840 3626 E-mail: trd@hkex.com.hk) 查詢 ： 參與者一般查詢熱線 1 ( 電話： 2840 3626 電子郵箱： trd@hkex.com.hk)\n\n請各交易所參與者注意， 交易所接獲下述交易所參與者通知在交易所暫停營業，直至另行通告為 止。\n\n交易所參與者名稱 暫停營業日期\n\n華贏東方 ( 亞洲 ) 控股有限公司 2026 年 12 月 31 日 弘勵資產管理有限公司 2026 年 12 月 31 日\n\n如有任何交收程序之查詢，請致電中央結算系統熱線 2979-7111 。\n\nExchange Participant Name Date of Suspension of Trading\n\nSolomon JFZ (Asia) Holdings Limited 31 December 2026 VI Asset Management Company Limited 31 December 2026\n\n營運科 客戶服務主管 林麗豹 謹啟 Jeffrey Lam Head of Client Services Operations Division\n\n________________________ 1 所有參與者一般查詢熱線之通話可能會被錄音。請 按此 參閲香港交易所的私隱政策聲明。 All calls to and from the Participant General Enquiry Hotline may be recorded. HKEX Privacy Policy Statement is available here .\n\n編號 Ref. No.: PA/025/2026 日期 Date: 31/12/2026",
+      "summary_method": "extractive"
+    },
     {
       "publication_date": "2026-12-30",
       "title": "USD and CNH London Mini Futures Contracts Daily Maximum Fluctuation Price Band Reference Price pdf",
@@ -4248,89 +4375,12 @@
       ],
       "source_excerpt": "Hong Kong Futures Exchange Limited announced to introduce the HKD/CNH Futures contracts which are currently scheduled to commence trading on 1 March 2027 (Monday) ( “Launch Date”) .\n\nPlease find below the Market Code, the Trading Symbol and the Commodity Code of the HKD/CNH Futures contracts below, as well as the enclosed Exchange Circular (Ref: FIC/010/26 ) for trading information.\n\ni. Market Data Transmission Trading information on the HKD/CNH Futures contracts will be transmitted via OMD-D upon the product launch on the Launch Date.\n\nii. Pre-launch Arrangement In OMD-D, the information of the HKD/CNH Futures contracts will be available via Reference Data messages one business day before the Launch Date, but they will not be tradable on that day.\n\niii. Vendor Access Codes Confirmation For publicity purpose, Information Vendors (IVs), who plan to provide and display the information of the HKD/CNH Futures contracts in their service(s) after the product launch, please complete and return the attached Vendor Access Code Confirmation Form on or before 24 December 2026 (T hurs day) and keep us updated if there is any change. The access codes collected may be published on the HKEX website and/or any promotional materials.\n\n香 港 交 易 所 資 訊 服 務 有 限 公 司 ( 香港交易及結算所有限公司集團全資附屬公司 ) HKEX INFORMATION SERVICES LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n14 December 2026 By Email Our Ref: MDD/26/714",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Analytical Accounts of the Exchange Fund",
-      "official_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261214-3/",
-      "source_id": "DEDUP-00031",
-      "source_label": "HKMA Press Releases",
-      "detection": "new_official_publication",
-      "source_text_chars": 1896,
-      "text_extraction": "success",
-      "source_format": "html",
-      "source_text_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261214-3/",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "official_release",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKMA发布《Analytical Accounts of the…》。正文：The Monetary Base, comprising Certificates of Indebtedness, Government‑issued currency notes and coins in…",
-      "key_points": [
-        "The Monetary Base, comprising Certificates of Indebtedness, Government‑issued currency notes and coins in circulation, the balance of the banking system and Exchange Fund Bills and Notes issued, amounted to HK$2,095.3 billion.",
-        "The analytical accounts of the Exchange Fund are released in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS) and are referred to as the Analytical Accounts of the Central Bank under SDDS (Annex).",
-        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month.",
-        "Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s SDDS.",
-        "The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency."
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The Monetary Base, comprising Certificates of Indebtedness, Government‑issued currency notes and coins in circulation, the balance of the banking system and Exchange Fund Bills and Notes issued, amounted to HK$2,095.3 billion.",
-        "The analytical accounts of the Exchange Fund are released in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS) and are referred to as the Analytical Accounts of the Central Bank under SDDS (Annex).",
-        "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month."
-      ],
-      "source_excerpt": "The Monetary Base, comprising Certificates of Indebtedness, Government‑issued currency notes and coins in circulation, the balance of the banking system and Exchange Fund Bills and Notes issued, amounted to HK$2,095.3 billion.\n\nThe analytical accounts of the Exchange Fund are released in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS) and are referred to as the Analytical Accounts of the Central Bank under SDDS (Annex).\n\nAt present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month. Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s SDDS. The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency. For the month of December 2026, the scheduled dates for issuing the press releases are as follows:\n\nThe Hong Kong Monetary Authority (HKMA) released today (14 December) the key analytical accounts of the Exchange Fund at the end of November 2026.\n\nForeign assets, representing the external assets of the Exchange Fund, decreased during the month by HK$39.3 billion to HK$3,593.7 billion.\n\nClaims on the private sector in Hong Kong amounted to HK$439.5 billion.\n\nForeign liabilities amounted to HK$138.9 billion.\n\n14 December 2026\n\n****************************************************************\n\n7 December",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-11",
-      "title": "Exchange Publishes Consultation Paper on GEM Integration into Main Board and Restricted Trading Mechanism",
-      "official_url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en",
-      "source_id": "DEDUP-00033",
-      "source_label": "HKEX Regulatory Announcements",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "consultation_paper",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
-    },
-    {
-      "publication_date": "2026-12-11",
-      "title": "December 2026 - Consultation Paper on Proposals for the Integration of GEM into the Main Board and a Restricted Trading Mechanism",
-      "official_url": "https://www.hkex.com.hk/News/Market-Consultations/2016-to-Present/December-2026-Integration-of-GEM?sc_lang=en",
-      "source_id": "HKEX-MARKET-CONSULT",
-      "source_label": "HKEX Market Consultations",
-      "detection": "new_official_publication",
-      "source_text_chars": 0,
-      "text_extraction": "failed",
-      "text_extraction_error": "HTML contains no usable body text (possibly a JavaScript-only page)",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "consultation_paper",
-      "impact_status": "potential_impact",
-      "human_review_required": true,
-      "summary": "仅能获取标题，未能抽取正文",
-      "key_points": [],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [],
-      "source_excerpt": "",
-      "summary_method": "title_only"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 5,
-    "succeeded": 5,
+    "attempted": 3,
+    "succeeded": 3,
     "failed": 0,
     "pending": 0
   }
