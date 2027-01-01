@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-31T19:49:48.660Z",
+  "generated_at": "2027-01-01T06:51:21.537Z",
   "monitor_request": "Monitor current Hong Kong regulatory updates",
-  "duration_ms": 6659,
+  "duration_ms": 5435,
   "sources_checked": 14,
   "source_runs": [
     {
       "source_id": "DEDUP-00033",
       "label": "HKEX Regulatory Announcements",
       "status": "fulfilled",
-      "duration_ms": 4010,
+      "duration_ms": 3889,
       "count": 10
     },
     {
       "source_id": "HKEX-CORP-NEWS",
       "label": "HKEX Corporate News Releases",
       "status": "fulfilled",
-      "duration_ms": 2800,
+      "duration_ms": 4330,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-COMMS",
       "label": "HKEX Market Communications",
       "status": "fulfilled",
-      "duration_ms": 4204,
+      "duration_ms": 3009,
       "count": 10
     },
     {
       "source_id": "HKEX-MARKET-CONSULT",
       "label": "HKEX Market Consultations",
       "status": "fulfilled",
-      "duration_ms": 4287,
+      "duration_ms": 4333,
       "count": 10
     },
     {
       "source_id": "HKEX-PARTICIPANT-CIRC",
       "label": "HKEX Participant and Members Circulars",
       "status": "fulfilled",
-      "duration_ms": 2817,
-      "count": 3
+      "duration_ms": 1944,
+      "count": 10
     },
     {
       "source_id": "HKEX-MARKET-DATA-NOTICES",
       "label": "HKEX Market Data Client Notices",
       "status": "fulfilled",
-      "duration_ms": 1564,
+      "duration_ms": 4741,
       "count": 10
     },
     {
       "source_id": "HKEX-HOSTING-NOTICES",
       "label": "HKEX Hosting Subscriber Notices",
       "status": "fulfilled",
-      "duration_ms": 3443,
+      "duration_ms": 3796,
       "count": 10
     },
     {
       "source_id": "DEDUP-00031",
       "label": "HKMA Press Releases",
       "status": "fulfilled",
-      "duration_ms": 1411,
+      "duration_ms": 844,
       "count": 10
     },
     {
       "source_id": "HKMA-CIRCULARS",
       "label": "HKMA Circulars",
       "status": "fulfilled",
-      "duration_ms": 1326,
+      "duration_ms": 1284,
       "count": 0
     },
     {
       "source_id": "HKMA-GUIDELINES",
       "label": "HKMA Guidelines",
       "status": "fulfilled",
-      "duration_ms": 1324,
+      "duration_ms": 1282,
       "count": 0
     },
     {
       "source_id": "HKMA-SPM",
       "label": "HKMA Supervisory Policy Manual",
       "status": "fulfilled",
-      "duration_ms": 1324,
+      "duration_ms": 1282,
       "count": 0
     },
     {
       "source_id": "HKMA-CONSULTATIONS",
       "label": "HKMA Consultation Papers",
       "status": "fulfilled",
-      "duration_ms": 1324,
+      "duration_ms": 1282,
       "count": 0
     },
     {
       "source_id": "HKMA-GTA",
       "label": "HKMA Guide to Authorization",
       "status": "fulfilled",
-      "duration_ms": 1324,
+      "duration_ms": 1282,
       "count": 0
     },
     {
       "source_id": "HKMA-CODES",
       "label": "HKMA Codes of Practice",
       "status": "fulfilled",
-      "duration_ms": 1324,
+      "duration_ms": 1282,
       "count": 0
     }
   ],
@@ -506,6 +506,120 @@
         "At present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month."
       ],
       "source_excerpt": "The Hong Kong Monetary Authority (HKMA) announced today (31 December) that the total assets of the Exchange Fund amounted to HK$4,367.7 billion as at 30 November 2026, HK$38.4 billion higher than that at the end of October 2026. Foreign currency assets increased by HK$38.3 billion and Hong Kong dollar assets increased by HK$0.1 billion.\n\nThe Currency Board Account shows that the Monetary Base at the end of November 2026 was HK$2,095.3 billion, grew by HK$0.6 billion, or 0.03% from the end of October 2026. The growth was mainly due to the amortisation of discount on Exchange Fund Bills and Notes issued, which was partly offset by the decreases in the outstanding amount of Certificates of Indebtedness and the market value of Exchange Fund Bills and Notes outstanding.\n\nAt present, four press releases relating to the Exchange Fund’s data are issued by the HKMA each month. Three of these releases are issued to disseminate monetary data in accordance with the International Monetary Fund’s Special Data Dissemination Standard (SDDS). The fourth press release, on the Exchange Fund’s Abridged Balance Sheet and Currency Board Account, is made in accordance with the HKMA’s policy of maintaining a high level of transparency. For the month of December 2026, the scheduled dates for issuing the press releases are as follows:\n\nThe amount of Backing Assets decreased by HK$0.4 billion, or 0.02%, to HK$2,350.5 billion at the end of November 2026.\n\nAnnex 2: Currency Board Account\n\n7 December",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Annual Review of Stock Option Position Limits pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_DCS_014_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 14457,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_DCS_014_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Annual Review of Stock Option…》；对象：Exchange Participants。正文：will be changed effective from 1 April 2027 .",
+      "key_points": [
+        "Following the annual review of position limits for all stock option classes, the position limit 1 of the following stock option classes will be changed effective from 1 April 2027 .",
+        "1 Position Limit represents the maximum number of open contracts a single party can hold for any stock option class in any one market direction for all expiry months combined (N.B. long calls/short puts combined are in one direction and short calls/long puts combined are in another direction)",
+        "Position limits of individual stock option class effective 1 April 2027 are listed in Appendix 1 for ease of reference.",
+        "Options Trading Exchange Participants should note that the position limits of 36 stock option classes as listed in Table B will be lowered.",
+        "This circular has been issued in the English language with a separate Chinese language translation."
+      ],
+      "key_dates": [
+        {
+          "date": "1 April 2027",
+          "kind": "effective",
+          "evidence": "Following the annual review of position limits for all stock option classes, the position limit 1 of the following stock option classes will be changed effective from 1 April 2027 ."
+        }
+      ],
+      "affected_parties": [
+        "Exchange Participants"
+      ],
+      "evidence": [
+        "Following the annual review of position limits for all stock option classes, the position limit 1 of the following stock option classes will be changed effective from 1 April 2027 .",
+        "1 Position Limit represents the maximum number of open contracts a single party can hold for any stock option class in any one market direction for all expiry months combined (N.B. long calls/short puts combined are in one direction and short calls/long puts combined are in another direction)",
+        "Position limits of individual stock option class effective 1 April 2027 are listed in Appendix 1 for ease of reference."
+      ],
+      "source_excerpt": "Following the annual review of position limits for all stock option classes, the position limit 1 of the following stock option classes will be changed effective from 1 April 2027 .\n\n1 Position Limit represents the maximum number of open contracts a single party can hold for any stock option class in any one market direction for all expiry months combined (N.B. long calls/short puts combined are in one direction and short calls/long puts combined are in another direction)\n\nPosition limits of individual stock option class effective 1 April 2027 are listed in Appendix 1 for ease of reference.\n\nOptions Trading Exchange Participants should note that the position limits of 36 stock option classes as listed in Table B will be lowered. Please take appropriate actions to ensure that your own positions and your clients’ positions will fully comply with th ose new position limits.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Annual Review of Stock Option Position Limits Enquiry: Mr. Raymond Wong 2211 6369\n\n編號 Ref.\n\nNo.\n\n4\n\n5\n\n8",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "Annual Review of Stock Futures Position Limits pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/ce_HKFE_DCS_015_2026.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 8999,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/ce_HKFE_DCS_015_2026.pdf",
+      "regulatory_domain": "other_regulatory",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《Annual Review of Stock Futures…》；对象：Exchange Participants。正文：will be changed effective from 1 April 2027 .",
+      "key_points": [
+        "Following the annual review of position limits for all stock futures, the position limit 1 of the following stock futures will be changed effective from 1 April 2027 .",
+        "1 Position Limit represents the maximum number of open contracts a single party can hold for any stock futures for all expiry months combined on a net basis",
+        "Position limits of individual stock futures effective 1 April 2027 are listed in Appendix 1 for ease of reference.",
+        "Exchange Participants should note that the position limits of 16 stock futures as listed in Table B will be lowered.",
+        "Exchange Participants are reminded that there is also a single month position limit which is equal to two times the net position limit for the stock futures."
+      ],
+      "key_dates": [
+        {
+          "date": "1 April 2027",
+          "kind": "effective",
+          "evidence": "Following the annual review of position limits for all stock futures, the position limit 1 of the following stock futures will be changed effective from 1 April 2027 ."
+        }
+      ],
+      "affected_parties": [
+        "Exchange Participants"
+      ],
+      "evidence": [
+        "Following the annual review of position limits for all stock futures, the position limit 1 of the following stock futures will be changed effective from 1 April 2027 .",
+        "1 Position Limit represents the maximum number of open contracts a single party can hold for any stock futures for all expiry months combined on a net basis",
+        "Position limits of individual stock futures effective 1 April 2027 are listed in Appendix 1 for ease of reference."
+      ],
+      "source_excerpt": "Following the annual review of position limits for all stock futures, the position limit 1 of the following stock futures will be changed effective from 1 April 2027 .\n\n1 Position Limit represents the maximum number of open contracts a single party can hold for any stock futures for all expiry months combined on a net basis\n\nPosition limits of individual stock futures effective 1 April 2027 are listed in Appendix 1 for ease of reference.\n\nExchange Participants should note that the position limits of 16 stock futures as listed in Table B will be lowered. Please take appropriate actions to ensure that your own positions and your clients’ positions will fully comply with those new position limits.\n\nExchange Participants are reminded that there is also a single month position limit which is equal to two times the net position limit for the stock futures.\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Annual Review of Stock Futures Position Limits Enquiry: Mr. Raymond Wong 2211 6369\n\nTable A - Stock futures with increase in position limits: No. Underlying Stock Name Stock Code HKATS Code Current Net Position Limit (Contracts)\n\nRevised Net Position Limit (Contracts) 1 Henderson Land Development Company Limited 12 HLD 10,000 15,000\n\n2 The Bank of East Asia, Limited 23 BEA 10,000 15,000 3 China Overseas Land & Investment Limited 688 COL 15,000 25,000\n\n4",
+      "summary_method": "extractive"
+    },
+    {
+      "publication_date": "2026-12-31",
+      "title": "United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575) / United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB) pdf",
+      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/102_26_HKFEUNSanctions_AntiTerrorism_Measures_ISIL_and_AlQaida_e.pdf",
+      "source_id": "HKEX-PARTICIPANT-CIRC",
+      "source_label": "HKEX Participant and Members Circulars",
+      "detection": "new_official_publication",
+      "source_text_chars": 1232,
+      "text_extraction": "success",
+      "source_format": "pdf",
+      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/102_26_HKFEUNSanctions_AntiTerrorism_Measures_ISIL_and_AlQaida_e.pdf",
+      "regulatory_domain": "enforcement",
+      "change_type": "participant_circular",
+      "impact_status": "review_required",
+      "human_review_required": true,
+      "summary": "HKEX发布《United Nations (Anti-Terrorism…》。正文：published on 30 December 2026: - the updated list of terrorists and terrorist associates specified under…",
+      "key_points": [
+        "Holders of Futures Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on 30 December 2026:",
+        "- the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and",
+        "- the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al- Qaida) Regulation (Cap. 537CB).",
+        "Please refer to the lists which are available on the Government website ( http://www.gld.gov.hk/egazette/ ) and the CEDB’s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) respectively for details and if in doubt, consult your legal advisers."
+      ],
+      "key_dates": [],
+      "affected_parties": [],
+      "evidence": [
+        "Holders of Futures Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on 30 December 2026:",
+        "- the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and",
+        "- the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al- Qaida) Regulation (Cap. 537CB)."
+      ],
+      "source_excerpt": "Holders of Futures Exchange Trading Rights and Exchange Participants are requested to note that the following information was published on 30 December 2026:\n\n- the updated list of terrorists and terrorist associates specified under the United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575); and\n\n- the updated list of individuals and entities under the United Nations Sanctions (ISIL and Al- Qaida) Regulation (Cap. 537CB).\n\nPlease refer to the lists which are available on the Government website ( http://www.gld.gov.hk/egazette/ ) and the CEDB’s website ( https://www.cedb.gov.hk/en/policies/united-nations-security-council-sanctions.html ) respectively for details and if in doubt, consult your legal advisers.\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: LSD/102/2026 日期 Date: 31/12/2026\n\nSubject: United Nations (Anti-Terrorism Measures) Ordinance (Cap. 575) United Nations Sanctions (ISIL and Al-Qaida) Regulation (Cap. 537CB)\n\nEnquiry: Ms Ruby Chan 2840 3044\n\n(A) in the Gazette:\n\n(B) on the website of the Commerce and Economic Development Bureau (“CEDB”):\n\nChow Koon Ying Director",
       "summary_method": "extractive"
     },
     {
@@ -4196,131 +4310,13 @@
       ],
       "source_excerpt": "The following China Connect Securities will cease to be Eligible Securities in CCASS with effect from the date of withdrawal of listing on the Shenzhen Stock Exchange. CCASS participants are therefore requested to note the following CCASS arrangements.\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Discontinuation of the Eligibility of CCASS Stocks – China Connect Securities under Shenzhen-Hong Kong Stock Connect Enquiry: CCASS Hotline : 2979 7123/ E-mail : clg@hkex.com.hk\n\nCompany Name\n\nSZSE Stock Code\n\nCCASS Stock Code\n\nLast Dealing Date\n\nLast Settlement Date for Settlement Instructions\n\nEffective Date for Discontinuing Eligibility in CCASS\n\nLINGNAN ECO&CULTURE- TOURISM CO., LTD. 002717 72717 12/10/2026 14/12/2026 15/12/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\n編號 Ref. No.: PT/NIS/CCASS/445/2026\n\n日期 Date: 14/12/2026",
       "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Stock Admission - New Listing of Securities pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_444_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1593,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_SKA_444_2026.pdf",
-      "regulatory_domain": "listing_rules",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Stock Admission - New Listing of…》。正文：The following securities have been approved for admission into CCASS for clearing, settlement,",
-      "key_points": [
-        "The following securities have been approved for admission into CCASS for clearing, settlement,",
-        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
-        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty",
-        "case such trades will be settled on a trade-for-trade (TFT) basis.",
-        "Effective Date for Settlement (Exchange trades) and Deposits Note 2"
-      ],
-      "key_dates": [],
-      "affected_parties": [],
-      "evidence": [
-        "The following securities have been approved for admission into CCASS for clearing, settlement,",
-        "the said securities will be cleared inside CCASS and automatically settled on a Continuous Net",
-        "Settlement (CNS) basis unless they are isolated from the CNS System by the counterparty"
-      ],
-      "source_excerpt": "The following securities have been approved for admission into CCASS for clearing, settlement,\n\nthe said securities will be cleared inside CCASS and automatically settled on a Continuous Net\n\nSettlement (CNS) basis unless they are isolated from the CNS System by the counterparty\n\ncase such trades will be settled on a trade-for-trade (TFT) basis.\n\nEffective Date for Settlement (Exchange trades) and Deposits Note 2\n\n香 港 中 央 結 算 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG SECURITIES CLEARING COMPANY LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Stock Admission - New Listing of Securities\n\nEnquiry: CCASS Hotline : 2979 7111/ E-mail : clearingps@hkex.com.hk\n\nwithdrawals and deposits. With effect from their respective listing dates, the Exchange trades of\n\nExchange Participants at the time of trade or isolated from the CNS System by HKSCC, in which\n\nStock Name Stock Code Board Lot\n\nEffective Date for Clearing (SI) and Withdrawals Note 1\n\nOrdinary Shares\n\nJPJ (TCM) Limited 7682 1,000 15/12/2026 16/12/2026\n\nAll CCASS services are subject to the General Rules of HKSCC and HKSCC Operational\n\nProcedures.\n\n編號 Ref. No.: PT/NIS/CCASS/444/2026\n\n日期 Date: 14/12/2026\n\nStanley Ng Vice President Post Trade Operations Division\n\nNotes:\n\n1. The clearing admission date has been set prior to the listing date so as to allow participants to input Settlement Instructions (SI) to effect portfolio movement among themselves, if required.\n\n2.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Delisting of LINGNAN ECO&CULTURE-TOURISM (*ST) (SZSE Security Code: 002717) from SZSE pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_200_2026.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 1600,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CTCSC_200_2026.pdf",
-      "regulatory_domain": "listing_rules",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Delisting of LINGNAN…》。正文：Please note that LINGNAN ECO&CULTURE-TOURISM (*ST) (“ LINGNAN ”) has issued an announcement (Chinese only) on the…",
-      "key_points": [
-        "Please note that LINGNAN ECO&CULTURE-TOURISM (*ST) (“ LINGNAN ”) has issued an announcement (Chinese only) on the Shenzhen Stock Exchange (“SZSE”) website in which it is stated LINGNAN shares is delisted from SZSE effective from 14 December 2026 .",
-        "The aforementioned change is also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
-        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.",
-        "This circular has been issued in the English language with a separate Chinese language translation.",
-        "Therefore, LINGNAN is removed from the list of Special China Connect Securities."
-      ],
-      "key_dates": [
-        {
-          "date": "14 December 2026",
-          "kind": "effective",
-          "evidence": "Please note that LINGNAN ECO&CULTURE-TOURISM (*ST) (“ LINGNAN ”) has issued an announcement (Chinese only) on the Shenzhen Stock Exchange (“SZSE”) website in which it is stated LINGNAN shares is delisted from SZSE effective from 14 December 2026 ."
-        }
-      ],
-      "affected_parties": [],
-      "evidence": [
-        "Please note that LINGNAN ECO&CULTURE-TOURISM (*ST) (“ LINGNAN ”) has issued an announcement (Chinese only) on the Shenzhen Stock Exchange (“SZSE”) website in which it is stated LINGNAN shares is delisted from SZSE effective from 14 December 2026 .",
-        "The aforementioned change is also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.",
-        "When providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website."
-      ],
-      "source_excerpt": "Please note that LINGNAN ECO&CULTURE-TOURISM (*ST) (“ LINGNAN ”) has issued an announcement (Chinese only) on the Shenzhen Stock Exchange (“SZSE”) website in which it is stated LINGNAN shares is delisted from SZSE effective from 14 December 2026 . Therefore, LINGNAN is removed from the list of Special China Connect Securities.\n\nThe aforementioned change is also available on the “ Eligible Stocks ” section of the Connect Programmes webpage.\n\nWhen providing services to clients on China Connect Securities, Exchange Participants are reminded to refer to the latest information including but not limited to the announcements issued by listed companies on the SZSE website.\n\nThis circular has been issued in the English language with a separate Chinese language translation. If there is any conflict in the circulars between the meaning of Chinese words or terms in the Chinese language version and English words in the English language version, the meaning of the English words shall prevail.\n\n香 港 聯 合 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) THE STOCK EXCHANGE OF HONG KONG LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\nSubject: Delisting of LINGNAN ECO&CULTURE-TOURISM (*ST) (SZSE Security Code: 002717) from SZSE Enquiry: Participant General Enquiry Hotline 1 (Tel : 2840 3626 E-mail : trd@hkex.com.hk )\n\nOlivia Mak Senior Vice President Trading Department Operations Division\n\nHKEX Privacy Policy Statement is available here .\n\n編號 Ref.",
-      "summary_method": "extractive"
-    },
-    {
-      "publication_date": "2026-12-14",
-      "title": "Introduction of HKD/CNH Futures pdf",
-      "official_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/20261214_MKS_FIC_010_26_E.pdf",
-      "source_id": "HKEX-PARTICIPANT-CIRC",
-      "source_label": "HKEX Participant and Members Circulars",
-      "detection": "new_official_publication",
-      "source_text_chars": 13627,
-      "text_extraction": "success",
-      "source_format": "pdf",
-      "source_text_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKFE/2026/20261214_MKS_FIC_010_26_E.pdf",
-      "regulatory_domain": "other_regulatory",
-      "change_type": "participant_circular",
-      "impact_status": "review_required",
-      "human_review_required": true,
-      "summary": "HKEX发布《Introduction of HKD/CNH Futures》；对象：Clearing Participants。正文：Hong Kong Futures Exchange Limited (“HKFE” or the “Exchange”) is pleased to…",
-      "key_points": [
-        "Hong Kong Futures Exchange Limited (“HKFE” or the “Exchange”) is pleased to announce the proposed introduction of HKD/CNH Futures ( “ the Proposed Contract ” ), which are currently scheduled to commence trading on Monday, 1 March 2027 ( “ Launch Date ” ).",
-        "The introduction of the Proposed Contract will further expand HKEX’s RMB currency derivatives product suite and provide market participants with an additional exchange-traded instrument to manage HKD/CNH currency exposure.",
-        "Market participants are advised to make the necessary preparations for the launch of the new contract.",
-        "Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/eng/global/privacy_policy.htm",
-        "Proposed Contract Specifications Key contract specifications of the Proposed Contract are summarised below:"
-      ],
-      "key_dates": [
-        {
-          "date": "1 March 2027",
-          "kind": "effective",
-          "evidence": "Hong Kong Futures Exchange Limited (“HKFE” or the “Exchange”) is pleased to announce the proposed introduction of HKD/CNH Futures ( “ the Proposed Contract ” ), which are currently scheduled to commence trading on Monday, 1 March 2027 ( “ Launch Date ” )."
-        },
-        {
-          "date": "8 January 2027",
-          "kind": "deadline",
-          "evidence": "Please complete the online registration form to enrol in the Practice Session on or before 8 January 2027 ."
-        }
-      ],
-      "affected_parties": [
-        "Clearing Participants"
-      ],
-      "evidence": [
-        "Hong Kong Futures Exchange Limited (“HKFE” or the “Exchange”) is pleased to announce the proposed introduction of HKD/CNH Futures ( “ the Proposed Contract ” ), which are currently scheduled to commence trading on Monday, 1 March 2027 ( “ Launch Date ” ).",
-        "The introduction of the Proposed Contract will further expand HKEX’s RMB currency derivatives product suite and provide market participants with an additional exchange-traded instrument to manage HKD/CNH currency exposure.",
-        "Market participants are advised to make the necessary preparations for the launch of the new contract."
-      ],
-      "source_excerpt": "Hong Kong Futures Exchange Limited (“HKFE” or the “Exchange”) is pleased to announce the proposed introduction of HKD/CNH Futures ( “ the Proposed Contract ” ), which are currently scheduled to commence trading on Monday, 1 March 2027 ( “ Launch Date ” ).\n\nThe introduction of the Proposed Contract will further expand HKEX’s RMB currency derivatives product suite and provide market participants with an additional exchange-traded instrument to manage HKD/CNH currency exposure.\n\nMarket participants are advised to make the necessary preparations for the launch of the new contract.\n\n1 All calls to the HKATS and DCASS hotlines would be recorded. Please refer to the following link for HKEX privacy policy statement: http://www.hkex.com.hk/eng/global/privacy_policy.htm\n\nProposed Contract Specifications Key contract specifications of the Proposed Contract are summarised below:\n\nHoliday Trading EPs and CPs are highly recommended to participate in the Practice Session. Please complete the online registration form to enrol in the Practice Session on or before 8 January 2027 . Detailed activity rundown of the Practice Session will be sent to the registered EPs/ CPs by 12 January 2027.\n\n香 港 期 貨 交 易 所 有 限 公 司 ( 香港交易及結算所有限公司全資附屬公司 ) HONG KONG FUTURES EXCHANGE LIMITED (A wholly-owned subsidiary of Hong Kong Exchanges and Clearing Limited)\n\n通告 CIRCULAR\n\n編號 Ref. No.: FIC/010/26 日期 Date: 14/12/2026\n\nZhaoping Zhou (Email: zhouzhaoping@hkex.com.hk ; Tel: 2840-2051) • Mr.\n\nHKATS Code CHK\n\n3\n\na.\n\nb.",
-      "summary_method": "extractive"
     }
   ],
   "enrichment": {
     "limit": 12,
-    "attempted": 9,
-    "succeeded": 8,
-    "failed": 1,
+    "attempted": 3,
+    "succeeded": 3,
+    "failed": 0,
     "pending": 0
   }
 }
